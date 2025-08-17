@@ -1,0 +1,2840 @@
+[
+  {
+    "id": "cellular",
+    "name": "Cellular Jail (Kala Pani)",
+    "yearBuilt": "1896-1906 CE",
+    "history": "Colonial prison used for political prisoners. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "British Raj",
+    "location": "Port Blair, Andaman & Nicobar",
+    "state": "Andaman and Nicobar Islands",
+    "region": "Islands",
+    "image": "/images/cellularJailimg.jpg",
+    "coordinates": [
+      11.67,
+      92.737
+    ],
+    "facts": [
+      "Seven-wing design",
+      "Light and sound show",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Memorial of sacrifice It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "subhas-bose"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Cellular_Jail_%28Kala_Pani%29"
+  },
+  {
+    "id": "gooty-fort",
+    "name": "Gooty Fort",
+    "yearBuilt": "9th century CE (rebuilt in medieval period)",
+    "history": "Massive granite fort in Andhra Pradesh with multiple layers of fortifications. This context reflects\nthe fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Various (Chalukyas etc.)",
+    "location": "Gooty, Andhra Pradesh",
+    "state": "Andhra Pradesh",
+    "region": "Southern India",
+    "image": "/images/guttiFort.jpg",
+    "coordinates": [
+      14.883,
+      77.597
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Imposing rock fort of the Deccan It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Rock Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Gooty_Fort"
+  },
+  {
+    "id": "kondapalli-fort",
+    "name": "Kondapalli Fort",
+    "yearBuilt": "14th century CE",
+    "history": "Strategic fort near Vijayawada, Andhra Pradesh; associated with Kondapalli toys and local\nchieftains. This context reflects the fort’s role within its regional history and evolving political\nlandscape.",
+    "ruler": "Various regional rulers",
+    "location": "Kondapalli, Andhra Pradesh",
+    "state": "Andhra Pradesh",
+    "region": "Southern India",
+    "image": "/images/kondapalliFort.jpg",
+    "coordinates": [
+      16.515,
+      80.891
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Hill fort overlooking Krishna basin It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Kondapalli_Fort"
+  },
+  {
+    "id": "ita",
+    "name": "Ita Fort",
+    "yearBuilt": "14th-15th century CE",
+    "history": "Brick fort that gives Itanagar its name. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Local chieftains",
+    "location": "Itanagar, Arunachal Pradesh",
+    "state": "Arunachal Pradesh",
+    "region": "Northeastern India",
+    "image": "/images/itaFort.jpg",
+    "coordinates": [
+      27.087,
+      93.615
+    ],
+    "facts": [
+      "Built of bricks (Ita)",
+      "Archaeological site",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Namesake of Itanagar It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Ita_Fort"
+  },
+  {
+    "id": "talatal",
+    "name": "Talatal Ghar",
+    "yearBuilt": "18th century CE",
+    "history": "Ahom palace-fort with secret tunnels. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Ahom Kingdom",
+    "location": "Sivasagar, Assam",
+    "state": "Assam",
+    "region": "Northeastern India",
+    "image": "/images/talatalGhar.jpg",
+    "coordinates": [
+      26.981,
+      94.642
+    ],
+    "facts": [
+      "Underground passages",
+      "Rangpur complex",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Seat of Ahom power It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [
+      "saraighat"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Talatal_Ghar"
+  },
+  {
+    "id": "rohtas",
+    "name": "Rohtasgarh Fort",
+    "yearBuilt": "16th century CE",
+    "history": "Formidable hill fort by Sher Shah Suri. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Sher Shah Suri",
+    "location": "Sasaram, Bihar",
+    "state": "Bihar",
+    "region": "Eastern India",
+    "image": "/images/Rohtasgarh-Fort.jpg",
+    "coordinates": [
+      24.929,
+      83.915
+    ],
+    "facts": [
+      "2000 steps approach",
+      "Baradari and gates",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Eagle's nest of Bihar It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "sher-shah"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Rohtasgarh_Fort"
+  },
+  {
+    "id": "ratanpur",
+    "name": "Ratanpur Fort",
+    "yearBuilt": "11th century CE",
+    "history": "Ruined fort of Kalachuri rulers. This context reflects the fort’s role within its regional history\nand evolving political landscape.",
+    "ruler": "Kalachuris of Ratnapura",
+    "location": "Ratanpur, Chhattisgarh",
+    "state": "Chhattisgarh",
+    "region": "Central India",
+    "image": "/images/Ratanpur_Ancient_Fort.jpg",
+    "coordinates": [
+      22.291,
+      82.167
+    ],
+    "facts": [
+      "Ramtekri hill",
+      "Ancient temples",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Gateway of Dakshin Kosala It stands as a tangible record of regional statecraft, defensive design,\nand cultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Ratanpur_Fort"
+  },
+  {
+    "id": "purana-qila",
+    "name": "Purana Qila",
+    "yearBuilt": "1530s (pre-existing earlier)",
+    "history": "Located on the Yamuna river in Delhi, Purana Qila has ancient roots and later Mughal-era\nreconstructions; linked to successive Delhi dynasties.",
+    "ruler": "Shah Jahan / Humayun (reconstructed)",
+    "location": "New Delhi, Delhi",
+    "state": "Delhi",
+    "region": "Northern India",
+    "image": "/images/puranaQila.jpg",
+    "coordinates": [
+      28.6089,
+      77.241
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Historic fortified site with archaeological layers It stands as a tangible record of regional\nstatecraft, defensive design, and cultural memory, offering insights into settlement patterns,\nresource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "River Fort",
+    "relatedFigures": [
+      "humayun",
+      "shah-jahan"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Purana_Qila"
+  },
+  {
+    "id": "red-fort",
+    "name": "Red Fort (Lal Qila)",
+    "yearBuilt": "1639-1648 CE",
+    "history": "Main residence of Mughal emperors; venue for Independence Day address. This context reflects the\nfort’s role within its regional history and evolving political landscape.",
+    "ruler": "Shah Jahan",
+    "location": "Old Delhi, Delhi",
+    "state": "Delhi",
+    "region": "Northern India",
+    "image": "/images/redFort.jpg",
+    "coordinates": [
+      28.6562,
+      77.241
+    ],
+    "facts": [
+      "UNESCO World Heritage Site",
+      "Red sandstone walls",
+      "Independence Day celebrations",
+      "Diwan-i-Khas, Diwan-i-Aam",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Symbol of Mughal power and modern Indian independence It stands as a tangible record of regional\nstatecraft, defensive design, and cultural memory, offering insights into settlement patterns,\nresource control, and heritage stewardship across centuries.",
+    "relatedFigures": [
+      "shah-jahan",
+      "bahadur-shah"
+    ],
+    "relatedEvents": [
+      "independence",
+      "republic-day"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Red_Fort_%28Lal_Qila%29"
+  },
+  {
+    "id": "salimgarh",
+    "name": "Salimgarh Fort",
+    "yearBuilt": "1546 CE",
+    "history": "Fort built by Salim Shah Suri; later used by British as part of the Red Fort complex and as a\nprison. This context reflects the fort’s role within its regional history and evolving political\nlandscape.",
+    "ruler": "Suri dynasty",
+    "location": "Old Delhi, Delhi",
+    "state": "Delhi",
+    "region": "Northern India",
+    "image": "/images/salimgarhFort.jpg",
+    "coordinates": [
+      28.6567,
+      77.244
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Part of Delhi's fort network; later colonial prison It stands as a tangible record of regional\nstatecraft, defensive design, and cultural memory, offering insights into settlement patterns,\nresource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "River Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Salimgarh_Fort"
+  },
+  {
+    "id": "tughlaqabad-fort",
+    "name": "Tughlaqabad Fort",
+    "yearBuilt": "1321-1325 CE",
+    "history": "Built by Ghiyas-ud-din Tughlaq as part of the short-lived Tughlaqabad city near Delhi, now in ruins\nbut historically significant.",
+    "ruler": "Ghiyas-ud-din Tughlaq",
+    "location": "Tughlaqabad, Delhi",
+    "state": "Delhi",
+    "region": "Northern India",
+    "image": "/images/tuglaqabadFort.jpg",
+    "coordinates": [
+      28.5243,
+      77.2566
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Example of early Tughlaq architecture and fortification It stands as a tangible record of regional\nstatecraft, defensive design, and cultural memory, offering insights into settlement patterns,\nresource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [
+      "mohammad-bin-tughlaq"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Tughlaqabad_Fort"
+  },
+  {
+    "id": "chapora",
+    "name": "Chapora Fort",
+    "yearBuilt": "17th century CE",
+    "history": "Hilltop Portuguese fort overlooking Chapora river. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "Portuguese",
+    "location": "North Goa, Goa",
+    "state": "Goa",
+    "region": "Western India",
+    "image": "/images/ChaporaFort.jpg",
+    "coordinates": [
+      15.606,
+      73.739
+    ],
+    "facts": [
+      "Dil Chahta Hai fame",
+      "Arabian Sea views",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Picturesque coastal outpost It stands as a tangible record of regional statecraft, defensive design,\nand cultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Chapora_Fort"
+  },
+  {
+    "id": "aguada",
+    "name": "Fort Aguada",
+    "yearBuilt": "1612 CE",
+    "history": "Portuguese fort guarding Mandovi river mouth. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "Portuguese",
+    "location": "North Goa, Goa",
+    "state": "Goa",
+    "region": "Western India",
+    "image": "/images/aguadaFort.jpg",
+    "coordinates": [
+      15.492,
+      73.773
+    ],
+    "facts": [
+      "Lighthouse",
+      "Freshwater spring",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Guardian of the Mandovi It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Fort_Aguada"
+  },
+  {
+    "id": "reis-magos",
+    "name": "Reis Magos Fort",
+    "yearBuilt": "1551 CE",
+    "history": "Portuguese fort opposite Panaji. This context reflects the fort’s role within its regional history\nand evolving political landscape.",
+    "ruler": "Portuguese",
+    "location": "Bardez, Goa",
+    "state": "Goa",
+    "region": "Western India",
+    "image": "/images/reisMagos.jpg",
+    "coordinates": [
+      15.498,
+      73.807
+    ],
+    "facts": [
+      "Restored heritage site",
+      "Museum and art space",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Old guardian of Mandovi It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Reis_Magos_Fort"
+  },
+  {
+    "id": "bhujia",
+    "name": "Bhujia Fort",
+    "yearBuilt": "18th century CE",
+    "history": "Hill fort guarding Bhuj. This context reflects the fort’s role within its regional history and\nevolving political landscape.",
+    "ruler": "Jadeja Rajputs",
+    "location": "Bhuj, Gujarat",
+    "state": "Gujarat",
+    "region": "Western India",
+    "image": "/images/bhujiaFort.jpg",
+    "coordinates": [
+      23.251,
+      69.681
+    ],
+    "facts": [
+      "Serpent-shaped ridge",
+      "Views of Rann",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Watch over Kutch It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Bhujia_Fort"
+  },
+  {
+    "id": "champaner",
+    "name": "Champaner-Pavagadh Fortifications",
+    "yearBuilt": "8th-16th century CE",
+    "history": "Hill-fort and city complex. This context reflects the fort’s role within its regional history and\nevolving political landscape.",
+    "ruler": "Chauhan / Gujarat Sultanate",
+    "location": "Panchmahal, Gujarat",
+    "state": "Gujarat",
+    "region": "Western India",
+    "image": "/images/champanerFort.jpg",
+    "coordinates": [
+      22.487,
+      73.533
+    ],
+    "facts": [
+      "UNESCO site",
+      "Jain temples on hill",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Fusion of nature and fortification It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Champaner-Pavagadh_Fortifications"
+  },
+  {
+    "id": "diu-fort",
+    "name": "Diu Fort",
+    "yearBuilt": "1535 CE",
+    "history": "Portuguese sea fort off the coast of Gujarat. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "Portuguese",
+    "location": "Diu, Daman and Diu",
+    "state": "Gujarat",
+    "region": "Western India",
+    "image": "/images/diuFort.jpg",
+    "coordinates": [
+      20.714,
+      70.989
+    ],
+    "facts": [
+      "Sea-girdled defenses",
+      "Lighthouse",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Western sea bastion It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Diu_Fort"
+  },
+  {
+    "id": "uparkot-junagadh",
+    "name": "Uparkot Fort",
+    "yearBuilt": "2nd-6th century CE (historic origins)",
+    "history": "Ancient fort in Junagadh, Gujarat with stepwells, Buddhist caves nearby and historic layers. This\ncontext reflects the fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Mauryans / Maitrakas / Chudasama",
+    "location": "Junagadh, Gujarat",
+    "state": "Gujarat",
+    "region": "Western India",
+    "image": "/images/uparkotFort.jpg",
+    "coordinates": [
+      21.5224,
+      70.4593
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Archaeological and strategic heritage in Saurashtra It stands as a tangible record of regional\nstatecraft, defensive design, and cultural memory, offering insights into settlement patterns,\nresource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Rock Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Uparkot_Fort"
+  },
+  {
+    "id": "asigarh",
+    "name": "Asigarh Fort (Hansi)",
+    "yearBuilt": "11th century CE",
+    "history": "Fort built by Prithviraj Chauhan's era; later used by Marathas and British. This context reflects\nthe fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Chauhans / Marathas",
+    "location": "Hansi, Haryana",
+    "state": "Haryana",
+    "region": "Northern India",
+    "image": "/images/asigarhFort.jpg",
+    "coordinates": [
+      29.103,
+      75.961
+    ],
+    "facts": [
+      "Underground mint",
+      "High ramparts",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Guardian of the plains It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "prithviraj"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Asigarh_Fort_%28Hansi%29"
+  },
+  {
+    "id": "lohgarh",
+    "name": "Lohgarh Fort",
+    "yearBuilt": "1709 CE",
+    "history": "Sikh fortress associated with Banda Singh Bahadur. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "Banda Singh Bahadur",
+    "location": "Yamunanagar, Haryana",
+    "state": "Haryana",
+    "region": "Northern India",
+    "image": "/images/lohgarhFort.jpg",
+    "coordinates": [
+      30.817,
+      77.235
+    ],
+    "facts": [
+      "Capital of Sikh Misls for a time",
+      "Forest redoubt",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Fort of steel It stands as a tangible record of regional statecraft, defensive design, and cultural\nmemory, offering insights into settlement patterns, resource control, and heritage stewardship\nacross centuries.",
+    "relatedFigures": [
+      "banda-bahadur"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Lohgarh_Fort"
+  },
+  {
+    "id": "kangra",
+    "name": "Kangra Fort",
+    "yearBuilt": "Ancient",
+    "history": "One of the oldest forts in India; repeatedly attacked. This context reflects the fort’s role within\nits regional history and evolving political landscape.",
+    "ruler": "Katoch Dynasty",
+    "location": "Kangra, Himachal Pradesh",
+    "state": "Himachal Pradesh",
+    "region": "Northern India",
+    "image": "/images/kangra-fort.jpg",
+    "coordinates": [
+      32.193,
+      76.262
+    ],
+    "facts": [
+      "On confluence of Banganga and Manjhi",
+      "Gates like Ranjit Singh Darwaza",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Ancient sentinel of the Dhauladhars It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Kangra_Fort"
+  },
+  {
+    "id": "jammu-bahufort",
+    "name": "Bahu Fort",
+    "yearBuilt": "18th century CE",
+    "history": "Fort overlooking Tawi river. This context reflects the fort’s role within its regional history and\nevolving political landscape.",
+    "ruler": "Dogra rulers",
+    "location": "Jammu, J&K",
+    "state": "Jammu and Kashmir",
+    "region": "Northern India",
+    "image": "/images/bahuFort.jpg",
+    "coordinates": [
+      32.719,
+      74.879
+    ],
+    "facts": [
+      "Mahakali Temple",
+      "Terraced gardens",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Guardian of Jammu It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Bahu_Fort"
+  },
+  {
+    "id": "navratangarh",
+    "name": "Navratangarh Fort",
+    "yearBuilt": "17th century CE",
+    "history": "Capital fort of Nagvanshi dynasty. This context reflects the fort’s role within its regional history\nand evolving political landscape.",
+    "ruler": "Nagvanshi",
+    "location": "Gumla, Jharkhand",
+    "state": "Jharkhand",
+    "region": "Eastern India",
+    "image": "/images/navratangarhFort.jpg",
+    "coordinates": [
+      23.25,
+      84.55
+    ],
+    "facts": [
+      "Nine-chambered palace",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Crown of Chotanagpur It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Navratangarh_Fort"
+  },
+  {
+    "id": "badami",
+    "name": "Badami Fort",
+    "yearBuilt": "6th century CE",
+    "history": "Clifftop fort opposite cave temples. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Chalukyas",
+    "location": "Bagalkot, Karnataka",
+    "state": "Karnataka",
+    "region": "Southern India",
+    "image": "/images/badamiFort.jpg",
+    "coordinates": [
+      15.913,
+      75.676
+    ],
+    "facts": [
+      "Overlooks Agastya lake",
+      "Rustic ramparts",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Guardian of cave temples It stands as a tangible record of regional statecraft, defensive design,\nand cultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "pulakeshin"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Badami_Fort"
+  },
+  {
+    "id": "bellary",
+    "name": "Bellary Fort",
+    "yearBuilt": "18th century CE",
+    "history": "Hilltop fort rebuilt by Hyder Ali. This context reflects the fort’s role within its regional history\nand evolving political landscape.",
+    "ruler": "Hyder Ali",
+    "location": "Ballari, Karnataka",
+    "state": "Karnataka",
+    "region": "Southern India",
+    "image": "/images/ballariFort.jpg",
+    "coordinates": [
+      15.151,
+      76.925
+    ],
+    "facts": [
+      "Upper and Lower Fort",
+      "Granite hills",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Watch over the Deccan It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "hyder-ali"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Bellary_Fort"
+  },
+  {
+    "id": "bengaluru-fort",
+    "name": "Bengaluru Fort",
+    "yearBuilt": "1537 CE (Kempe Gowda's era)",
+    "history": "Originally built by Kempe Gowda and later reconstructed by Tipu Sultan; core of historic Bangalore.\nThis context reflects the fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Kempe Gowda / Tipu Sultan",
+    "location": "Bengaluru, Karnataka",
+    "state": "Karnataka",
+    "region": "Southern India",
+    "image": "/images/bangaloreFort.jpg",
+    "coordinates": [
+      12.9716,
+      77.5946
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Birthplace of modern Bangalore city It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "City Fort",
+    "relatedFigures": [
+      "tipu-sultan",
+      "hyder-ali"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Bengaluru_Fort"
+  },
+  {
+    "id": "bidar",
+    "name": "Bidar Fort",
+    "yearBuilt": "15th century CE",
+    "history": "Perso-Islamic fort with madrasas and royal palaces. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "Bahmani Sultanate",
+    "location": "Bidar, Karnataka",
+    "state": "Karnataka",
+    "region": "Southern India",
+    "image": "/images/bidarFort.jpg",
+    "coordinates": [
+      17.913,
+      77.529
+    ],
+    "facts": [
+      "Rangin Mahal",
+      "Solah Khamba Mosque",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Bahmani grandeur It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Bidar_Fort"
+  },
+  {
+    "id": "bijapur-fort",
+    "name": "Bijapur Fort (Vijayapura)",
+    "yearBuilt": "11th century CE (expanded 16th-17th)",
+    "history": "Fort city of the Adil Shahi dynasty; contains Gol Gumbaz and royal structures. This context reflects\nthe fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Adil Shahi dynasty",
+    "location": "Vijayapura (Bijapur), Karnataka",
+    "state": "Karnataka",
+    "region": "Southern India",
+    "image": "/images/bijapurFort.jpg",
+    "coordinates": [
+      16.83,
+      75.715
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Center of Deccan Sultanate power It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Fort City",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Bijapur_Fort_%28Vijayapura%29"
+  },
+  {
+    "id": "chitradurga",
+    "name": "Chitradurga Fort",
+    "yearBuilt": "17th-18th century CE",
+    "history": "Hill fort of seven concentric walls. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Nayakas of Chitradurga",
+    "location": "Chitradurga, Karnataka",
+    "state": "Karnataka",
+    "region": "Southern India",
+    "image": "/images/chitradurgaFort.jpg",
+    "coordinates": [
+      14.227,
+      76.398
+    ],
+    "facts": [
+      "Onake Obavva legend",
+      "Hidden passages",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Seven-walled sentinel It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Chitradurga_Fort"
+  },
+  {
+    "id": "srirangapatna",
+    "name": "Srirangapatna Fort",
+    "yearBuilt": "15th century CE",
+    "history": "Capital of Mysore under Tipu Sultan. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Tipu Sultan/Hyder Ali",
+    "location": "Mandya, Karnataka",
+    "state": "Karnataka",
+    "region": "Southern India",
+    "image": "/images/SrirangapatnaFort.jpg",
+    "coordinates": [
+      12.418,
+      76.695
+    ],
+    "facts": [
+      "Darya Daulat Bagh nearby",
+      "Siege of 1799",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Last stand of Mysore It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "tipu-sultan",
+      "hyder-ali"
+    ],
+    "relatedEvents": [
+      "srirangapatna-1799"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Srirangapatna_Fort"
+  },
+  {
+    "id": "bekal",
+    "name": "Bekal Fort",
+    "yearBuilt": "17th century CE",
+    "history": "Seaside fort with scenic bastions. This context reflects the fort’s role within its regional history\nand evolving political landscape.",
+    "ruler": "Keladi Nayakas",
+    "location": "Kasaragod, Kerala",
+    "state": "Kerala",
+    "region": "Southern India",
+    "image": "/images/bekalFort.jpg",
+    "coordinates": [
+      12.387,
+      75.034
+    ],
+    "facts": [
+      "Keyhole-shaped bastion",
+      "Arabian Sea views",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Sentinel of the Malabar It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Bekal_Fort"
+  },
+  {
+    "id": "palakkad",
+    "name": "Palakkad Fort",
+    "yearBuilt": "1766 CE",
+    "history": "Rebuilt by Hyder Ali; later held by British. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "Hyder Ali / British",
+    "location": "Palakkad, Kerala",
+    "state": "Kerala",
+    "region": "Southern India",
+    "image": "/images/palakkadFort.jpg",
+    "coordinates": [
+      10.768,
+      76.651
+    ],
+    "facts": [
+      "Square plan",
+      "Hanuman temple",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Gateway to the Palakkad Gap It stands as a tangible record of regional statecraft, defensive design,\nand cultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "hyder-ali"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Palakkad_Fort"
+  },
+  {
+    "id": "leh",
+    "name": "Leh Palace (Fort)",
+    "yearBuilt": "17th century CE",
+    "history": "Nine-storey palace overlooking Leh. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Namgyal dynasty",
+    "location": "Leh, Ladakh",
+    "state": "Ladakh",
+    "region": "Northern India",
+    "image": "/images/lehPalace.jpg",
+    "coordinates": [
+      34.166,
+      77.585
+    ],
+    "facts": [
+      "Modeled on Potala",
+      "City vistas",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Himalayan fortress-palace It stands as a tangible record of regional statecraft, defensive design,\nand cultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Leh_Palace_%28Fort%29"
+  },
+  {
+    "id": "zorawar",
+    "name": "Zorawar Fort",
+    "yearBuilt": "19th century CE",
+    "history": "Fort built by Dogra General Zorawar Singh. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Dogra dynasty",
+    "location": "Leh, Ladakh",
+    "state": "Ladakh",
+    "region": "Northern India",
+    "image": "/images/zorawarFort.jpg",
+    "coordinates": [
+      34.155,
+      77.574
+    ],
+    "facts": [
+      "Mud and stone fort",
+      "Military museum",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Outpost of Dogra expansion It stands as a tangible record of regional statecraft, defensive design,\nand cultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Zorawar_Fort"
+  },
+  {
+    "id": "gwalior",
+    "name": "Gwalior Fort",
+    "yearBuilt": "8th century CE",
+    "history": "Imposing hill fort famed for blue-tiled Man Singh Palace. This context reflects the fort’s role\nwithin its regional history and evolving political landscape.",
+    "ruler": "Tomar Dynasty",
+    "location": "Gwalior, Madhya Pradesh",
+    "state": "Madhya Pradesh",
+    "region": "Central India",
+    "image": "/images/GwaliorFort.jpg",
+    "coordinates": [
+      26.228,
+      78.179
+    ],
+    "facts": [
+      "Saas-Bahu temples",
+      "Teli ka Mandir",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Pearl among Indian forts It stands as a tangible record of regional statecraft, defensive design,\nand cultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "ranidurgavati"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Gwalior_Fort"
+  },
+  {
+    "id": "mandu",
+    "name": "Mandu (Fortified City)",
+    "yearBuilt": "10th century CE",
+    "history": "Fortified city with Jahaz Mahal and Afghan architecture. This context reflects the fort’s role\nwithin its regional history and evolving political landscape.",
+    "ruler": "Mandu Sultans",
+    "location": "Dhar, Madhya Pradesh",
+    "state": "Madhya Pradesh",
+    "region": "Central India",
+    "image": "/images/ManduFort.jpg",
+    "coordinates": [
+      22.366,
+      75.389
+    ],
+    "facts": [
+      "Jahaz Mahal",
+      "Romance of Baz Bahadur and Roopmati",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Afghan splendor on the plateau It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Mandu_%28Fortified_City%29"
+  },
+  {
+    "id": "orchha",
+    "name": "Orchha Fort Complex",
+    "yearBuilt": "16th century CE",
+    "history": "Palaces and temples on Betwa riverside. This context reflects the fort’s role within its regional\nhistory and evolving political landscape.",
+    "ruler": "Bundela Rajputs",
+    "location": "Orchha, Madhya Pradesh",
+    "state": "Madhya Pradesh",
+    "region": "Central India",
+    "image": "/images/orchhaFort.jpg",
+    "coordinates": [
+      25.351,
+      78.641
+    ],
+    "facts": [
+      "Jahangir Mahal",
+      "Raj Mahal",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Bundela artistry It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Orchha_Fort_Complex"
+  },
+  {
+    "id": "daulatabad",
+    "name": "Daulatabad Fort",
+    "yearBuilt": "12th century CE (Yadava era)",
+    "history": "A mighty hill fort in Maharashtra, originally Devagiri, later renamed Daulatabad; moved capital by\nMuhammad bin Tughluq temporarily.",
+    "ruler": "Yadava, later Tughlaq",
+    "location": "Daulatabad, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/deogiriFort.jpg",
+    "coordinates": [
+      19.9047,
+      75.2024
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Strategic hill fort famed for defensive design It stands as a tangible record of regional\nstatecraft, defensive design, and cultural memory, offering insights into settlement patterns,\nresource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [
+      "mohammad-bin-tughlaq"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Daulatabad_Fort"
+  },
+  {
+    "id": "janjira-fort",
+    "name": "Janjira Fort",
+    "yearBuilt": "15th century",
+    "history": "Impenetrable island fort built by the Siddis. This context reflects the fort’s role within its\nregional history and evolving political landscape.",
+    "ruler": "Siddi rulers",
+    "location": "Raigad, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/JanjiraFort.jpg",
+    "coordinates": [
+      18.3,
+      72.967
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Impenetrable island fort built by the Siddis It stands as a tangible record of regional statecraft,\ndefensive design, and cultural memory, offering insights into settlement patterns, resource control,\nand heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Island Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Janjira_Fort"
+  },
+  {
+    "id": "kothaligad",
+    "name": "Kothaligad Fort (Peth Fort)",
+    "yearBuilt": "Medieval period",
+    "history": "Small but famous trekking fort near Lonavala known for its pinnacle and historical uses. This\ncontext reflects the fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Various local chiefs / Marathas",
+    "location": "Lonavala, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/kothaligadFort.jpg",
+    "coordinates": [
+      18.68,
+      73.373
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Unique pinnacle fort, trekking destination It stands as a tangible record of regional statecraft,\ndefensive design, and cultural memory, offering insights into settlement patterns, resource control,\nand heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Kothaligad_Fort_%28Peth_Fort%29"
+  },
+  {
+    "id": "lohagad-fort",
+    "name": "Lohagad Fort",
+    "yearBuilt": "18th century",
+    "history": "Known for its impressive architecture and monsoon trekking destination. This context reflects the\nfort’s role within its regional history and evolving political landscape.",
+    "ruler": "Various Maratha rulers",
+    "location": "Pune, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/Lohagad-Fort.jpg",
+    "coordinates": [
+      18.71,
+      73.48
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Known for its impressive architecture and monsoon trekking destination It stands as a tangible\nrecord of regional statecraft, defensive design, and cultural memory, offering insights into\nsettlement patterns, resource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Lohagad_Fort"
+  },
+  {
+    "id": "kolhapur-panhala",
+    "name": "Panhala Fort",
+    "yearBuilt": "12th century CE",
+    "history": "Near Kolhapur, Panhala was strategically important for Marathas and saw many sieges. This context\nreflects the fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Shilahara / Marathas",
+    "location": "Panhala, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/Panhala-Fort.jpg",
+    "coordinates": [
+      16.822,
+      73.711
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Maratha-era stronghold in western ghats It stands as a tangible record of regional statecraft,\ndefensive design, and cultural memory, offering insights into settlement patterns, resource control,\nand heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Panhala_Fort"
+  },
+  {
+    "id": "pratapgad",
+    "name": "Pratapgad Fort",
+    "yearBuilt": "1656 CE",
+    "history": "Built by Shivaji overlooking the Koyna valley; site of Afzal Khan's defeat. This context reflects\nthe fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Chhatrapati Shivaji Maharaj",
+    "location": "Satara, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/pratapgarhFort.jpg",
+    "coordinates": [
+      17.9306,
+      73.5806
+    ],
+    "facts": [
+      "Afzal Khan defeated (1659)",
+      "Bhavani Mata temple",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Turning point in Maratha rise It stands as a tangible record of regional statecraft, defensive\ndesign, and cultural memory, offering insights into settlement patterns, resource control, and\nheritage stewardship across centuries.",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [
+      "treaty-purandar"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Pratapgad_Fort"
+  },
+  {
+    "id": "raigad",
+    "name": "Raigad Fort",
+    "yearBuilt": "1030 CE (rebuilt 1656)",
+    "history": "Capital of the Maratha Empire under Shivaji; site of his 1674 coronation. This context reflects the\nfort’s role within its regional history and evolving political landscape.",
+    "ruler": "Chhatrapati Shivaji Maharaj",
+    "location": "Raigad, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/raigadF.jpg",
+    "coordinates": [
+      18.2365,
+      73.4414
+    ],
+    "facts": [
+      "Capital of the Maratha Empire",
+      "Shivaji's coronation (1674)",
+      "2,700 ft above sea level",
+      "Samadhi of Shivaji",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Symbol of Maratha sovereignty and resistance It stands as a tangible record of regional statecraft,\ndefensive design, and cultural memory, offering insights into settlement patterns, resource control,\nand heritage stewardship across centuries.",
+    "relatedFigures": [
+      "shivaji",
+      "sivaji-ii",
+      "sivaji-ii"
+    ],
+    "relatedEvents": [
+      "shivaji-coronation",
+      "treaty-purandar"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Raigad_Fort"
+  },
+  {
+    "id": "rajgad-fort",
+    "name": "Rajgad Fort",
+    "yearBuilt": "1648 CE",
+    "history": "Served as the capital of the Maratha Empire for over 25 years. This context reflects the fort’s role\nwithin its regional history and evolving political landscape.",
+    "ruler": "Chhatrapati Shivaji Maharaj",
+    "location": "Pune, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/Rajgad-Fort.jpg",
+    "coordinates": [
+      18.246,
+      73.552
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Served as the capital of the Maratha Empire for over 25 years It stands as a tangible record of\nregional statecraft, defensive design, and cultural memory, offering insights into settlement\npatterns, resource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Rajgad_Fort"
+  },
+  {
+    "id": "rajmachi",
+    "name": "Rajmachi Fort",
+    "yearBuilt": "Medieval period",
+    "history": "Twin forts (Shrivardhan and Manaranjan) near Lonavala; important in Maratha history. This context\nreflects the fort’s role within its regional history and evolving political landscape.",
+    "ruler": "Maratha Empire",
+    "location": "Lonavala, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/Rajmachi.jpg",
+    "coordinates": [
+      18.582,
+      73.404
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Maratha defensive complex and trekking site It stands as a tangible record of regional statecraft,\ndefensive design, and cultural memory, offering insights into settlement patterns, resource control,\nand heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Rajmachi_Fort"
+  },
+  {
+    "id": "shivneri",
+    "name": "Shivneri Fort",
+    "yearBuilt": "17th century CE",
+    "history": "Birthplace of Shivaji Maharaj. This context reflects the fort’s role within its regional history and\nevolving political landscape.",
+    "ruler": "Bhosale/Maratha",
+    "location": "Junnar, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/shivneri.jpg",
+    "coordinates": [
+      19.195,
+      73.854
+    ],
+    "facts": [
+      "Birthplace of Shivaji (1630)",
+      "Seven gates",
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Cradle of a great king It stands as a tangible record of regional statecraft, defensive design, and\ncultural memory, offering insights into settlement patterns, resource control, and heritage\nstewardship across centuries.",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [
+      "shivaji-coronation"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Shivneri_Fort"
+  },
+  {
+    "id": "sindhudurg-fort",
+    "name": "Sindhudurg Fort",
+    "yearBuilt": "1664 CE",
+    "history": "Sea fort built by Shivaji Maharaj to protect the Konkan coast. This context reflects the fort’s role\nwithin its regional history and evolving political landscape.",
+    "ruler": "Chhatrapati Shivaji Maharaj",
+    "location": "Malvan, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/sindhudurgFort.jpg",
+    "coordinates": [
+      16.005,
+      73.464
+    ],
+    "facts": [
+      "Architecture: Mixed indigenous and later-period additions.",
+      "Strategic role: Overlooked trade or military routes in its region.",
+      "Current status: Open to visitors; conservation ongoing where applicable.",
+      "Best season to visit: Post-monsoon to winter for clear views."
+    ],
+    "significance": "Sea fort built by Shivaji Maharaj to protect the Konkan coast It stands as a tangible record of\nregional statecraft, defensive design, and cultural memory, offering insights into settlement\npatterns, resource control, and heritage stewardship across centuries.",
+    "heritageStatus": "",
+    "notableFeature": "Sea Fort",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Sindhudurg_Fort"
+  },
+  {
+    "id": "sinhagad",
+    "name": "Sinhagad Fort",
+    "yearBuilt": "17th century CE",
+    "history": "Strategic hill fort near Pune; site of Tanaji Malusare's valor.",
+    "ruler": "Maratha Empire",
+    "location": "Pune, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/sinhagad-fort.jpg",
+    "coordinates": [
+      18.366,
+      73.755
+    ],
+    "facts": [
+      "Battle of Sinhagad (1670)",
+      "Named Kondhana earlier",
+      "Cliff-side fortifications"
+    ],
+    "significance": "Maratha bravery at its finest",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [
+      "treaty-purandar"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Sinhagad_Fort"
+  },
+  {
+    "id": "torna-fort",
+    "name": "Torna Fort",
+    "yearBuilt": "1646 CE",
+    "history": "First fort captured by Shivaji Maharaj at age 15.",
+    "ruler": "Chhatrapati Shivaji Maharaj",
+    "location": "Pune, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/tornaFort.jpg",
+    "coordinates": [
+      18.28,
+      73.61
+    ],
+    "facts": [],
+    "significance": "First fort captured by Shivaji Maharaj at age 15",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Torna_Fort"
+  },
+  {
+    "id": "vijaydurg-fort",
+    "name": "Vijaydurg Fort",
+    "yearBuilt": "12th century",
+    "history": "One of the oldest forts on the Sindhudurg coast, later strengthened by Shivaji.",
+    "ruler": "Chhatrapati Shivaji Maharaj",
+    "location": "Sindhudurg, Maharashtra",
+    "state": "Maharashtra",
+    "region": "Western India",
+    "image": "/images/vijaydurgFort.jpg",
+    "coordinates": [
+      16.564,
+      73.31
+    ],
+    "facts": [],
+    "significance": "One of the oldest forts on the Sindhudurg coast, later strengthened by Shivaji",
+    "heritageStatus": "",
+    "notableFeature": "Sea Fort",
+    "relatedFigures": [
+      "shivaji"
+    ],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Vijaydurg_Fort"
+  },
+  {
+    "id": "kangla",
+    "name": "Kangla Fort",
+    "yearBuilt": "Ancient",
+    "history": "Historic citadel by the Imphal river.",
+    "ruler": "Meitei Kingdom",
+    "location": "Imphal, Manipur",
+    "state": "Manipur",
+    "region": "Northeastern India",
+    "image": "/images/kangla-fort.jpg",
+    "coordinates": [
+      24.812,
+      93.946
+    ],
+    "facts": [
+      "Sacred complex",
+      "Royal cremation sites"
+    ],
+    "significance": "Heart of Manipur's heritage",
+    "relatedFigures": [],
+    "relatedEvents": [
+      "battle-kohima"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Kangla_Fort"
+  },
+  {
+    "id": "kanggui",
+    "name": "Kanggui (Kohima Fort)",
+    "yearBuilt": "19th century CE",
+    "history": "Naga fortifications above Kohima ridge.",
+    "ruler": "Naga tribes",
+    "location": "Kohima, Nagaland",
+    "state": "Nagaland",
+    "region": "Northeastern India",
+    "image": "/images/kohimaFort.jpg",
+    "coordinates": [
+      25.674,
+      94.109
+    ],
+    "facts": [
+      "Site near WWII battles"
+    ],
+    "significance": "Guard of the Eastern Gate",
+    "relatedFigures": [],
+    "relatedEvents": [
+      "battle-kohima"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Kanggui_%28Kohima_Fort%29"
+  },
+  {
+    "id": "barabati",
+    "name": "Barabati Fort",
+    "yearBuilt": "11th century CE",
+    "history": "Ruins of an earthen fort on the Mahanadi delta.",
+    "ruler": "Eastern Ganga Dynasty",
+    "location": "Cuttack, Odisha",
+    "state": "Odisha",
+    "region": "Eastern India",
+    "image": "/images/Barabati_Fort.jpg",
+    "coordinates": [
+      20.47,
+      85.879
+    ],
+    "facts": [
+      "Moat remains",
+      "Archaeological park"
+    ],
+    "significance": "Guard of the Mahanadi",
+    "relatedFigures": [],
+    "relatedEvents": [
+      "kalinga-war"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Barabati_Fort"
+  },
+  {
+    "id": "gobindgarh",
+    "name": "Gobindgarh Fort",
+    "yearBuilt": "18th century CE",
+    "history": "Sikh-era fort in Amritsar.",
+    "ruler": "Sikh Empire",
+    "location": "Amritsar, Punjab",
+    "state": "Punjab",
+    "region": "Northern India",
+    "image": "/images/gobindgarh-fort.jpg",
+    "coordinates": [
+      31.629,
+      74.876
+    ],
+    "facts": [
+      "Zamzama cannon (replica)",
+      "Cultural hub"
+    ],
+    "significance": "Lion of Punjab's citadel",
+    "relatedFigures": [
+      "ranjit-singh"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Gobindgarh_Fort"
+  },
+  {
+    "id": "bathinda",
+    "name": "Qila Mubarak (Bathinda)",
+    "yearBuilt": "1st-10th century CE",
+    "history": "Ancient brick fort.",
+    "ruler": "Various incl. Kushans",
+    "location": "Bathinda, Punjab",
+    "state": "Punjab",
+    "region": "Northern India",
+    "image": "/images/qila-mubarak.jpg",
+    "coordinates": [
+      30.208,
+      74.945
+    ],
+    "facts": [
+      "Oldest brick fort",
+      "Visited by Razia Sultan"
+    ],
+    "significance": "Historic core of Malwa",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Qila_Mubarak_%28Bathinda%29"
+  },
+  {
+    "id": "amber",
+    "name": "Amber Fort",
+    "yearBuilt": "1592 CE",
+    "history": "Hill fort of the Kachwaha rulers; artistic blend of Hindu-Muslim styles.",
+    "ruler": "Raja Man Singh I",
+    "location": "Amer, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/amer-fort-jaipur.jpg",
+    "coordinates": [
+      26.9855,
+      75.8513
+    ],
+    "facts": [
+      "Sheesh Mahal",
+      "Maota Lake"
+    ],
+    "significance": "Masterpiece of Rajput architecture",
+    "relatedFigures": [
+      "ranjit-singh-v",
+      "akbar"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Amber_Fort"
+  },
+  {
+    "id": "bala-quila-alwar",
+    "name": "Bala Quila (Alwar Fort)",
+    "yearBuilt": "10th-12th century CE (rebuilt under Khanzada Rajputs)",
+    "history": "Massive hill fort overlooking Alwar city with sweeping views and royal palaces.",
+    "ruler": "Khanzadas / Rajputs",
+    "location": "Alwar, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/bala-qila.jpg",
+    "coordinates": [
+      27.5646,
+      76.6256
+    ],
+    "facts": [],
+    "significance": "Strategic citadel guarding Rajputana plains",
+    "heritageStatus": "",
+    "notableFeature": "Hill Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Bala_Quila_%28Alwar_Fort%29"
+  },
+  {
+    "id": "chittorgarh",
+    "name": "Chittorgarh Fort",
+    "yearBuilt": "7th century CE",
+    "history": "Largest fort in India; symbol of Rajput resistance and sacrifice.",
+    "ruler": "Mewar Dynasty (Rana Kumbha)",
+    "location": "Chittorgarh, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/chittorgarh-fort.jpg",
+    "coordinates": [
+      24.8887,
+      74.6269
+    ],
+    "facts": [
+      "700-acre complex",
+      "UNESCO World Heritage",
+      "65 historic structures",
+      "Site of several jauhar"
+    ],
+    "significance": "Epitome of Rajput chivalry",
+    "relatedFigures": [
+      "maharana-pratap",
+      "rajput-udai"
+    ],
+    "relatedEvents": [
+      "haldigati"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Chittorgarh_Fort"
+  },
+  {
+    "id": "udaipur",
+    "name": "City Palace Udaipur (fortified)",
+    "yearBuilt": "16th century CE",
+    "history": "Fortified palace complex on Lake Pichola.",
+    "ruler": "Sisodia Rajputs",
+    "location": "Udaipur, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/city-palace.jpg",
+    "coordinates": [
+      24.577,
+      73.683
+    ],
+    "facts": [
+      "Crystal gallery",
+      "Overlooks Pichola"
+    ],
+    "significance": "Fortified splendor of Mewar",
+    "relatedFigures": [
+      "maharana-pratap"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/City_Palace_Udaipur_%28fortified%29"
+  },
+  {
+    "id": "jaigarh",
+    "name": "Jaigarh Fort",
+    "yearBuilt": "1726 CE",
+    "history": "Fort guarding Amber with massive Jaivana cannon.",
+    "ruler": "Sawai Jai Singh II",
+    "location": "Jaipur, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/jaigarh-fort.jpg",
+    "coordinates": [
+      26.985,
+      75.842
+    ],
+    "facts": [
+      "Jaivana cannon",
+      "Subterranean passages"
+    ],
+    "significance": "Guardian of Jaipur",
+    "relatedFigures": [
+      "ranjit-singh-v"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Jaigarh_Fort"
+  },
+  {
+    "id": "jaisalmer",
+    "name": "Jaisalmer Fort",
+    "yearBuilt": "1156 CE",
+    "history": "Living fort with a bustling city inside.",
+    "ruler": "Rawal Jaisal",
+    "location": "Jaisalmer, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/jaisalmer-fort.jpg",
+    "coordinates": [
+      26.912,
+      70.912
+    ],
+    "facts": [
+      "Golden sandstone",
+      "UNESCO World Heritage"
+    ],
+    "significance": "Sonar Quila, jewel of the Thar",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Jaisalmer_Fort"
+  },
+  {
+    "id": "kumbhalgarh",
+    "name": "Kumbhalgarh Fort",
+    "yearBuilt": "15th century CE",
+    "history": "Second-longest continuous wall after Great Wall; birthplace of Maharana Pratap.",
+    "ruler": "Rana Kumbha",
+    "location": "Rajsamand, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/KumbhalgarhFort.jpg",
+    "coordinates": [
+      25.147,
+      73.583
+    ],
+    "facts": [
+      "36 km long wall",
+      "UNESCO site"
+    ],
+    "significance": "Fortress of the Aravallis",
+    "relatedFigures": [
+      "maharana-pratap"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Kumbhalgarh_Fort"
+  },
+  {
+    "id": "mehrangarh",
+    "name": "Mehrangarh Fort",
+    "yearBuilt": "1459 CE",
+    "history": "Massive hill fort built by Rao Jodha overlooking Jodhpur.",
+    "ruler": "Rao Jodha of Marwar",
+    "location": "Jodhpur, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/mehrangarh-fort.jpg",
+    "coordinates": [
+      26.2983,
+      73.0187
+    ],
+    "facts": [
+      "410-foot hill",
+      "Intricate jalis and courtyards",
+      "Renowned museum collection",
+      "Seven gates"
+    ],
+    "significance": "Represents Rajput valor and culture",
+    "relatedFigures": [
+      "maharana-pratap"
+    ],
+    "relatedEvents": [
+      "haldigati"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Mehrangarh_Fort"
+  },
+  {
+    "id": "nahargarh",
+    "name": "Nahargarh Fort",
+    "yearBuilt": "1734 CE",
+    "history": "Overlooks Jaipur; part of city defenses.",
+    "ruler": "Sawai Jai Singh II",
+    "location": "Jaipur, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/nahargarhFort.jpg",
+    "coordinates": [
+      26.936,
+      75.839
+    ],
+    "facts": [
+      "Madhavendra Bhawan",
+      "City panoramas"
+    ],
+    "significance": "Crown of the Aravallis",
+    "relatedFigures": [
+      "ranjit-singh-v"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Nahargarh_Fort"
+  },
+  {
+    "id": "ranthambore",
+    "name": "Ranthambore Fort",
+    "yearBuilt": "10th century CE",
+    "history": "Hill fort within tiger reserve.",
+    "ruler": "Chauhans of Ajmer",
+    "location": "Sawai Madhopur, Rajasthan",
+    "state": "Rajasthan",
+    "region": "Northern India",
+    "image": "/images/ranthambhore-fort.jpg",
+    "coordinates": [
+      26.017,
+      76.456
+    ],
+    "facts": [
+      "Inside tiger reserve",
+      "Temples and reservoirs"
+    ],
+    "significance": "Wild history in the Aravallis",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Ranthambore_Fort"
+  },
+  {
+    "id": "rabdentse",
+    "name": "Rabdentse Ruins",
+    "yearBuilt": "17th-18th century CE",
+    "history": "Second capital of Sikkim; fortified ruins.",
+    "ruler": "Chogyal kings",
+    "location": "Pelling, Sikkim",
+    "state": "Sikkim",
+    "region": "Northeastern India",
+    "image": "/images/rabdentse.jpg",
+    "coordinates": [
+      27.301,
+      88.238
+    ],
+    "facts": [
+      "UNESCO tentative list",
+      "Overlooks Pemayangtse"
+    ],
+    "significance": "Citadel of the Chogyals",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Rabdentse_Ruins"
+  },
+  {
+    "id": "gingee",
+    "name": "Gingee Fort",
+    "yearBuilt": "9th century CE",
+    "history": "The 'Troy of the East' spread over three hills.",
+    "ruler": "Vijayanagara / Marathas / Mughals / British",
+    "location": "Villupuram, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "region": "Southern India",
+    "image": "/images/gingeeFort.jpg",
+    "coordinates": [
+      12.2546,
+      79.4174
+    ],
+    "facts": [
+      "Impregnable tri-hill complex",
+      "Kalyana Mahal"
+    ],
+    "significance": "Strategic masterpiece of the south",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Gingee_Fort"
+  },
+  {
+    "id": "thanjavur-fort",
+    "name": "Thanjavur Fort (Royal Fort Complex)",
+    "yearBuilt": "16th-17th century CE (expanded under Marathas)",
+    "history": "Fortified palace complex in Thanjavur with Maratha-era palace and Brihadeeswara Temple nearby.",
+    "ruler": "Cholas / Marathas",
+    "location": "Thanjavur, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "region": "Southern India",
+    "image": "/images/thanjavur.jpg",
+    "coordinates": [
+      10.7867,
+      79.1378
+    ],
+    "facts": [],
+    "significance": "Seat of Chola and later Maratha power",
+    "heritageStatus": "",
+    "notableFeature": "Palace Fort",
+    "relatedFigures": [
+      "rajendra-chola",
+      "ranjit-singh-iv"
+    ],
+    "relatedEvents": [
+      "haldia-temple"
+    ],
+    "moreInfo": "https://en.wikipedia.org/wiki/Thanjavur_Fort_%28Royal_Fort_Complex%29"
+  },
+  {
+    "id": "tiruchirappalli-rock-fort",
+    "name": "Tiruchirappalli Rock Fort",
+    "yearBuilt": "7th century CE (fortified later)",
+    "history": "Ancient rock-cut fort and temple complex in Tamil Nadu dominating the city skyline.",
+    "ruler": "Various (Pallavas, Cholas, later Nayaks)",
+    "location": "Tiruchirappalli, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "region": "Southern India",
+    "image": "/images/Rockfort_Main.jpg",
+    "coordinates": [
+      10.7905,
+      78.7047
+    ],
+    "facts": [],
+    "significance": "Sacred citadel and defensive rock formation",
+    "heritageStatus": "",
+    "notableFeature": "Rock Fort",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Tiruchirappalli_Rock_Fort"
+  },
+  {
+    "id": "vellore",
+    "name": "Vellore Fort",
+    "yearBuilt": "16th century CE",
+    "history": "Granite fort; site of 1806 Vellore Mutiny.",
+    "ruler": "Vijayanagara / Nayaks",
+    "location": "Vellore, Tamil Nadu",
+    "state": "Tamil Nadu",
+    "region": "Southern India",
+    "image": "/images/VelloreFort.jpg",
+    "coordinates": [
+      12.918,
+      79.133
+    ],
+    "facts": [
+      "Moat and massive ramparts",
+      "Temple, mosque, church inside"
+    ],
+    "significance": "Microcosm of India's diversity",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Vellore_Fort"
+  },
+  {
+    "id": "golconda",
+    "name": "Golconda Fort",
+    "yearBuilt": "13th century (expanded 16th-17th century)",
+    "history": "Capital of Qutb Shahi dynasty; famed for acoustics and diamond trade.",
+    "ruler": "Qutb Shahi Dynasty",
+    "location": "Hyderabad, Telangana",
+    "state": "Telangana",
+    "region": "Southern India",
+    "image": "/images/golconda-fort.jpg",
+    "coordinates": [
+      17.3833,
+      78.4011
+    ],
+    "facts": [
+      "Echo clap from entrance",
+      "Linked to Koh-i-Noor",
+      "Persian-Indian architecture",
+      "Advanced water systems"
+    ],
+    "significance": "Center of diamond trade and architectural innovation",
+    "relatedFigures": [
+      "aurangzeb",
+      "ranirudrama"
+    ],
+    "relatedEvents": [
+      "talikota"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Golconda_Fort"
+  },
+  {
+    "id": "warangal",
+    "name": "Warangal Fort",
+    "yearBuilt": "13th century CE",
+    "history": "Kakatiya-era fort famed for ornamental gateways.",
+    "ruler": "Kakatiya Dynasty",
+    "location": "Warangal, Telangana",
+    "state": "Telangana",
+    "region": "Southern India",
+    "image": "/images/warangalFort.jpg",
+    "coordinates": [
+      17.968,
+      79.601
+    ],
+    "facts": [
+      "Kakatiya Kala Thoranam",
+      "Sculpted pillars"
+    ],
+    "significance": "Legacy of Kakatiyas",
+    "relatedFigures": [
+      "ranirudrama"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Warangal_Fort"
+  },
+  {
+    "id": "neermahal",
+    "name": "Neermahal",
+    "yearBuilt": "1930 CE",
+    "history": "Water palace-fort in Rudrasagar Lake.",
+    "ruler": "Tripura Kingdom",
+    "location": "Melaghar, Tripura",
+    "state": "Tripura",
+    "region": "Northeastern India",
+    "image": "/images/NeerMahal.jpg",
+    "coordinates": [
+      23.492,
+      91.261
+    ],
+    "facts": [
+      "Lake palace",
+      "Indo-Islamic style"
+    ],
+    "significance": "Lake jewel of Tripura",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Neermahal"
+  },
+  {
+    "id": "agra-fort",
+    "name": "Agra Fort",
+    "yearBuilt": "1565-1573 CE",
+    "history": "Walled city and seat of Mughal power before Delhi.",
+    "ruler": "Akbar",
+    "location": "Agra, Uttar Pradesh",
+    "state": "Uttar Pradesh",
+    "region": "Northern India",
+    "image": "/images/agra-fort.jpg",
+    "coordinates": [
+      27.1795,
+      78.0211
+    ],
+    "facts": [
+      "UNESCO World Heritage",
+      "Red sandstone ramparts"
+    ],
+    "significance": "Citadel of the Mughals",
+    "relatedFigures": [
+      "akbar",
+      "shah-jahan"
+    ],
+    "relatedEvents": [
+      "agra-fort-seized"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Agra_Fort"
+  },
+  {
+    "id": "allahabad-fort",
+    "name": "Allahabad Fort",
+    "yearBuilt": "1583 CE",
+    "history": "Fort at confluence of Ganga and Yamuna.",
+    "ruler": "Akbar",
+    "location": "Prayagraj, Uttar Pradesh",
+    "state": "Uttar Pradesh",
+    "region": "Northern India",
+    "image": "/images/allahabadFort.jpg",
+    "coordinates": [
+      25.43,
+      81.873
+    ],
+    "facts": [
+      "Triveni Sangam",
+      "Ashokan pillar"
+    ],
+    "significance": "Strategic riverine stronghold",
+    "relatedFigures": [
+      "akbar",
+      "ashoka"
+    ],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Allahabad_Fort"
+  },
+  {
+    "id": "jhansi",
+    "name": "Jhansi Fort",
+    "yearBuilt": "17th century CE",
+    "history": "Stronghold associated with Rani Lakshmibai.",
+    "ruler": "Maratha/Bundela",
+    "location": "Jhansi, Uttar Pradesh",
+    "state": "Uttar Pradesh",
+    "region": "Northern India",
+    "image": "/images/jhansi-fort.jpg",
+    "coordinates": [
+      25.458,
+      78.579
+    ],
+    "facts": [
+      "Site of 1857 battles",
+      "Panoramic city views"
+    ],
+    "significance": "Symbol of resistance",
+    "relatedFigures": [
+      "rani-lakshmibai",
+      "tantia-tope"
+    ],
+    "relatedEvents": [
+      "panipat-third"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Jhansi_Fort"
+  },
+  {
+    "id": "pithoragarh",
+    "name": "Pithoragarh Fort",
+    "yearBuilt": "18th century CE",
+    "history": "Hill fort rebuilt by the Gorkhas.",
+    "ruler": "Gorkha rulers",
+    "location": "Pithoragarh, Uttarakhand",
+    "state": "Uttarakhand",
+    "region": "Northern India",
+    "image": "/images/PithoragarhFort.jpg",
+    "coordinates": [
+      29.583,
+      80.217
+    ],
+    "facts": [
+      "Overlooks Saur valley"
+    ],
+    "significance": "Watch on the Kumaon",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Pithoragarh_Fort"
+  },
+  {
+    "id": "fort-william",
+    "name": "Fort William",
+    "yearBuilt": "1696-1706 CE",
+    "history": "British fortification anchoring Calcutta.",
+    "ruler": "British East India Company",
+    "location": "Kolkata, West Bengal",
+    "state": "West Bengal",
+    "region": "Eastern India",
+    "image": "/images/Fort_William.jpg",
+    "coordinates": [
+      22.558,
+      88.336
+    ],
+    "facts": [
+      "Star-shaped fort",
+      "On the Hooghly"
+    ],
+    "significance": "Colonial stronghold in Bengal",
+    "relatedFigures": [],
+    "relatedEvents": [
+      "fort-william-founded"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Fort_William"
+  },
+  {
+    "id": "murshidabad",
+    "name": "Murshidabad (Kila Nizamat)",
+    "yearBuilt": "18th century CE",
+    "history": "Nawab's palace and fortifications.",
+    "ruler": "Nawabs of Bengal",
+    "location": "Murshidabad, West Bengal",
+    "state": "West Bengal",
+    "region": "Eastern India",
+    "image": "/images/Nizamat-Kila.jpg",
+    "coordinates": [
+      24.186,
+      88.271
+    ],
+    "facts": [
+      "Hazarduari Palace",
+      "Imambara"
+    ],
+    "significance": "Seat of Bengal Nawabs",
+    "relatedFigures": [],
+    "relatedEvents": [
+      "plassey-battle",
+      "buxar-battle"
+    ],
+    "heritageStatus": "",
+    "notableFeature": "",
+    "moreInfo": "https://en.wikipedia.org/wiki/Murshidabad_%28Kila_Nizamat%29"
+  },
+  {
+    "id": 83,
+    "name": "Sri Venkateswara (Tirupati Balaji) Temple",
+    "yearBuilt": null,
+    "history": "An ancient Vaishnavite shrine revered in the Alvar hymns, with endowments and expansions under Pallava, Chola, Pandya, and Vijayanagara rulers. The temple complex developed into a major pan-Indian pilgrimage center with a continuous tradition of worship and charity.",
+    "ruler": null,
+    "location": "Tirumala Hills, near Tirupati",
+    "state": "Andhra Pradesh",
+    "region": null,
+    "image": [
+      "/images/tirupati-balaji-temple-new.jpg"
+    ],
+    "coordinates": "Tirumala Hills, near Tirupati",
+    "facts": [
+      "Deity: Lord Venkateswara (Vishnu)",
+      "Pilgrimage peak seasons around Brahmotsavam",
+      "Tirumala Tirupati Devasthanams (TTD) administration"
+    ],
+    "significance": "Among the most visited pilgrimage sites in the world, central to Sri Vaishnavism, with elaborate rituals, large scale annadanam, and enduring endowments supporting social and religious activities.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Sri_Venkateswara_%28Tirupati_Balaji%29_Temple"
+  },
+  {
+    "id": 84,
+    "name": "Kashi Vishwanath Temple",
+    "yearBuilt": null,
+    "history": "A Jyotirlinga shrine with a recorded history stretching over a millennium, witnessing repeated destruction and rebuilding. The present sanctum and precincts reflect significant 18th-century patronage by Ahilyabai Holkar, with recent corridor development enhancing access to the ghats.",
+    "ruler": null,
+    "location": "Old city, on the western bank of the Ganga",
+    "state": "Uttar Pradesh",
+    "region": null,
+    "image": [
+      "/images/Kashi_Vishwanath_Temple.jpg"
+    ],
+    "coordinates": "Old city, on the western bank of the Ganga",
+    "facts": [
+      "Deity: Lord Shiva (Vishwanath)",
+      "Linked to Ganga ghats via Kashi Vishwanath Corridor",
+      "Major festivals: Mahashivaratri, Dev Deepawali"
+    ],
+    "significance": "One of the twelve Jyotirlingas; central to Shaiva traditions and the sacred geography of Varanasi; associated with moksha beliefs and continuous ritual life along the Ganga.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+  },
+  {
+    "id": 85,
+    "name": "Somnath Temple",
+    "yearBuilt": null,
+    "history": "Revered Jyotirlinga site with a long record of plunder and reconstruction across medieval centuries. The modern temple follows Chalukyan (Maru-Gurjara) style, rebuilt mid-20th century, continuing an unbroken tradition of worship at the sacred seashore.",
+    "ruler": null,
+    "location": "Saurashtra coast",
+    "state": "Gujarat",
+    "region": null,
+    "image": [
+      "/images/Somnath.jpg"
+    ],
+    "coordinates": "Saurashtra coast",
+    "facts": [
+      "Deity: Lord Shiva (Somnath)",
+      "Architecture: Maru-Gurjara revival",
+      "Nearby: Prabhas Patan museum"
+    ],
+    "significance": "Symbol of resilience and sacred continuity; a principal Shaiva pilgrimage destination on India’s western seaboard.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Somnath_Temple"
+  },
+  {
+    "id": 86,
+    "name": "Dwarkadhish Temple",
+    "yearBuilt": null,
+    "history": "Principal Krishna temple of western India, associated with the legendary city of Dvaraka. The multi-tiered shikhara and riverfront ghats attest to long-standing maritime and pilgrimage connections.",
+    "ruler": null,
+    "location": "Gomti creek, Arabian Sea coast",
+    "state": "Gujarat",
+    "region": null,
+    "image": [
+      "/images/gomti-ghat.jpg"
+    ],
+    "coordinates": "Gomti creek, Arabian Sea coast",
+    "facts": [
+      "Deity: Krishna as Dwarkadhish",
+      "Char Dham and Sapta Puri association",
+      "Flag hoisting ritual multiple times daily"
+    ],
+    "significance": "One of the Char Dham; major Vaishnavite center with coastal pilgrimage traditions.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple"
+  },
+  {
+    "id": 87,
+    "name": "Jagannath Temple, Puri",
+    "yearBuilt": null,
+    "history": "Iconic Vaishnavite temple founded under the Eastern Ganga rulers, with wooden deities ritually replaced in the Nabakalebara. The Rath Yatra tradition structures the city’s ceremonial calendar and economy.",
+    "ruler": null,
+    "location": "Grand Road (Bada Danda)",
+    "state": "Odisha",
+    "region": null,
+    "image": [
+      "/images/bada-danda.jpg"
+    ],
+    "coordinates": "Grand Road (Bada Danda)",
+    "facts": [
+      "Deities: Jagannath, Balabhadra, Subhadra",
+      "Rath Yatra annual chariot festival",
+      "Large-scale mahaprasad traditions"
+    ],
+    "significance": "One of the Char Dham; center of the Rath Yatra; distinctive kitchen traditions and monastic networks.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Jagannath_Temple%2C_Puri"
+  },
+  {
+    "id": 88,
+    "name": "Shri Kedarnath Temple",
+    "yearBuilt": null,
+    "history": "A high Himalayan Jyotirlinga shrine with stone masonry resilient to harsh climates. The temple and town have undergone significant restorations following natural disasters, preserving ancient pilgrimage circuits.",
+    "ruler": null,
+    "location": "Mandakini valley, near Chorabari Glacier",
+    "state": "Uttarakhand",
+    "region": null,
+    "image": [
+      "/images/kedarnath.jpg"
+    ],
+    "coordinates": "Mandakini valley, near Chorabari Glacier",
+    "facts": [
+      "Altitude ~3,583 m; seasonal access",
+      "Portions of the approach involve trekking",
+      "Priestly traditions with historical links to South India"
+    ],
+    "significance": "Part of Char Dham and Panch Kedar; central to Himalayan Shaivism and seasonal transhumant pilgrimage routes.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Shri_Kedarnath_Temple"
+  },
+  {
+    "id": 89,
+    "name": "Badrinath Temple",
+    "yearBuilt": null,
+    "history": "Vaishnavite temple with associations to Adi Shankaracharya’s revival of pilgrimage circuits. The colorful façade reflects later aesthetic layers over an ancient sanctum.",
+    "ruler": null,
+    "location": "Alaknanda valley",
+    "state": "Uttarakhand",
+    "region": null,
+    "image": [
+      "/images/badrinath-temple.jpg"
+    ],
+    "coordinates": "Alaknanda valley",
+    "facts": [
+      "Deity: Badri Vishal (Vishnu)",
+      "Portal closure in winter; idol moved to Jyotirmath",
+      "Tapt Kund hot springs nearby"
+    ],
+    "significance": "Char Dham (Himalayan); focal point for seasonal yatra in Garhwal.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Badrinath_Temple"
+  },
+  {
+    "id": 90,
+    "name": "Ramanathaswamy Temple",
+    "yearBuilt": null,
+    "history": "A sacred Shaiva site linked to Ramayana pilgrimage lore. Noted for its long pillared corridors and ritual wells used in ablutions.",
+    "ruler": null,
+    "location": "Pamban Island",
+    "state": "Tamil Nadu",
+    "region": null,
+    "image": [
+      "/images/Rameswaram.jpg"
+    ],
+    "coordinates": "Pamban Island",
+    "facts": [
+      "Deity: Lord Shiva (Ramanathaswamy)",
+      "One of the longest temple corridors",
+      "Associated with 22 tirtha wells"
+    ],
+    "significance": "Part of Char Dham; key node in southern coastal pilgrimage networks.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple"
+  },
+  {
+    "id": 91,
+    "name": "Meenakshi Amman Temple",
+    "yearBuilt": null,
+    "history": "A monumental Dravidian complex centered on Meenakshi (Parvati) and Sundareshwarar (Shiva), showcasing Nayak-period urban planning, gopuram art, and ritual economy intertwined with the city’s identity.",
+    "ruler": null,
+    "location": "Historic core of Madurai",
+    "state": "Tamil Nadu",
+    "region": null,
+    "image": [
+      "/images/Architecture_Main.jpg"
+    ],
+    "coordinates": "Historic core of Madurai",
+    "facts": [
+      "Twin sanctums for Meenakshi and Sundareshwarar",
+      "Multiple soaring gopurams with stucco iconography",
+      "Historic temple tanks and mandapas"
+    ],
+    "significance": "Iconic example of Tamil temple architecture; hub of festivals like Meenakshi Thirukalyanam.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Meenakshi_Amman_Temple"
+  },
+  {
+    "id": 92,
+    "name": "Brihadeeswarar (Thanjavur Big) Temple",
+    "yearBuilt": null,
+    "history": "Chola masterpiece in granite, part of the ‘Great Living Chola Temples’ UNESCO ensemble. The vimana dominates the flat deltaic landscape, reflecting imperial temple-building and endowment systems.",
+    "ruler": null,
+    "location": "Kaveri delta",
+    "state": "Tamil Nadu",
+    "region": null,
+    "image": [
+      "/images/Brihadeeswara.jpg"
+    ],
+    "coordinates": "Kaveri delta",
+    "facts": [
+      "UNESCO: Great Living Chola Temples",
+      "Granite vimana ~66m",
+      "Rich epigraphic corpus on temple walls"
+    ],
+    "significance": "Benchmark of Chola architecture; key to understanding South Asian temple urbanism and inscriptions.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Brihadeeswarar_%28Thanjavur_Big%29_Temple"
+  },
+  {
+    "id": 93,
+    "name": "Shree Siddhivinayak Temple",
+    "yearBuilt": null,
+    "history": "Prominent Ganesh temple evolving from a modest shrine to a major urban pilgrimage destination, supported by community endowments and modern trust management.",
+    "ruler": null,
+    "location": "Prabhadevi",
+    "state": "Maharashtra",
+    "region": null,
+    "image": [
+      "/images/siddhivinayak.jpg"
+    ],
+    "coordinates": "Prabhadevi",
+    "facts": [
+      "Deity: Ganesha (Siddhivinayak)",
+      "High urban footfall; organized queues",
+      "Active charitable initiatives"
+    ],
+    "significance": "Cultural landmark for Mumbai; associated with Ganesh Chaturthi and daily darshan by lakhs of devotees.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Shree_Siddhivinayak_Temple"
+  },
+  {
+    "id": 94,
+    "name": "Shri Sai Baba Temple, Shirdi",
+    "yearBuilt": null,
+    "history": "Shrine complex around the samadhi of Sai Baba of Shirdi, a 19th–20th century spiritual figure revered across communities. The complex expanded with pilgrim facilities and charitable institutions.",
+    "ruler": null,
+    "location": "Ahmednagar district",
+    "state": "Maharashtra",
+    "region": null,
+    "image": [
+      "/images/Shirdi.jpg"
+    ],
+    "coordinates": "Ahmednagar district",
+    "facts": [
+      "Samadhi Mandir is central shrine",
+      "Daily aarti rituals draw large crowds",
+      "Managed by Shirdi Sai Baba Sansthan"
+    ],
+    "significance": "Pan-Indian pilgrimage center transcending sectarian lines; hub for social service initiatives.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Shri_Sai_Baba_Temple%2C_Shirdi"
+  },
+  {
+    "id": 95,
+    "name": "Shree Jagat Shiromani Temple",
+    "yearBuilt": null,
+    "history": "Vaishnavite temple known for distinctive architecture and legends linking Krishna and Meera. Serves as a cultural complement to the nearby hill fort landscape.",
+    "ruler": null,
+    "location": "Near Amer Fort, Jaipur district",
+    "state": "Rajasthan",
+    "region": null,
+    "image": [
+      "/images/Jagat-Shiromani-Jaipur.jpg"
+    ],
+    "coordinates": "Near Amer Fort, Jaipur district",
+    "facts": [
+      "Proximity to Amer Fort",
+      "Associated with local royal patronage",
+      "Carved stone toranas and panels"
+    ],
+    "significance": "Integrates sacred and defensive landscapes around Amer; noteworthy stone carving and iconography.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Shree_Jagat_Shiromani_Temple"
+  },
+  {
+    "id": 96,
+    "name": "Lingaraja Temple",
+    "yearBuilt": null,
+    "history": "Quintessential Kalinga architecture with towering deul and mandapas, anchoring Bhubaneswar’s ‘Temple City’ identity.",
+    "ruler": null,
+    "location": "Old Town",
+    "state": "Odisha",
+    "region": null,
+    "image": [
+      "/images/lingaraja-temple.jpg"
+    ],
+    "coordinates": "Old Town",
+    "facts": [
+      "Deity: Harihara (Shiva-Vishnu form)",
+      "Prominent Rath Yatra of Bhubaneswar",
+      "Sandstone construction with sculptural program"
+    ],
+    "significance": "Pinnacle of Odisha’s medieval temple style; continuous ritual and festival cycles.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Lingaraja_Temple"
+  },
+  {
+    "id": 97,
+    "name": "Sun Temple, Konark",
+    "yearBuilt": null,
+    "history": "World Heritage Site conceived as a colossal chariot of the Sun God with twelve pairs of stone wheels. Though partially in ruins, it remains a high point of medieval temple art.",
+    "ruler": null,
+    "location": "Coastal Odisha near Puri",
+    "state": "Odisha",
+    "region": null,
+    "image": [
+      "/images/konark-temple.jpg"
+    ],
+    "coordinates": "Coastal Odisha near Puri",
+    "facts": [
+      "Wheel dials function as sundials",
+      "Konark Dance Festival nearby",
+      "Archaeological conservation in progress"
+    ],
+    "significance": "UNESCO landmark; key to understanding Odisha’s iconography and coastal trade-pilgrimage routes.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Sun_Temple%2C_Konark"
+  },
+  {
+    "id": 98,
+    "name": "Akshardham Temple (Delhi)",
+    "yearBuilt": null,
+    "history": "Modern temple complex celebrating Hindu art and values, featuring intricately carved sandstone and marble, exhibitions, and large-scale gardens.",
+    "ruler": null,
+    "location": "NH 24, near Yamuna",
+    "state": "Delhi",
+    "region": null,
+    "image": [
+      "/images/Akshardham-Temple.jpg"
+    ],
+    "coordinates": "NH 24, near Yamuna",
+    "facts": [
+      "Managed by BAPS Swaminarayan Sanstha",
+      "Sound-and-light shows and exhibitions",
+      "Large stepwell-style yagnapurush kund"
+    ],
+    "significance": "Prominent contemporary pilgrimage and cultural campus blending traditional aesthetics with modern amenities.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Akshardham_Temple_%28Delhi%29"
+  },
+  {
+    "id": 99,
+    "name": "Banke Bihari Temple",
+    "yearBuilt": null,
+    "history": "A beloved Krishna temple associated with the Nimbarka Sampradaya and living traditions of kirtan and seva in Braj.",
+    "ruler": null,
+    "location": "Seva Kunj area",
+    "state": "Uttar Pradesh",
+    "region": null,
+    "image": [
+      "/images/banke-bihari-temple.jpg"
+    ],
+    "coordinates": "Seva Kunj area",
+    "facts": [
+      "Deity: Banke Bihari (Krishna)",
+      "Distinct curtains ritual during darshan",
+      "Proximity to multiple ISKCON centers"
+    ],
+    "significance": "Central to Braj bhakti circuits and Janmashtami celebrations.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Banke_Bihari_Temple"
+  },
+  {
+    "id": 100,
+    "name": "Mahakaleshwar Temple",
+    "yearBuilt": null,
+    "history": "One of the twelve Jyotirlingas with the unique bhasma aarti tradition, integrated into the sacred geography of Ujjain’s Kumbh (Simhastha).",
+    "ruler": null,
+    "location": "Near Shipra river, Ujjan",
+    "state": "Madhya Pradesh",
+    "region": null,
+    "image": [
+      "/images/Mahakaleshwar.jpg"
+    ],
+    "coordinates": "Near Shipra river, Ujjan",
+    "facts": [
+      "Bhasma aarti at dawn",
+      "Connected to Simhastha Kumbh",
+      "Underground garbhagriha features"
+    ],
+    "significance": "Major Shaiva site; continuous ritual cycle and festival calendar.",
+    "relatedFigures": null,
+    "relatedEvents": null,
+    "heritageStatus": null,
+    "notableFeature": null,
+    "type": "temple",
+    "moreInfo": "https://en.wikipedia.org/wiki/Mahakaleshwar_Temple"
+  },
+  {
+    "id": "vaishno-devi",
+    "name": "Vaishno Devi Temple",
+    "yearBuilt": "Ancient",
+    "history": "Nestled in the Trikuta Mountains, Vaishno Devi is one of the most revered Hindu temples dedicated to the goddess Mahalakshmi. The shrine is located in a holy cave, and pilgrims undertake a trek of about 12 km to reach it. The origin of the temple is shrouded in mystery, but it is believed to be millions of years old.",
+    "ruler": "N/A",
+    "location": "Katra, Jammu and Kashmir",
+    "state": "Jammu and Kashmir",
+    "region": "Northern India",
+    "image": "/images/vaishnodeviT.jpg",
+    "coordinates": [33.029, 74.947],
+    "facts": [
+      "The temple is one of the 108 Shakti Peethas.",
+      "Instead of a statue, the sanctum sanctorum has three natural rock formations called Pindies, representing the three goddesses.",
+      "It is one of the most visited pilgrimage sites in India, attracting millions of devotees every year."
+    ],
+    "significance": "Vaishno Devi is a major pilgrimage destination, believed to be a place where wishes are fulfilled. The arduous trek is seen as an act of faith and devotion.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "Major Pilgrimage Site",
+    "notableFeature": "Cave Shrine",
+    "moreInfo": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple"
+  },
+  {
+    "id": "amarnath-cave",
+    "name": "Amarnath Cave Temple",
+    "yearBuilt": "Ancient",
+    "history": "Sacred cave temple dedicated to Lord Shiva with a naturally forming ice lingam.",
+    "ruler": "Hindu sages",
+    "location": "Pahalgam",
+    "state": "Jammu & Kashmir",
+    "region": "Northern India",
+    "image": "/images/amarnath.jpg",
+    "coordinates": [34.215, 75.505],
+    "facts": [
+      "Ice Shivling forms naturally",
+      "Accessible during Amarnath Yatra"
+    ],
+    "significance": "Important Himalayan pilgrimage held annually in July-August.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "Major Pilgrimage Site",
+    "notableFeature": "Ice Lingam",
+    "moreInfo": "https://en.wikipedia.org/wiki/Amarnath_temple"
+  },
+  {
+    "id": "kamakhya-temple",
+    "name": "Kamakhya Temple",
+    "yearBuilt": "Ancient",
+    "history": "Important Shakti Peetha dedicated to Goddess Kamakhya, associated with fertility rituals.",
+    "ruler": "Ahom, Koch rulers",
+    "location": "Guwahati",
+    "state": "Assam",
+    "region": "Northeastern India",
+    "image": "/images/Kamakhya.jpg",
+    "coordinates": [26.166, 91.705],
+    "facts": [
+      "Ambubachi Mela festival",
+      "One of the oldest temples of Assam"
+    ],
+    "significance": "Major Shakti Peetha and Tantric center.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "Major Pilgrimage Site",
+    "notableFeature": "Shakti Peetha",
+    "moreInfo": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+  },
+  {
+    "id": "padmanabhaswamy-temple",
+    "name": "Padmanabhaswamy Temple",
+    "yearBuilt": "Ancient; rebuilt 18th century",
+    "history": "Vaishnavite temple dedicated to Lord Vishnu reclining on Ananta.",
+    "ruler": "Travancore royals",
+    "location": "Thiruvananthapuram",
+    "state": "Kerala",
+    "region": "Southern India",
+    "image": "/images/Padmanabham.jpg",
+    "coordinates": [8.482, 76.943],
+    "facts": [
+      "Blend of Chera and Dravidian styles",
+      "Managed by Travancore royal family trust"
+    ],
+    "significance": "Known for its immense wealth and treasure vaults.",
+    "relatedFigures": [],
+    "relatedEvents": [],
+    "heritageStatus": "Major Pilgrimage Site",
+    "notableFeature": "Treasure Vaults",
+    "moreInfo": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple"
+  }
+]

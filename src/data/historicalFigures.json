@@ -1,0 +1,2574 @@
+[
+  {
+    "id": "shivaji",
+    "name": "Chhatrapati Shivaji Maharaj",
+    "title": "Founder of Maratha Empire",
+    "birthYear": 1630,
+    "deathYear": 1680,
+    "biography": "Chhatrapati Shivaji Maharaj was the founder of the Maratha Empire in western India. Born at Shivneri Fort, he established a competent and progressive civil administration with well-structured administrative institutions. He revived ancient Hindu political traditions and court conventions, and promoted the use of Marathi and Sanskrit in his administration. Shivaji innovated military tactics, pioneering guerrilla warfare methods (Shiva sutra or ganimi kava) which leveraged strategic factors like geography, speed, and surprise to defeat larger and more powerful enemies. He built a powerful navy and erected a series of sea forts to protect his coastline. His coronation in 1674 at Raigad marked the formal establishment of the Maratha Empire.",
+    "achievements": [
+      "Established independent Maratha kingdom against Mughal and Bijapur Sultanate opposition",
+      "Created Ashta Pradhan (Council of Eight Ministers) system of administration",
+      "Built network of over 300 forts across Western Ghats and Konkan coast",
+      "Pioneered innovative naval strategies and built first Maratha naval fleet",
+      "Implemented progressive revenue policies based on Ryotwari system",
+      "Promoted religious tolerance and protected places of worship of all faiths",
+      "Established efficient intelligence network and spy system"
+    ],
+    "image": "/images/Chhatrapati.jpg",
+    "quote": "Self-confidence provides strength and power gives victory.",
+    "timeline": [
+      {"year": 1630, "event": "Born at Shivneri Fort to Shahaji Bhosale and Jijabai"},
+      {"year": 1645, "event": "Took oath of Swarajya (self-rule) at Raireshwar temple"},
+      {"year": 1646, "event": "Captured Torna Fort, his first military achievement"},
+      {"year": 1659, "event": "Defeated and killed Afzal Khan in legendary encounter at Pratapgad"},
+      {"year": 1660, "event": "Escape from Panhala Fort during siege by Siddi Jauhar"},
+      {"year": 1664, "event": "Sacked Surat, the wealthy Mughal port city"},
+      {"year": 1666, "event": "Daring escape from Agra after being imprisoned by Aurangzeb"},
+      {"year": 1670, "event": "Recaptured all forts lost to Mughals in previous years"},
+      {"year": 1674, "event": "Grand coronation at Raigad as Chhatrapati (paramount sovereign)"},
+      {"year": 1676, "event": "Expanded empire to southern India through Karnatak campaign"},
+      {"year": 1680, "event": "Passed away at Raigad after brief illness"}
+    ],
+    "relatedForts": ["raigad"],
+    "relatedEvents": ["shivaji-coronation"],
+    "moreInfo": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Maharaj"
+  },
+  {
+    "id": "akbar",
+    "name": "Emperor Akbar",
+    "title": "The Great Mughal Emperor",
+    "birthYear": 1542,
+    "deathYear": 1605,
+    "biography": "Jalal-ud-din Muhammad Akbar, known as Akbar the Great, was the third Mughal emperor who ruled from 1556 to 1605. He succeeded his father Humayun at the young age of 13 under the regency of Bairam Khan. Akbar significantly expanded the Mughal Empire to include nearly all of the Indian subcontinent north of the Godavari River. He established a centralized system of administration and adopted policies that won the loyalty of his non-Muslim subjects. Akbar abolished the jizya tax on non-Muslims and appointed them to high civil and military posts. His reign saw the flourishing of art, culture, and architecture, with the development of the distinctive Mughal style. Akbar initiated a syncretic religion called Din-i Ilahi, incorporating elements from various faiths. His administration introduced the Mansabdari system, a unique military-civil bureaucracy that became the backbone of Mughal administration.",
+    "achievements": [
+      "Expanded Mughal Empire to cover most of northern and central India",
+      "Estained efficient administrative system with centralized bureaucracy",
+      "Introduced Mansabdari system for military and civil administration",
+      "Implemented progressive land revenue system (Zabt and Dahsala)",
+      "Built Fatehpur Sikri as new capital showcasing Mughal architecture",
+      "Promoted religious tolerance and interfaith dialogue at Ibadat Khana",
+      "Patronized arts, leading to development of Mughal painting style",
+      "Established translation bureau for Sanskrit and Persian works"
+    ],
+    "image": "/images/akbar.jpg",
+    "quote": "A monarch should be ever intent on conquest, otherwise his neighbors rise in arms against him.",
+    "timeline": [
+      {"year": 1542, "event": "Born in Umerkot (now in Pakistan) to Humayun and Hamida Banu Begum"},
+      {"year": 1556, "event": "Ascended throne at age 13 after Humayun's death"},
+      {"year": 1556, "event": "Won Second Battle of Panipat against Hemu, securing Mughal rule"},
+      {"year": 1560, "event": "Assumed full imperial powers, ending Bairam Khan's regency"},
+      {"year": 1562, "event": "Married Rajput princess Jodha Bai, beginning alliance with Rajputs"},
+      {"year": 1565, "event": "Began expansion into Deccan region"},
+      {"year": 1571, "event": "Founded Fatehpur Sikri as new capital"},
+      {"year": 1575, "event": "Established Ibadat Khana (House of Worship) for religious discussions"},
+      {"year": 1582, "event": "Promulgated Din-i Ilahi syncretic religious movement"},
+      {"year": 1585, "event": "Shifted capital to Lahore to oversee northwest frontier"},
+      {"year": 1601, "event": "Conquered Khandesh and parts of Ahmadnagar Sultanate"},
+      {"year": 1605, "event": "Died at Agra after 49-year reign, buried at Sikandra"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Emperor_Akbar"
+  },
+  {
+    "id": "ashoka",
+    "name": "Emperor Ashoka",
+    "title": "Mauryan Emperor",
+    "birthYear": 304,
+    "deathYear": 232,
+    "biography": "Ashoka, also known as Ashoka the Great, was an Indian emperor of the Maurya Dynasty who ruled almost all of the Indian subcontinent from c. 268 to 232 BCE. The grandson of Chandragupta Maurya, Ashoka expanded the empire to include most of South Asia from present-day Afghanistan to Bangladesh. After his bloody conquest of Kalinga (modern Odisha), Ashoka embraced Buddhism and dedicated his life to the propagation of dharma (righteousness). He established monuments marking several significant sites in the life of Gautama Buddha and sent Buddhist missionaries to various regions including Sri Lanka, Central Asia, and Southeast Asia. Ashoka's edicts, inscribed on pillars and rocks throughout his empire, provide insight into his reign and philosophy. His administration saw extensive public works projects, including hospitals, roads, and rest houses for travelers.",
+    "achievements": [
+      "Spread Buddhism across Asia through missionary efforts",
+      "Erected pillars and rock edicts across empire spreading moral code",
+      "Established free hospitals and veterinary clinics",
+      "Built extensive road network with rest houses and wells",
+      "Promoted religious tolerance and non-violence after Kalinga war",
+      "Created efficient administrative system with Dhamma Mahamatras",
+      "Developed advanced irrigation systems for agriculture",
+      "Standardized weights and measures across empire"
+    ],
+    "image": "/images/ashoka.jpg",
+    "quote": "Conquest by dharma is true conquest.",
+    "timeline": [
+      {"year": 304, "event": "Born to Emperor Bindusara and Subhadrangi"},
+      {"year": 273, "event": "Succeeded to throne after violent succession struggle"},
+      {"year": 265, "event": "Completed consolidation of Mauryan Empire"},
+      {"year": 261, "event": "Fought devastating Kalinga War resulting in massive casualties"},
+      {"year": 260, "event": "Embraced Buddhism after remorse over Kalinga carnage"},
+      {"year": 258, "event": "Began issuing edicts on pillars and rocks throughout empire"},
+      {"year": 250, "event": "Sent Buddhist missionaries including son Mahinda to Sri Lanka"},
+      {"year": 240, "event": "Convened Third Buddhist Council at Pataliputra"},
+      {"year": 232, "event": "Died after 40-year reign, empire divided among grandsons"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Emperor_Ashoka"
+  },
+  {
+    "id": "rani-lakshmibai",
+    "name": "Rani Lakshmibai of Jhansi",
+    "title": "Queen of Jhansi",
+    "birthYear": 1828,
+    "deathYear": 1858,
+    "biography": "Rani Lakshmibai, the Queen of Jhansi, was one of the leading figures of the Indian Rebellion of 1857 and became a symbol of resistance to British rule in India. Born Manikarnika Tambe in Varanasi, she was married to Maharaja Gangadhar Rao Newalkar of Jhansi at age 14. After her husband's death in 1853, the British East India Company, under Governor-General Lord Dalhousie, applied the Doctrine of Lapse to annex Jhansi. Rani Lakshmibai refused to cede control and joined the rebellion when it reached Jhansi in 1857. She led her forces against the British in a series of battles, displaying remarkable military leadership. After Jhansi fell to British forces, she escaped to Kalpi and later Gwalior, continuing her resistance. Her death in battle at Gwalior made her a martyr and national heroine.",
+    "achievements": [
+      "Led defense of Jhansi against British forces during 1857 uprising",
+      "Organized and trained women's wing of Jhansi army (Durgavasi Dal)",
+      "Formed alliances with other rebel leaders like Tantia Tope and Nana Saheb",
+      "Became enduring symbol of Indian resistance to colonial rule",
+      "Administered Jhansi efficiently during her regency",
+      "Modernized Jhansi's military with European-style training",
+      "Protected citizens of Jhansi during turbulent period"
+    ],
+    "image": "/images/Rani-Laxmi-Bai3.jpg",
+    "quote": "I shall not surrender my Jhansi. If you want it, come and take it!",
+    "timeline": [
+      {"year": 1828, "event": "Born as Manikarnika Tambe in Varanasi"},
+      {"year": 1842, "event": "Married Maharaja Gangadhar Rao Newalkar of Jhansi"},
+      {"year": 1851, "event": "Gave birth to son Damodar Rao who died at four months"},
+      {"year": 1853, "event": "Husband died, adopted Damodar Rao as heir"},
+      {"year": 1854, "event": "British annexed Jhansi under Doctrine of Lapse"},
+      {"year": 1857, "event": "Assumed control of Jhansi after outbreak of rebellion"},
+      {"year": 1858, "event": "Successfully defended Jhansi against Company forces for two weeks"},
+      {"year": 1858, "event": "Escaped to Kalpi after fall of Jhansi, continued resistance"},
+      {"year": 1858, "event": "Died fighting British forces at Kotah-ki-Serai near Gwalior"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Rani_Lakshmibai_of_Jhansi"
+  },
+  {
+    "id": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "title": "Revolutionary",
+    "birthYear": 1907,
+    "deathYear": 1931,
+    "biography": "Bhagat Singh was an Indian socialist revolutionary whose acts of violence against the British government and execution at age 23 made him a folk hero of the Indian independence movement. Born into a Sikh family in Punjab, he was influenced by socialist and anarchist ideas from a young age. Disillusioned with Mahatma Gandhi's non-violent resistance, Singh advocated violent revolution to overthrow colonial rule. He was involved in the murder of British police officer John Saunders in 1928 (mistaken for James Scott who had ordered lathi charge leading to Lala Lajpat Rai's death) and the 1929 Central Assembly bombing in Delhi to protest repressive laws. While in jail, he organized hunger strikes to protest prisoner mistreatment. His trial and subsequent execution turned him into a martyr and inspired generations of Indians to join the freedom struggle.",
+    "achievements": [
+      "Founded Naujawan Bharat Sabha to organize youth for independence struggle",
+      "Participated in Lahore Conspiracy Case against British rule",
+      "Bombed Central Legislative Assembly to protest Public Safety Bill",
+      "Used trial as platform to spread revolutionary ideas through court statements",
+      "Authored influential essays on anarchism and revolution while imprisoned",
+      "Organized historic jail hunger strike demanding better conditions for Indian prisoners",
+      "Became iconic martyr whose death galvanized independence movement"
+    ],
+    "image": "/images/bhagatSing.jpg",
+    "quote": "They may kill me, but they cannot kill my ideas. They can crush my body, but they will not be able to crush my spirit.",
+    "timeline": [
+      {"year": 1907, "event": "Born in Banga village, Punjab (now in Pakistan)"},
+      {"year": 1919, "event": "Visited Jallianwala Bagh hours after massacre, deeply affected"},
+      {"year": 1923, "event": "Joined National College Lahore, influenced by revolutionary ideas"},
+      {"year": 1926, "event": "Founded Naujawan Bharat Sabha (Indian Youth Society)"},
+      {"year": 1928, "event": "Involved in killing of British police officer J.P. Saunders"},
+      {"year": 1929, "event": "Bombed Central Legislative Assembly with Batukeshwar Dutt"},
+      {"year": 1929, "event": "Arrested and tried in Lahore Conspiracy Case"},
+      {"year": 1931, "event": "Executed by hanging in Lahore Jail at age 23"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Bhagat_Singh"
+  },
+  {
+    "id": "maharana-pratap",
+    "name": "Maharana Pratap",
+    "title": "Rajput ruler of Mewar",
+    "birthYear": 1540,
+    "deathYear": 1597,
+    "biography": "Maharana Pratap Singh, the 13th king of Mewar in Rajasthan, is celebrated as a symbol of Rajput valor and resistance against Mughal expansion. He ascended the throne in 1572 after his father Udai Singh II's death, inheriting a kingdom under constant threat from Emperor Akbar's expansionist policies. Pratap refused to submit to Mughal authority, unlike many contemporary Rajput rulers who formed alliances through marriage. His most famous battle was the Battle of Haldighati in 1576 against Mughal forces led by Man Singh I of Amber. Though technically a Mughal victory, Pratap escaped and continued his resistance through guerrilla warfare from the Aravalli hills. For years, he lived in extreme hardship, famously surviving on jungle produce, before gradually reclaiming much of his territory. His legendary horse Chetak and loyal general Bhamashah became symbols of his struggle.",
+    "achievements": [
+      "Maintained Mewar's independence against overwhelming Mughal power",
+      "Developed effective guerrilla warfare tactics in Aravalli hills",
+      "Reclaimed key territories including Kumbhalgarh and Chavand",
+      "Established new capital at Chavand during exile period",
+      "Inspired generations with his refusal to compromise sovereignty",
+      "Patronized arts and culture even during years of hardship",
+      "Strengthened military with innovative strategies and loyal commanders"
+    ],
+    "image": "/images/pratap.jpg",
+    "quote": "Let those who can stand, stand with me. Those who cannot may leave, but I will not submit.",
+    "timeline": [
+      {"year": 1540, "event": "Born at Kumbhalgarh Fort to Udai Singh II and Maharani Jaiwanta Bai"},
+      {"year": 1567, "event": "Defended Chittorgarh during Akbar's siege as young prince"},
+      {"year": 1572, "event": "Became ruler of Mewar after father's death"},
+      {"year": 1576, "event": "Fought Battle of Haldighati against Mughal forces"},
+      {"year": 1576, "event": "Conducted guerrilla warfare from Aravalli hills"},
+      {"year": 1585, "event": "Recaptured Kumbhalgarh with Bhamashah's support"},
+      {"year": 1597, "event": "Died from injuries sustained in hunting accident"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+  },
+  {
+    "id": "tipu-sultan",
+    "name": "Tipu Sultan",
+    "title": "Sultan of Mysore",
+    "birthYear": 1751,
+    "deathYear": 1799,
+    "biography": "Tipu Sultan, known as the Tiger of Mysore, was the ruler of the Kingdom of Mysore from 1782 to 1799. He was the eldest son of Hyder Ali, who had risen to power in Mysore. Tipu introduced several administrative innovations, including a new land revenue system that initiated the growth of Mysore's silk industry. He expanded the iron-cased Mysorean rockets and commissioned a military manual called Fathul Mujahidin. Tipu sought alliances with the French against the British and sent ambassadors to the Ottoman Empire. His conflicts with the British East India Company culminated in the four Anglo-Mysore Wars. The last of these ended with Tipu's death defending his capital Srirangapatna in 1799. Though controversial for his treatment of some communities, Tipu remains an important figure in the history of resistance to British colonialism in India.",
+    "achievements": [
+      "Pioneered use of iron-cased rockets in warfare (ancestor of modern missiles)",
+      "Established state trading centers in foreign countries",
+      "Introduced new land revenue system boosting Mysore's economy",
+      "Created sophisticated armory and weapons manufacturing system",
+      "Built extensive road network and irrigation projects in Mysore",
+      "Patronized art and culture, maintained rich library",
+      "Developed naval fleet to protect Malabar coast",
+      "Introduced sericulture making Mysore leading silk producer"
+    ],
+    "image": "/images/tipuSultan.jpg",
+    "quote": "Better to live one day as a tiger than a thousand years as a sheep.",
+    "timeline": [
+      {"year": 1751, "event": "Born at Devanahalli to Hyder Ali and Fatima Fakhr-un-Nisa"},
+      {"year": 1766, "event": "Accompanied father in First Anglo-Mysore War as teenager"},
+      {"year": 1780, "event": "Led successful campaign in Second Anglo-Mysore War"},
+      {"year": 1782, "event": "Succeeded father as ruler of Mysore"},
+      {"year": 1784, "event": "Concluded peace with British through Treaty of Mangalore"},
+      {"year": 1786, "event": "Assumed title of Padishah (emperor)"},
+      {"year": 1789, "event": "Started Third Anglo-Mysore War after attacking Travancore"},
+      {"year": 1792, "event": "Forced to sign Treaty of Seringapatam after defeat"},
+      {"year": 1799, "event": "Killed defending Srirangapatna in Fourth Anglo-Mysore War"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+  },
+  {
+    "id": "ranjit-singh",
+    "name": "Maharaja Ranjit Singh",
+    "title": "Founder of Sikh Empire",
+    "birthYear": 1780,
+    "deathYear": 1839,
+    "biography": "Maharaja Ranjit Singh, known as the Lion of Punjab, was the founder and leader of the Sikh Empire, which ruled the northwest Indian subcontinent in the early half of the 19th century. Born into a Sikh family, he lost sight in one eye due to smallpox as a child. At age 12, he took control of his father's misl (confederacy) and began expanding his territory. By 1801, he had united various Sikh factions and established his capital at Lahore. Ranjit Singh modernized his army with European training and equipment while maintaining traditional Sikh values. His secular administration included Hindu, Muslim and European officials. The empire became a major power, controlling territory from the Khyber Pass to western Tibet. Though illiterate, he was a great patron of arts and architecture, commissioning the gold plating of Harmandir Sahib (Golden Temple).",
+    "achievements": [
+      "United warring Sikh misls into powerful empire",
+      "Modernized Khalsa army with European officers and training",
+      "Established secular administration employing Hindus, Muslims and Europeans",
+      "Built strong economy with reformed taxation and trade policies",
+      "Commissioned golden plating of Harmandir Sahib (Golden Temple)",
+      "Created efficient civil service and judicial system",
+      "Maintained sovereignty against British while avoiding direct conflict",
+      "Patronized arts, resulting in distinctive Sikh Empire style"
+    ],
+    "image": "/images/Maharaja_Ranjit.jpg",
+    "quote": "Success is the fruit of labor.",
+    "timeline": [
+      {"year": 1780, "event": "Born in Gujranwala (now Pakistan) to Maha Singh and Raj Kaur"},
+      {"year": 1792, "event": "Became chief of Sukerchakia Misl at age 12"},
+      {"year": 1799, "event": "Captured Lahore, establishing his power base"},
+      {"year": 1801, "event": "Proclaimed Maharaja of Punjab"},
+      {"year": 1802, "event": "Conquered Amritsar, Sikh holy city"},
+      {"year": 1809, "event": "Signed Treaty of Amritsar with British defining Sutlej boundary"},
+      {"year": 1813, "event": "Defeated Afghan forces at Attock, expanding empire west"},
+      {"year": 1818, "event": "Captured Multan after prolonged siege"},
+      {"year": 1819, "event": "Conquered Kashmir from Afghans"},
+      {"year": 1831, "event": "Met British Governor-General William Bentinck at Ropar"},
+      {"year": 1839, "event": "Died in Lahore after prolonged illness, empire declined afterward"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Maharaja_Ranjit_Singh"
+  },
+  {
+    "id": "chanakya",
+    "name": "Chanakya",
+    "title": "Advisor to Chandragupta",
+    "birthYear": 375,
+    "deathYear": 283,
+    "biography": "Chanakya, also known as Kautilya or Vishnugupta, was an ancient Indian teacher, philosopher, economist, jurist and royal advisor. He is traditionally identified as the author of the Arthashastra, a seminal work on statecraft, economic policy and military strategy. Born in a Brahmin family, Chanakya was educated at Takshashila (Taxila), an ancient center of learning. According to legend, he was insulted by the Nanda king which led him to vow their overthrow. He discovered and mentored Chandragupta Maurya, helping him raise an army and establish the Maurya Empire. As Chandragupta's chief advisor, Chanakya helped build an efficient administrative system and guided the empire's expansion. His teachings on realpolitik and governance remain influential in political theory and business strategy.",
+    "achievements": [
+      "Authored Arthashastra, comprehensive treatise on statecraft and economics",
+      "Mentored Chandragupta Maurya in establishing Mauryan Empire",
+      "Developed sophisticated administrative systems for Mauryan Empire",
+      "Formulated foreign policy principles still studied today",
+      "Created systems of espionage and intelligence gathering",
+      "Established principles of taxation and public finance",
+      "Advocated welfare state with social responsibilities",
+      "Developed theories of just war and military strategy"
+    ],
+    "image": "/images/Chanakya.jpg",
+    "quote": "A person should not be too honest. Straight trees are cut first and honest people are screwed first.",
+    "timeline": [
+      {"year": 375, "event": "Born in Chanaka village (possibly in present-day Kerala or Taxila)"},
+      {"year": 350, "event": "Studied at Takshashila University mastering Vedas and political science"},
+      {"year": 340, "event": "Became teacher at Takshashila"},
+      {"year": 330, "event": "Insulted by Nanda king Dhana Nanda, vowed revenge"},
+      {"year": 325, "event": "Discovered Chandragupta Maurya and began training him"},
+      {"year": 322, "event": "Helped Chandragupta overthrow Nanda dynasty"},
+      {"year": 320, "event": "Assisted in establishing Mauryan capital at Pataliputra"},
+      {"year": 317, "event": "Negotiated treaty with Seleucus I after Chandragupta's victory"},
+      {"year": 298, "event": "Continued advising Bindusara after Chandragupta's abdication"},
+      {"year": 283, "event": "Died (legend says by voluntary starvation according to Jain tradition)"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Chanakya"
+  },
+  {
+    "id": "ambedkar",
+    "name": "B. R. Ambedkar",
+    "title": "Architect of Indian Constitution",
+    "birthYear": 1891,
+    "deathYear": 1956,
+    "biography": "Bhimrao Ramji Ambedkar was an Indian jurist, economist, politician and social reformer who campaigned against social discrimination of Dalits (untouchables) and supported women's rights and labor rights. Born into a poor Mahar (Dalit) family, he overcame caste discrimination to earn multiple doctorates from Columbia University and London School of Economics. Ambedkar chaired the Drafting Committee of the Constituent Assembly and was India's first Law Minister. He was the principal architect of the Indian Constitution which guarantees civil liberties including freedom of religion, abolition of untouchability, and rights for women. Later in life, he converted to Buddhism, initiating mass conversions of Dalits. Ambedkar's ideas and writings continue to influence Indian politics and social movements. He was posthumously awarded India's highest civilian honor, the Bharat Ratna, in 1990.",
+    "achievements": [
+      "Principal architect of Indian Constitution guaranteeing fundamental rights",
+      "Founded Bahishkrit Hitakarini Sabha to promote education among depressed classes",
+      "Led Mahad Satyagraha for Dalit access to public water sources",
+      "Established People's Education Society to run educational institutions",
+      "Served as India's first Law Minister in Nehru's cabinet",
+      "Revived Buddhism in India through mass conversion movement",
+      "Authored influential works like Annihilation of Caste",
+      "Instrumental in forming Reserve Bank of India framework"
+    ],
+    "image": "/images/Dr.-Bhimrao-Ambedkar.jpg",
+    "quote": "Life should be great rather than long.",
+    "timeline": [
+      {"year": 1891, "event": "Born in Mhow (now Dr. Ambedkar Nagar) to Ramji Maloji Sakpal and Bhimabai"},
+      {"year": 1907, "event": "Completed matriculation, rare achievement for untouchable at time"},
+      {"year": 1913, "event": "Awarded Baroda State Scholarship to study at Columbia University"},
+      {"year": 1916, "event": "Completed MA and PhD at Columbia with influential thesis on Indian finance"},
+      {"year": 1923, "event": "Called to Bar from Gray's Inn, London"},
+      {"year": 1927, "event": "Led Mahad Satyagraha for Dalit access to public tank"},
+      {"year": 1932, "event": "Signed Poona Pact with Gandhi securing reserved seats for depressed classes"},
+      {"year": 1947, "event": "Appointed Chairman of Constitution Drafting Committee"},
+      {"year": 1950, "event": "Resigned as Law Minister over differences on Hindu Code Bill"},
+      {"year": 1956, "event": "Converted to Buddhism with half million followers in Nagpur"},
+      {"year": 1956, "event": "Died in Delhi, cremated with Buddhist rites"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/B._R._Ambedkar"
+  },
+  {
+    "id": "mahatma-gandhi",
+    "name": "Mahatma Gandhi",
+    "title": "Leader of Indian Independence",
+    "birthYear": 1869,
+    "deathYear": 1948,
+    "biography": "Mohandas Karamchand Gandhi, known as Mahatma Gandhi, was the preeminent leader of India's independence movement against British rule. Born in Porbandar, he studied law in London and first employed nonviolent resistance in South Africa fighting for Indian rights. Returning to India in 1915, he organized peasants, farmers and urban laborers to protest excessive land-tax and discrimination. Assuming leadership of the Indian National Congress in 1921, Gandhi led nationwide campaigns for poverty alleviation, women's rights, religious harmony, and Swaraj (self-rule). His notable movements included Non-cooperation (1920-22), Salt March (1930), and Quit India (1942). Gandhi's philosophy of satyagraha (truth-force) inspired civil rights movements worldwide. He was assassinated in 1948 by a Hindu nationalist who opposed his tolerance towards Muslims during Partition.",
+    "achievements": [
+      "Led successful nonviolent struggle for India's independence",
+      "Developed concept of satyagraha (truth-force) as political tool",
+      "Organized mass movements involving millions of Indians",
+      "Promoted Hindu-Muslim unity and fought against untouchability",
+      "Pioneered use of non-cooperation and civil disobedience",
+      "Inspired global civil rights movements through his methods",
+      "Promoted Swadeshi (self-sufficiency) and village industries",
+      "Advocated simple living and sustainability principles"
+    ],
+    "image": "/images/Bapu.jpg",
+    "quote": "Be the change you wish to see in the world.",
+    "timeline": [
+      {"year": 1869, "event": "Born in Porbandar, Gujarat to Karamchand Gandhi and Putlibai"},
+      {"year": 1888, "event": "Went to London to study law at Inner Temple"},
+      {"year": 1893, "event": "Began 21-year stay in South Africa, developed political views"},
+      {"year": 1906, "event": "Initiated first satyagraha campaign against Asiatic Ordinance in Transvaal"},
+      {"year": 1915, "event": "Returned to India, established Sabarmati Ashram"},
+      {"year": 1919, "event": "Launched first all-India satyagraha against Rowlatt Act"},
+      {"year": 1920, "event": "Assumed leadership of Indian National Congress, started Non-cooperation Movement"},
+      {"year": 1930, "event": "Led 400km Salt March to protest British salt tax"},
+      {"year": 1931, "event": "Attended Round Table Conference in London as sole Congress representative"},
+      {"year": 1942, "event": "Launched Quit India Movement demanding immediate independence"},
+      {"year": 1947, "event": "Conducted fasts to stop Hindu-Muslim violence during Partition"},
+      {"year": 1948, "event": "Assassinated by Nathuram Godse in New Delhi"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+  },
+  {
+    "id": "subhas-bose",
+    "name": "Subhas Chandra Bose",
+    "title": "Leader of INA",
+    "birthYear": 1897,
+    "deathYear": 1945,
+    "biography": "Subhas Chandra Bose was an Indian nationalist whose defiant patriotism made him a hero in India. Known as Netaji (Respected Leader), he attempted to rid India of British rule with help from Axis powers during World War II. Educated at Cambridge, Bose passed the Indian Civil Service exam but resigned to join independence movement. He became Congress president in 1938 but left after differences with Gandhi. Bose escaped British surveillance in 1941, traveling to Germany and later Singapore. There he reorganized the Indian National Army (INA) with Indian prisoners of war and expatriates in Southeast Asia. His famous call was 'Give me blood and I will give you freedom.' Though controversial for his Axis alliance, Bose's INA and the subsequent Red Fort trials became a catalyst for the final phase of India's independence struggle. His mysterious death in a plane crash remains controversial.",
+    "achievements": [
+      "Organized Indian National Army (Azad Hind Fauj) to fight British",
+      "Established Provisional Government of Free India in exile",
+      "Mobilized Indian expatriates across Asia for independence cause",
+      "Led INA campaigns in Northeast India during World War II",
+      "Created Rani of Jhansi Regiment, first all-women combat unit in Asia",
+      "Inspired mass support for independence through radio broadcasts",
+      "Forced British to reconsider colonial rule after INA trials sparked unrest",
+      "Promoted socialist economic policies for independent India"
+    ],
+    "image": "/images/netaji.jpg",
+    "quote": "Give me blood, and I shall give you freedom!",
+    "timeline": [
+      {"year": 1897, "event": "Born in Cuttack, Odisha to Janakinath Bose and Prabhavati Devi"},
+      {"year": 1919, "event": "Passed Indian Civil Service examination in England"},
+      {"year": 1921, "event": "Resigned from ICS to join independence movement"},
+      {"year": 1928, "event": "Became Congress general secretary working with Nehru"},
+      {"year": 1938, "event": "Elected Congress president at Haripura session"},
+      {"year": 1939, "event": "Reelected Congress president against Gandhi's wishes, later resigned"},
+      {"year": 1941, "event": "Escaped house arrest, traveled via Afghanistan to Germany"},
+      {"year": 1943, "event": "Formed Provisional Government of Azad Hind in Singapore"},
+      {"year": 1944, "event": "INA campaigns in Manipur and Nagaland under motto 'Delhi Chalo'"},
+      {"year": 1945, "event": "Reportedly died in plane crash in Taiwan, though mystery persists"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
+  },
+  {
+    "id": "sardar-patel",
+    "name": "Sardar Vallabhbhai Patel",
+    "title": "Iron Man of India",
+    "birthYear": 1875,
+    "deathYear": 1950,
+    "biography": "Vallabhbhai Jhaverbhai Patel, popularly known as Sardar Patel, was India's first Deputy Prime Minister and Home Minister. As the 'Iron Man of India', he played a pivotal role in integrating over 500 princely states into the Indian Union after independence. Born in Nadiad, Gujarat, Patel studied law in England and became a successful barrister in Ahmedabad. Inspired by Gandhi, he joined the independence movement, organizing peasant revolts in Kheda and Bardoli. As Congress president in 1931, he negotiated the Gandhi-Irwin Pact. After independence, Patel's firm diplomacy and political acumen secured the accession of princely states without major bloodshed, except Hyderabad which required military action. He established the modern All India Services system and is credited with laying the foundation of a strong, unified India. The Statue of Unity, world's tallest statue, was built in his honor.",
+    "achievements": [
+      "Integrated 562 princely states into Indian Union after independence",
+      "Established modern Indian administrative services (IAS, IPS etc.)",
+      "Successfully resolved Hyderabad and Junagadh accession crises",
+      "Organized Kheda Satyagraha and Bardoli Satyagraha peasant movements",
+      "Served as first Deputy Prime Minister and Home Minister of India",
+      "Created framework for strong centralized federal structure",
+      "Established Indian Police Service and Indian Administrative Service",
+      "Negotiated with rulers for peaceful integration of princely states"
+    ],
+    "image": "/images/Sardar.jpg",
+    "quote": "My only desire is that India should be a good producer and no one should be hungry, shedding tears for food in the country.",
+    "timeline": [
+      {"year": 1875, "event": "Born in Nadiad, Gujarat to Jhaverbhai Patel and Ladba"},
+      {"year": 1913, "event": "Went to England to study law at Middle Temple"},
+      {"year": 1917, "event": "Elected Ahmedabad municipality president"},
+      {"year": 1918, "event": "Led Kheda Satyagraha for peasant tax relief"},
+      {"year": 1928, "event": "Successfully led Bardoli Satyagraha against land revenue hike"},
+      {"year": 1931, "event": "Presided over Karachi Congress session"},
+      {"year": 1947, "event": "Became Deputy Prime Minister and Home Minister of independent India"},
+      {"year": 1947, "event": "Integrated princely states through diplomatic and military means"},
+      {"year": 1950, "event": "Died in Mumbai after massive heart attack"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Sardar_Vallabhbhai_Patel"
+  },
+  {
+    "id": "nehru",
+    "name": "Jawaharlal Nehru",
+    "title": "First Prime Minister of India",
+    "birthYear": 1889,
+    "deathYear": 1964,
+    "biography": "Jawaharlal Nehru was India's first Prime Minister and central figure in Indian politics before and after independence. Educated at Harrow and Cambridge, he became a barrister before joining the independence movement under Gandhi's mentorship. As Congress president in 1929, Nehru issued the Purna Swaraj (complete independence) declaration. He spent over a decade in British jails during the freedom struggle. As PM from 1947-1964, Nehru shaped modern India's political culture and foreign policy, promoting parliamentary democracy, secularism, science and technology, and non-alignment in international affairs. He initiated planned economic development through Five-Year Plans, established premier educational institutions like IITs, and promoted scientific temper. His vision of an industrialized, socialist India with mixed economy dominated policy until economic liberalization in 1991. Nehru's daughter Indira Gandhi and grandson Rajiv Gandhi also became Prime Ministers.",
+    "achievements": [
+      "Served as first and longest-serving Prime Minister of India (1947-1964)",
+      "Formulated Non-Aligned Movement during Cold War era",
+      "Established Planning Commission and launched Five-Year Plans",
+      "Founded premier educational institutions (IITs, AIIMS, IIMs)",
+      "Initiated major infrastructure and industrial projects (dams, steel plants)",
+      "Promoted scientific research and nuclear energy program",
+      "Integrated princely states into Indian Union with Sardar Patel",
+      "Authored influential books like Discovery of India and Glimpses of World History"
+    ],
+    "image": "/images/Nehru.jpg",
+    "quote": "A moment comes, which comes but rarely in history, when we step out from the old to the new, when an age ends, and when the soul of a nation, long suppressed, finds utterance.",
+    "timeline": [
+      {"year": 1889, "event": "Born in Allahabad to Motilal Nehru and Swaruprani Thussu"},
+      {"year": 1905, "event": "Sent to England, studied at Harrow and Trinity College, Cambridge"},
+      {"year": 1912, "event": "Returned to India as barrister from Inner Temple"},
+      {"year": 1916, "event": "First meeting with Mahatma Gandhi at Lucknow Congress"},
+      {"year": 1929, "event": "Presided over Lahore Congress, demanded Purna Swaraj (complete independence)"},
+      {"year": 1942, "event": "Arrested during Quit India Movement, jailed till 1945"},
+      {"year": 1947, "event": "Became first Prime Minister of independent India"},
+      {"year": 1955, "event": "Hosted Bandung Conference leading to Non-Aligned Movement"},
+      {"year": 1962, "event": "Faced Sino-Indian War defeat, health declined afterward"},
+      {"year": 1964, "event": "Died in New Delhi after heart attack"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru"
+  },
+  {
+    "id": "bal-tikak",
+    "name": "Bal Gangadhar Tilak",
+    "title": "Nationalist Leader",
+    "birthYear": 1856,
+    "deathYear": 1920,
+    "biography": "Bal Gangadhar Tilak, known as Lokmanya (Revered by the People), was a mathematician, journalist and prominent leader of India's independence movement. Born in Ratnagiri, he co-founded the Deccan Education Society to promote nationalist education. Through his newspapers Kesari (Marathi) and Mahratta (English), Tilak spread nationalist ideas and criticized British policies. He transformed the annual Ganesh festival into mass nationalist gatherings and revived the Shivaji festival to inspire patriotism. Tilak's radical views ('Swaraj is my birthright') led to his imprisonment in Mandalay (1908-1914) for sedition. After release, he moderated his stance and helped found the All India Home Rule League in 1916. Though initially opposed to Gandhi's non-cooperation, Tilak's ideas influenced the independence movement. His scholarly works on the Gita and Vedas established him as an authority on Hindu philosophy.",
+    "achievements": [
+      "Popularized Ganesh Chaturthi as public festival for nationalist mobilization",
+      "Revived Shivaji festival to inspire patriotism and resistance",
+      "Founded Deccan Education Society and Fergusson College in Pune",
+      "Edited Kesari and Mahratta newspapers spreading nationalist ideas",
+      "Formulated concept of Swaraj (self-rule) as political goal",
+      "Co-founded All India Home Rule League with Annie Besant",
+      "Wrote authoritative interpretations of Bhagavad Gita and Vedic texts",
+      "Mentored generation of revolutionaries through nationalist writings"
+    ],
+    "image": "/images/Tilak.jpg",
+    "quote": "Swaraj is my birthright and I shall have it.",
+    "timeline": [
+      {"year": 1856, "event": "Born in Ratnagiri to Gangadhar Tilak and Parvati Bai"},
+      {"year": 1877, "event": "Earned bachelor's degree in mathematics from Deccan College"},
+      {"year": 1880, "event": "Co-founded New English School in Pune"},
+      {"year": 1884, "event": "Established Deccan Education Society with Gopal Ganesh Agarkar"},
+      {"year": 1890, "event": "Began editing Kesari (Marathi) and Mahratta (English) newspapers"},
+      {"year": 1893, "event": "Started public Ganesh festival celebrations in Pune"},
+      {"year": 1897, "event": "Imprisoned for 18 months for alleged sedition in writings"},
+      {"year": 1905, "event": "Supported Swadeshi movement against Bengal Partition"},
+      {"year": 1908, "event": "Sentenced to six years in Mandalay prison for sedition"},
+      {"year": 1914, "event": "Released from prison, rejoined Congress"},
+      {"year": 1916, "event": "Founded Home Rule League demanding self-government"},
+      {"year": 1920, "event": "Died in Mumbai, over 200,000 attended funeral procession"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak"
+  },
+  {
+    "id": "gokhale",
+    "name": "Gopal Krishna Gokhale",
+    "title": "Moderate Nationalist",
+    "birthYear": 1866,
+    "deathYear": 1915,
+    "biography": "Gopal Krishna Gokhale was a moderate nationalist leader and social reformer who mentored both Mahatma Gandhi and Muhammad Ali Jinnah. Born in Kothluk, Maharashtra, he became professor at Fergusson College before entering politics. As member of Bombay Legislative Council and later Imperial Legislative Council, Gokhale advocated constitutional reforms through petitions and debates. He founded the Servants of India Society in 1905 to train workers for social service and nation-building. Gokhale's moderate approach emphasized education, social reform and gradual constitutional progress toward self-government. As Congress president in 1905, he opposed the partition of Bengal but criticized extremist methods. Gandhi regarded him as his political guru, while his fiscal expertise earned respect even from British officials. Gokhale's early death at 48 cut short a career that might have bridged growing divisions in the nationalist movement.",
+    "achievements": [
+      "Founded Servants of India Society for training social workers",
+      "Mentored Mahatma Gandhi in his early political career",
+      "Advocated for education and social reforms alongside political goals",
+      "Served as president of Indian National Congress in 1905",
+      "Played key role in Morley-Minto reforms as Imperial Legislative Council member",
+      "Promoted intercaste marriage and women's education",
+      "Advocated responsible government through constitutional means",
+      "Influenced fiscal policies through expert budget analyses"
+    ],
+    "image": "/images/Gokhale.jpg",
+    "quote": "The true source of rights is duty. If we all discharge our duties, rights will not be far to seek.",
+    "timeline": [
+      {"year": 1866, "event": "Born in Kothluk village, Ratnagiri district, Maharashtra"},
+      {"year": 1884, "event": "Graduated from Elphinstone College, Bombay"},
+      {"year": 1885, "event": "Joined Deccan Education Society as professor"},
+      {"year": 1889, "event": "Became member of Indian National Congress"},
+      {"year": 1899, "event": "Elected to Bombay Legislative Council"},
+      {"year": 1902, "event": "Appointed to Imperial Legislative Council"},
+      {"year": 1905, "event": "Founded Servants of India Society"},
+      {"year": 1905, "event": "Presided over Benares Congress session"},
+      {"year": 1912, "event": "Visited South Africa at Gandhi's invitation"},
+      {"year": 1915, "event": "Died in Pune at age 48"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale"
+  },
+  {
+    "id": "sarojini",
+    "name": "Sarojini Naidu",
+    "title": "Nightingale of India",
+    "birthYear": 1879,
+    "deathYear": 1949,
+    "biography": "Sarojini Naidu was an Indian political activist, poet and the first Indian woman to be president of the Indian National Congress and to be appointed governor of a state (United Provinces). Born in Hyderabad to scientist-philosopher Aghorenath Chattopadhyay, she studied at King's College London and Girton College, Cambridge. Known as the 'Nightingale of India' for her lyrical poetry, Naidu joined the independence movement after meeting Gopal Krishna Gokhale in 1905. She worked closely with Gandhi during the Non-Cooperation Movement and Salt Satyagraha, becoming one of his most trusted lieutenants. Naidu was imprisoned several times including during the Quit India Movement. After independence, she served as governor of Uttar Pradesh until her death. Her poetry, written in English, drew from Indian themes and landscapes, earning her international acclaim.",
+    "achievements": [
+      "First Indian woman president of Indian National Congress (1925)",
+      "First woman governor of an Indian state (United Provinces 1947-49)",
+      "Key organizer of Civil Disobedience Movement and Salt Satyagraha",
+      "Led Dharasana Satyagraha after Gandhi's arrest in 1930",
+      "Promoted women's participation in independence movement",
+      "Authored famous poetry collections like Golden Threshold and Feather of Dawn",
+      "Represented India at international women's conferences",
+      "Advocated for Hindu-Muslim unity throughout career"
+    ],
+    "image": "/images/naidu.jpg",
+    "quote": "A country's greatness lies in its undying ideals of love and sacrifice.",
+    "timeline": [
+      {"year": 1879, "event": "Born in Hyderabad to Aghorenath Chattopadhyay and Barada Sundari Devi"},
+      {"year": 1895, "event": "Went to England to study at King's College London and Girton College"},
+      {"year": 1898, "event": "Married Govindarajulu Naidu, a non-Brahmin, causing controversy"},
+      {"year": 1905, "event": "Met Gopal Krishna Gokhale, joined independence movement"},
+      {"year": 1914, "event": "Published first poetry collection The Golden Threshold"},
+      {"year": 1917, "event": "Founded Women's India Association with Annie Besant"},
+      {"year": 1925, "event": "Became first Indian woman president of Congress at Kanpur session"},
+      {"year": 1930, "event": "Participated in Salt Satyagraha, imprisoned"},
+      {"year": 1931, "event": "Attended Round Table Conference in London"},
+      {"year": 1942, "event": "Arrested during Quit India Movement, jailed for 21 months"},
+      {"year": 1947, "event": "Became governor of United Provinces after independence"},
+      {"year": 1949, "event": "Died of heart attack at Lucknow"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Sarojini_Naidu"
+  },
+  {
+    "id": "vivekananda",
+    "name": "Swami Vivekananda",
+    "title": "Spiritual Leader",
+    "birthYear": 1863,
+    "deathYear": 1902,
+    "biography": "Swami Vivekananda, born Narendranath Datta, was an Indian Hindu monk and chief disciple of the 19th-century mystic Ramakrishna. He introduced Indian philosophies of Vedanta and Yoga to the Western world through his groundbreaking speech at the 1893 Parliament of Religions in Chicago. Born in Calcutta to an aristocratic family, he was drawn to spirituality after meeting Ramakrishna. After his guru's death, Vivekananda wandered across India as a monk, witnessing the country's social conditions. His mission to the West (1893-97) established him as India's spiritual ambassador. Returning to India, he founded the Ramakrishna Math and Mission to propagate practical Vedanta and social service. Vivekananda's reinterpretation of Hinduism as a rational, universal religion and his emphasis on human development influenced India's nationalist movement and continues to shape modern Hindu thought.",
+    "achievements": [
+      "Represented Hinduism at 1893 Parliament of Religions in Chicago",
+      "Founded Ramakrishna Math and Mission for spiritual and social work",
+      "Introduced Vedanta philosophy to Western audiences",
+      "Promoted concept of practical Vedanta combining spirituality and social service",
+      "Established Belur Math as international headquarters of Ramakrishna Mission",
+      "Inspired nationalist leaders with message of spiritual nationalism",
+      "Revived interest in Hindu philosophy among Indian youth",
+      "Authored influential works on yoga and meditation"
+    ],
+    "image": "/images/Swami-Vivekananda.jpg",
+    "quote": "Arise, awake and stop not till the goal is reached.",
+    "timeline": [
+      {"year": 1863, "event": "Born in Calcutta to Vishwanath Datta and Bhuvaneswari Devi"},
+      {"year": 1881, "event": "First met Ramakrishna at Dakshineswar Kali Temple"},
+      {"year": 1886, "event": "Took monastic vows after Ramakrishna's death"},
+      {"year": 1890, "event": "Travelled across India as wandering monk"},
+      {"year": 1893, "event": "Spoke at World's Parliament of Religions in Chicago"},
+      {"year": 1894, "event": "Founded Vedanta Society in New York"},
+      {"year": 1897, "event": "Returned to India, established Ramakrishna Mission"},
+      {"year": 1898, "event": "Consecrated Belur Math as permanent headquarters"},
+      {"year": 1899, "event": "Visited West again to establish Vedanta centers"},
+      {"year": 1902, "event": "Died at Belur Math at age 39"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Swami_Vivekananda"
+  },
+  {
+    "id": "tagore",
+    "name": "Rabindranath Tagore",
+    "title": "Poet and Nobel Laureate",
+    "birthYear": 1861,
+    "deathYear": 1941,
+    "biography": "Rabindranath Tagore was a Bengali polymath - poet, writer, playwright, composer, philosopher, social reformer and painter. He reshaped Bengali literature and music as well as Indian art with Contextual Modernism in the late 19th and early 20th centuries. Author of Gitanjali and its 'profoundly sensitive, fresh and beautiful verse', he became in 1913 the first non-European to win the Nobel Prize in Literature. Tagore's poetic songs were viewed as spiritual and mercurial; his compositions were chosen by two nations as national anthems: India's Jana Gana Mana and Bangladesh's Amar Shonar Bangla. He founded Visva-Bharati University at Santiniketan, blending Eastern and Western educational philosophies. Tagore denounced the British Raj and supported Indian nationalists, while warning against nationalism's excesses. His travels and lectures abroad helped spread Indian culture internationally.",
+    "achievements": [
+      "First non-European Nobel laureate in Literature (1913)",
+      "Composed national anthems of India and Bangladesh",
+      "Founded Visva-Bharati University promoting holistic education",
+      "Revolutionized Bengali literature with modern short stories and novels",
+      "Created new genre of Bengali songs (Rabindra Sangeet)",
+      "Pioneered modern Indian art movement with spontaneous paintings",
+      "Promoted rural reconstruction and Sriniketan agricultural institute",
+      "Advocated internationalism through writings and lectures"
+    ],
+    "image": "/images/tagore.jpg",
+    "quote": "Where the mind is without fear and the head is held high... Into that heaven of freedom, my Father, let my country awake.",
+    "timeline": [
+      {"year": 1861, "event": "Born in Calcutta to Debendranath Tagore and Sarada Devi"},
+      {"year": 1878, "event": "Briefly studied law in England at University College London"},
+      {"year": 1883, "event": "Married Mrinalini Devi, began managing family estates"},
+      {"year": 1890, "event": "Started experimental school at Shantiniketan"},
+      {"year": 1901, "event": "Published Gitanjali (Song Offerings) in Bengali"},
+      {"year": 1912, "event": "Traveled to England with English translations of Gitanjali"},
+      {"year": 1913, "event": "Awarded Nobel Prize in Literature"},
+      {"year": 1915, "event": "Knighted by British Crown (later renounced after Jallianwala Bagh)"},
+      {"year": 1919, "event": "Founded Visva-Bharati University at Shantiniketan"},
+      {"year": 1921, "event": "Established Institute for Rural Reconstruction at Sriniketan"},
+      {"year": 1941, "event": "Died in Calcutta at age 80"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+  },
+  {
+    "id": "ambika-ambedkar",
+    "name": "Savitribai Phule",
+    "title": "Social Reformer",
+    "birthYear": 1831,
+    "deathYear": 1897,
+    "biography": "Savitribai Phule was an Indian social reformer, educationalist and poet who played a crucial role in women's education and social reform in Maharashtra. Married at age nine to Jyotirao Phule, she was educated by her husband and became India's first female teacher at a time when educating girls was taboo. The couple opened the first school for girls in Pune in 1848, facing vehement opposition from orthodox society. Savitribai founded the Mahila Seva Mandal to raise awareness about women's rights and organized a successful barbers' strike against shaving widows' heads. She established a care center for pregnant rape victims and delivered their children, calling them her own. Savitribai's poetry highlighted caste and gender oppression, making her a pioneering literary voice. During the 1897 bubonic plague, she personally carried victims to hospital and contracted the disease, dying while serving others.",
+    "achievements": [
+      "First female teacher in India at first girls' school in Pune (1848)",
+      "Co-founded first indigenous school for girls with Jyotirao Phule",
+      "Established care center for pregnant rape victims and widows",
+      "Organized barbers' strike against shaving widows' heads",
+      "Founded Mahila Seva Mandal for women's rights awareness",
+      "Pioneered Dalit literature with poems opposing caste oppression",
+      "Started infanticide prevention home for unwed mothers",
+      "Provided famine relief during 1876-78 drought"
+    ],
+    "image": "/images/savitribai_phule.jpg",
+    "quote": "Awake, arise, educate, smash traditions - liberate.",
+    "timeline": [
+      {"year": 1831, "event": "Born in Naigaon, Maharashtra to Khandoji Nevse and Lakshmi"},
+      {"year": 1840, "event": "Married Jyotirao Phule at age nine"},
+      {"year": 1848, "event": "Started first school for girls at Bhide Wada, Pune"},
+      {"year": 1852, "event": "Opened school for lower castes despite social opposition"},
+      {"year": 1853, "event": "Established infanticide prevention center"},
+      {"year": 1863, "event": "Started home for widows and rape survivors"},
+      {"year": 1873, "event": "Published Kavya Phule, first collection of Marathi poems"},
+      {"year": 1876, "event": "Organized relief during famine in Maharashtra"},
+      {"year": 1897, "event": "Died while caring for plague victims in Pune"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Savitribai_Phule"
+  },
+  {
+    "id": "jyotiba-phule",
+    "name": "Jyotirao Phule",
+    "title": "Social Reformer",
+    "birthYear": 1827,
+    "deathYear": 1890,
+    "biography": "Jyotirao Govindrao Phule was an Indian social activist, thinker, anti-caste social reformer and writer who fought against caste discrimination and worked for women's education. Born into a Mali (gardener) caste family, he was inspired by Thomas Paine's Rights of Man to challenge orthodox Hindu practices. Phule and his wife Savitribai opened the first school for girls in Pune in 1848, facing severe opposition. He founded the Satyashodhak Samaj (Truth-seekers' Society) in 1873 to promote social equality and rational thinking. Phule's writings like Gulamgiri (Slavery) critiqued the caste system and Brahminical dominance. He advocated widow remarriage and started a home for upper-caste widows. Recognized as Maharashtra's most influential anti-caste leader, Phule is regarded as the father of India's social revolution and honored with the title Mahatma.",
+    "achievements": [
+      "Founded first girls' school in India with wife Savitribai (1848)",
+      "Established Satyashodhak Samaj to promote social equality (1873)",
+      "Authored Gulamgiri, seminal critique of caste oppression",
+      "Started infanticide prevention home for unwed mothers",
+      "Advocated widow remarriage and women's education",
+      "Introduced concept of social revolution through education",
+      "Promoted rationalism and rejection of Brahminical orthodoxy",
+      "Pioneered anti-caste movement in Maharashtra"
+    ],
+    "image": "/images/jyotibaPhule.jpg",
+    "quote": "Education is the path to freedom from caste oppression.",
+    "timeline": [
+      {"year": 1827, "event": "Born in Pune to Govindrao Phule and Chimnabai"},
+      {"year": 1841, "event": "Educated at Scottish Missionary High School, Pune"},
+      {"year": 1848, "event": "Opened first school for girls with Savitribai"},
+      {"year": 1851, "event": "Started schools for lower castes and untouchables"},
+      {"year": 1868, "event": "Established home for pregnant widows and rape victims"},
+      {"year": 1873, "event": "Founded Satyashodhak Samaj (Truth-seekers' Society)"},
+      {"year": 1873, "event": "Published Gulamgiri (Slavery) critiquing caste system"},
+      {"year": 1888, "event": "Honored with title Mahatma by Vithalrao Krishnaji Vandekar"},
+      {"year": 1890, "event": "Died in Pune after prolonged illness"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Jyotirao_Phule"
+  },
+  {
+    "id": "ranirudrama",
+    "name": "Rani Rudrama Devi",
+    "title": "Kakatiya Ruler",
+    "birthYear": 1259,
+    "deathYear": 1295,
+    "biography": "Rani Rudrama Devi was one of the few ruling queens in Indian history, reigning over the Kakatiya dynasty in the Deccan Plateau from 1262 until her death. Initially named Rudradeva Maharaja to conceal her gender, she was trained in martial arts, horse riding and administration from childhood by her father Ganapati Deva. Rudrama faced rebellions from nobles opposed to female rule but suppressed them decisively. She completed construction of the iconic Warangal Fort and promoted trade through the port of Motupalli. Her reign saw the emergence of the Koh-i-Noor diamond in Golconda mines. Marco Polo visited her kingdom and praised her administrative skills. Rudrama adopted her grandson Prataparudra as heir and died fighting the Kayastha chief Ambadeva, becoming a legendary figure of female empowerment in Indian history.",
+    "achievements": [
+      "One of few female rulers in medieval India, defying gender norms",
+      "Completed construction of massive Warangal Fort complex",
+      "Promoted trade through Motupalli port attracting foreign merchants",
+      "Suppressed rebellions by feudal chiefs opposing female rule",
+      "Maintained strong cavalry and army to defend kingdom",
+      "Continued father's administrative reforms and irrigation projects",
+      "Patronized arts and temple construction",
+      "Mentioned favorably in Marco Polo's travel accounts"
+    ],
+    "image": "/images/Rani-Rudrama.jpg",
+    "quote": "Courage knows no gender.",
+    "timeline": [
+      {"year": 1259, "event": "Born to Kakatiya king Ganapati Deva and Queen Somamba"},
+      {"year": 1261, "event": "Formally designated as heir through Putrika ceremony"},
+      {"year": 1262, "event": "Began joint rule with father Ganapati Deva"},
+      {"year": 1269, "event": "Faced first major rebellion by nobles opposing female rule"},
+      {"year": 1270, "event": "Completed Warangal Fort construction"},
+      {"year": 1280, "event": "Marco Polo visited kingdom, praised her administration"},
+      {"year": 1285, "event": "Adopted grandson Prataparudra as co-regent and heir"},
+      {"year": 1295, "event": "Died in battle against Ambadeva's forces"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Rani_Rudrama_Devi"
+  },
+  {
+    "id": "rajendra-chola",
+    "name": "Raja Raja Chola I",
+    "title": "Chola Emperor",
+    "birthYear": 947,
+    "deathYear": 1014,
+    "biography": "Raja Raja Chola I, born Arulmozhi Varman, was one of the greatest kings of the Chola Empire who ruled from 985 to 1014 CE. He ascended the throne after a period of instability and expanded the Chola dominions to include parts of Sri Lanka, Maldives and the Malabar Coast. Raja Raja built the magnificent Brihadeeswarar Temple at Thanjavur, a UNESCO World Heritage Site and masterpiece of Dravidian architecture. His reign marked the emergence of the Chola Empire as a military, economic and cultural power in South Asia. Raja Raja established a sophisticated administrative system with extensive land surveys and revenue records. He maintained a powerful navy that controlled trade routes in the Indian Ocean. The king was a great patron of arts, with his reign considered the golden age of Tamil literature. His son Rajendra Chola I further expanded the empire.",
+    "achievements": [
+      "Built Brihadeeswarar Temple, architectural marvel of Chola dynasty",
+      "Expanded Chola Empire through conquests in Sri Lanka and South India",
+      "Established efficient administrative system with detailed land surveys",
+      "Maintained strong navy controlling Indian Ocean trade routes",
+      "Patronized Tamil literature and arts during golden age",
+      "Introduced standardized taxation and revenue systems",
+      "Commissioned first major survey of landholdings (known as 'Rajaraja's great measurement')",
+      "Developed extensive irrigation networks boosting agriculture"
+    ],
+    "image": "/images/rajaI.jpg",
+    "quote": "Glory through dharma and duty.",
+    "timeline": [
+      {"year": 947, "event": "Born as Arulmozhi Varman to Parantaka Chola II and Vanavan Mahadevi"},
+      {"year": 985, "event": "Ascended Chola throne after period of instability"},
+      {"year": 992, "event": "Began military campaigns against Pandyas and Cheras"},
+      {"year": 993, "event": "Invaded Sri Lanka, captured northern kingdom"},
+      {"year": 998, "event": "Conquered Gangavadi (southern Karnataka)"},
+      {"year": 1000, "event": "Commissioned land survey and revenue assessment"},
+      {"year": 1003, "event": "Started construction of Brihadeeswarar Temple"},
+      {"year": 1010, "event": "Completed and consecrated Brihadeeswarar Temple"},
+      {"year": 1012, "event": "Appointed son Rajendra as co-regent"},
+      {"year": 1014, "event": "Died after 29-year reign, succeeded by Rajendra Chola I"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Raja_Raja_Chola_I"
+  },
+  {
+    "id": "krishnadevaraya",
+    "name": "Krishnadevaraya",
+    "title": "Vijayanagara Emperor",
+    "birthYear": 1471,
+    "deathYear": 1529,
+    "biography": "Krishnadevaraya was the greatest ruler of the Vijayanagara Empire, reigning from 1509 to 1529 during its golden age. Born into the Tuluva dynasty, he expanded the empire to its greatest extent through military campaigns against the Deccan sultanates and Gajapati kingdom of Odisha. His reign saw the flowering of Telugu and Kannada literature with his court hosting the Ashtadiggajas (eight poets). Krishnadevaraya was an able administrator who built extensive irrigation systems and maintained an efficient bureaucracy. The empire became India's most powerful state, with Portuguese visitors like Domingo Paes describing Vijayanagara as the world's most magnificent city. He built the iconic Hazara Rama Temple and Vithala Temple complex at Hampi. Krishnadevaraya's military innovations including artillery integration made his army formidable. After his death, the empire gradually declined due to succession disputes.",
+    "achievements": [
+      "Expanded Vijayanagara Empire to its greatest territorial extent",
+      "Patronized Telugu and Kannada literature through Ashtadiggajas poets",
+      "Built iconic temples at Hampi including Hazara Rama and Vithala complexes",
+      "Developed advanced irrigation systems supporting agriculture",
+      "Maintained strong military integrating artillery and cavalry",
+      "Established efficient administrative system across empire",
+      "Promoted religious tolerance while upholding Hindu traditions",
+      "Fostered international trade relations with Portuguese"
+    ],
+    "image": "/images/sri-krishnadevaraya.jpg",
+    "quote": "Strength and wisdom guide the realm.",
+    "timeline": [
+      {"year": 1471, "event": "Born to Tuluva Narasa Nayaka and Nagala Devi"},
+      {"year": 1509, "event": "Crowned emperor after brother Viranarasimha's death"},
+      {"year": 1510, "event": "Defeated Gajapati kingdom, captured Udayagiri"},
+      {"year": 1512, "event": "Conquered Kondavidu from Gajapatis"},
+      {"year": 1513, "event": "Launched successful campaign against Bijapur Sultanate"},
+      {"year": 1515, "event": "Began construction of Vithala Temple complex"},
+      {"year": 1520, "event": "Defeated combined forces of Deccan sultanates at Raichur"},
+      {"year": 1524, "event": "Appointed son Tirumala Raya as co-regent"},
+      {"year": 1529, "event": "Died possibly from illness, empire declined afterward"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+  },
+  {
+    "id": "sher-shah",
+    "name": "Sher Shah Suri",
+    "title": "Founder of Sur Empire",
+    "birthYear": 1486,
+    "deathYear": 1545,
+    "biography": "Sher Shah Suri, born Farid Khan, was the founder of the Sur Empire in North India with its capital at Delhi. He defeated the Mughal emperor Humayun at Chausa (1539) and Kannauj (1540), forcing him into exile. Sher Shah introduced major administrative reforms including the precursor to the modern revenue system, standardized silver coinage (Rupiya), and the Grand Trunk Road connecting Bengal to Punjab. He built the Rohtas Fort to check Mughal return and the Sher Shah Suri Mosque in Delhi. His efficient bureaucracy and justice system earned praise from contemporaries. Though his dynasty lasted only 15 years after his death, Sher Shah's administrative innovations were adopted by Akbar and formed the foundation of Mughal administration. He is considered one of India's greatest rulers for his governance reforms.",
+    "achievements": [
+      "Established efficient administrative system adopted by later Mughals",
+      "Built Grand Trunk Road spanning subcontinent from Bengal to Punjab",
+      "Introduced standardized silver Rupiya coin (precursor to modern rupee)",
+      "Developed land revenue system based on measurement and fixed rates",
+      "Constructed Rohtas Fort to check Mughal return",
+      "Organized efficient postal system and spy network",
+      "Promoted religious tolerance while maintaining Islamic state",
+      "Established impartial justice system accessible to all"
+    ],
+    "image": "/images/sherShah.jpg",
+    "quote": "Justice and efficiency are twin pillars of governance.",
+    "timeline": [
+      {"year": 1486, "event": "Born in Sasaram to Hassan Khan Suri"},
+      {"year": 1522, "event": "Entered service of Mughal governor of Bihar"},
+      {"year": 1530, "event": "Became regent for minor king of Bihar"},
+      {"year": 1537, "event": "Declared independence from Mughals"},
+      {"year": 1539, "event": "Defeated Humayun at Battle of Chausa, assumed title Sher Shah"},
+      {"year": 1540, "event": "Decisively defeated Humayun at Kannauj, established Sur Empire"},
+      {"year": 1540, "event": "Implemented administrative and revenue reforms"},
+      {"year": 1542, "event": "Began construction of Grand Trunk Road"},
+      {"year": 1543, "event": "Built Rohtas Fort in Punjab"},
+      {"year": 1545, "event": "Died from gunpowder explosion during siege of Kalinjar"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Sher_Shah_Suri"
+  },
+  {
+    "id": "babur",
+    "name": "Babur",
+    "title": "Founder of Mughal Empire",
+    "birthYear": 1483,
+    "deathYear": 1530,
+    "biography": "Zahir-ud-din Muhammad Babur was the founder of the Mughal Empire in India. A descendant of Timur and Genghis Khan, he inherited the Central Asian kingdom of Fergana at age 12 but lost it to rivals. After years of wandering, he captured Kabul in 1504. Invited to India by disaffected nobles, Babur defeated Ibrahim Lodi at the First Battle of Panipat (1526) using gunpowder weapons and superior tactics. He overcame Rajput confederacy under Rana Sanga at Khanwa (1527) and established Mughal rule in North India. Babur wrote the Baburnama, an autobiography considered the first true work in Islamic literature. He introduced Central Asian gardening techniques to India and built several mosques. Though he ruled only four years before his death, Babur laid the foundation for an empire that would last three centuries.",
+    "achievements": [
+      "Founded Mughal Empire in India after victory at Panipat (1526)",
+      "Introduced gunpowder firearms and Ottoman-style warfare to India",
+      "Authored Baburnama, important autobiographical and historical work",
+      "Defeated powerful Rajput confederacy at Battle of Khanwa",
+      "Established Mughal administrative framework in conquered territories",
+      "Introduced Central Asian-style gardens to India",
+      "Patronized Persian literature and arts",
+      "Created stable base for expansion by successors"
+    ],
+    "image": "/images/babur.jpg",
+    "quote": "To victory through perseverance.",
+    "timeline": [
+      {"year": 1483, "event": "Born in Andijan, Fergana Valley to Umar Sheikh Mirza"},
+      {"year": 1494, "event": "Became ruler of Fergana at age 12 after father's death"},
+      {"year": 1497, "event": "Captured Samarkand but soon lost both cities"},
+      {"year": 1504, "event": "Seized Kabul after years of wandering"},
+      {"year": 1526, "event": "Defeated Ibrahim Lodi at First Battle of Panipat"},
+      {"year": 1527, "event": "Crushed Rajput confederacy under Rana Sanga at Khanwa"},
+      {"year": 1528, "event": "Defeated eastern Afghans at Battle of Ghaghra"},
+      {"year": 1530, "event": "Died in Agra, buried in Kabul according to wishes"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Babur"
+  },
+  {
+    "id": "humayun",
+    "name": "Humayun",
+    "title": "Mughal Emperor",
+    "birthYear": 1508,
+    "deathYear": 1556,
+    "biography": "Nasir-ud-Din Muhammad Humayun was the second Mughal emperor who ruled from 1530 to 1540 and again from 1555 to 1556. Son of Babur, he inherited a vast empire but lost it to the Afghan warrior Sher Shah Suri after decisive defeats at Chausa and Kannauj. Humayun spent 15 years in exile, moving between Sindh, Persia and Afghanistan. With Persian support, he recaptured Delhi in 1555 but died shortly after. His reign saw the arrival of Persian artists who influenced Mughal art and the introduction of Persian as court language. Humayun's wife Hamida Banu Begum built the magnificent Humayun's Tomb, precursor to the Taj Mahal. Despite his military failures, Humayun preserved Mughal traditions and paved the way for his son Akbar's glorious reign.",
+    "achievements": [
+      "Recovered Mughal Empire after 15-year exile with Persian help",
+      "Introduced Persian cultural influences to Mughal court",
+      "Patronized astronomy and built observatories",
+      "Brought Persian artists who laid foundation for Mughal painting style",
+      "Established Din Panah (Refuge of Faith) as new capital in Delhi",
+      "Maintained Mughal dynastic continuity despite setbacks",
+      "His tomb established Mughal architectural traditions"
+    ],
+    "image": "/images/Humayun.jpg",
+    "quote": "Fortune smiles upon the patient.",
+    "timeline": [
+      {"year": 1508, "event": "Born in Kabul to Babur and Maham Begum"},
+      {"year": 1530, "event": "Succeeded father as Mughal emperor"},
+      {"year": 1539, "event": "Defeated by Sher Shah at Chausa, narrowly escaped"},
+      {"year": 1540, "event": "Decisively defeated at Kannauj, fled to Persia"},
+      {"year": 1542, "event": "Son Akbar born during exile in Sindh"},
+      {"year": 1555, "event": "Recaptured Delhi with Persian support"},
+      {"year": 1556, "event": "Died after falling from library stairs in Delhi"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Humayun"
+  },
+  {
+    "id": "aurangzeb",
+    "name": "Aurangzeb",
+    "title": "Mughal Emperor",
+    "birthYear": 1618,
+    "deathYear": 1707,
+    "biography": "Muhi-ud-Din Muhammad Aurangzeb was the sixth Mughal emperor who ruled from 1658 until his death. The empire reached its greatest territorial extent under him, covering nearly all of South Asia. A devout Muslim, Aurangzeb imposed Sharia law, reintroduced jizya tax on non-Muslims, and destroyed some Hindu temples. His policies alienated Rajputs, Sikhs and Marathas, leading to prolonged wars. Aurangzeb spent his later years in the Deccan fighting the Marathas under Shivaji's successors. His reign saw the decline of Mughal architecture and arts but produced important Islamic scholarly works. Though personally austere, his religious orthodoxy and endless wars drained the treasury. After his death at 88, the empire rapidly declined due to succession disputes and regional revolts.",
+    "achievements": [
+      "Expanded Mughal Empire to its greatest territorial extent",
+      "Compiled Fatawa-e-Alamgiri, comprehensive Islamic legal code",
+      "Built Badshahi Mosque in Lahore, among world's largest",
+      "Maintained large standing army and efficient bureaucracy",
+      "Established Islamic law as state policy",
+      "Kept detailed administrative records and correspondence",
+      "Personally led military campaigns into his 80s"
+    ],
+    "image": "/images/Aurangzeb.jpg",
+    "quote": "Faith and empire.",
+    "timeline": [
+      {"year": 1618, "event": "Born in Dahod to Shah Jahan and Mumtaz Mahal"},
+      {"year": 1636, "event": "Appointed viceroy of Deccan at age 18"},
+      {"year": 1658, "event": "Defeated brothers in war of succession, imprisoned father"},
+      {"year": 1666, "event": "Executed brother Dara Shukoh as threat to throne"},
+      {"year": 1669, "event": "Ordered destruction of prominent Hindu temples"},
+      {"year": 1675, "event": "Executed Sikh Guru Tegh Bahadur"},
+      {"year": 1681, "event": "Moved court to Deccan to fight Marathas"},
+      {"year": 1687, "event": "Captured Golconda after prolonged siege"},
+      {"year": 1707, "event": "Died in Ahmednagar at age 88 after 49-year reign"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Aurangzeb"
+  },
+  {
+    "id": "prithviraj",
+    "name": "Prithviraj Chauhan",
+    "title": "King of Ajmer and Delhi",
+    "birthYear": 1166,
+    "deathYear": 1192,
+    "biography": "Prithviraj Chauhan was a Rajput king of the Chauhan dynasty who ruled the kingdoms of Ajmer and Delhi in northern India during the latter half of the 12th century. He succeeded to the throne at age 11 and through military prowess expanded his territory across much of present-day Rajasthan, Haryana and Delhi. Prithviraj is celebrated for resisting Muslim invasions, particularly his victory in the First Battle of Tarain (1191) against Muhammad Ghori. The next year, Ghori returned and defeated Prithviraj at the Second Battle of Tarain through tactical innovations. Captured and taken to Afghanistan, Prithviraj was either executed or blinded according to different accounts. His life and love for Sanyogita, princess of Kannauj, became the subject of the epic poem Prithviraj Raso. Though his defeat opened North India to Muslim rule, Prithviraj remains a symbol of Rajput valor.",
+    "achievements": [
+      "Expanded Chauhan kingdom to include Delhi and much of North India",
+      "Defeated Muhammad Ghori in First Battle of Tarain (1191)",
+      "Patronized arts and literature at his court",
+      "Built forts and military infrastructure across kingdom",
+      "Maintained strong cavalry force of Rajput warriors",
+      "Became legendary figure in Rajput history and folklore",
+      "Subject of epic poem Prithviraj Raso detailing his life and romance"
+    ],
+    "image": "/images/Chauhan.jpg",
+    "quote": "Valor knows no defeat.",
+    "timeline": [
+      {"year": 1166, "event": "Born to Someshvara Chauhan and Karpuri Devi"},
+      {"year": 1177, "event": "Became king of Ajmer at age 11 under regency"},
+      {"year": 1180, "event": "Assumed full control of government"},
+      {"year": 1182, "event": "Conquered Delhi from Tomara rulers"},
+      {"year": 1189, "event": "Abducted and married Sanyogita, princess of Kannauj"},
+      {"year": 1191, "event": "Defeated Muhammad Ghori at First Battle of Tarain"},
+      {"year": 1192, "event": "Defeated and captured at Second Battle of Tarain"},
+      {"year": 1192, "event": "Executed or blinded in captivity in Afghanistan"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+  },
+  {
+    "id": "tantia-tope",
+    "name": "Tantia Tope",
+    "title": "General of 1857 Uprising",
+    "birthYear": 1814,
+    "deathYear": 1859,
+    "biography": "Tantia Tope was a prominent leader in the Indian Rebellion of 1857 against British rule. Born Ramachandra Pandurang Tope, he served as general to Nana Sahib of Bithur and became one of the rebellion's most formidable commanders. After the British recaptured Kanpur, Tantia Tope joined Rani Lakshmibai in Gwalior where they declared Nana Sahib as Peshwa. He displayed brilliant guerrilla tactics, moving rapidly between Central India and Rajasthan to evade British forces. Tantia Tope kept the rebellion alive for nearly a year after other leaders had been defeated. Captured through betrayal by Man Singh, a former ally, he was tried and executed at Shivpuri. His courage and military skills earned respect even from British opponents, who acknowledged him as the 'most troublesome' rebel leader.",
+    "achievements": [
+      "Led prolonged guerrilla campaign against British after fall of Delhi and Lucknow",
+      "Organized mobile warfare covering vast areas of Central India",
+      "Recaptured Gwalior from British-aligned Scindia rulers",
+      "Supported Rani Lakshmibai's resistance in Jhansi and Gwalior",
+      "Maintained rebellion's momentum through 1858 when others were defeated",
+      "Demonstrated innovative tactics against superior British forces",
+      "Became symbol of resistance through prolonged campaign"
+    ],
+    "image": "/images/tatya.jpg",
+    "quote": "For freedom till the end.",
+    "timeline": [
+      {"year": 1814, "event": "Born in Yeola, Maharashtra to Pandurang Rao Tope and Rukhmabai"},
+      {"year": 1851, "event": "Entered service of Nana Sahib in Bithur"},
+      {"year": 1857, "event": "Led rebel forces at Kanpur during uprising"},
+      {"year": 1858, "event": "Joined Rani Lakshmibai at Kalpi then Gwalior"},
+      {"year": 1858, "event": "Recaptured Gwalior from Scindia forces"},
+      {"year": 1858, "event": "Conducted guerrilla campaign across Central India"},
+      {"year": 1859, "event": "Betrayed and captured by Man Singh"},
+      {"year": 1859, "event": "Executed by hanging at Shivpuri"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Tantia_Tope"
+  },
+  {
+    "id": "mangal-pandey",
+    "name": "Mangal Pandey",
+    "title": "Soldier, 1857 Uprising",
+    "birthYear": 1827,
+    "deathYear": 1857,
+    "biography": "Mangal Pandey was an Indian soldier whose actions helped spark the Indian Rebellion of 1857 against British rule. A sepoy in the 34th Bengal Native Infantry of the British East India Company, Pandey rebelled against his officers on March 29, 1857 at Barrackpore. His protest was against the new Enfield rifle cartridges rumored to be greased with cow and pig fat, offensive to Hindu and Muslim soldiers. Pandey attacked and injured his British officers before being subdued. His trial and execution on April 8 made him a martyr and symbol of resistance. Though the Barrackpore incident was contained, it foreshadowed the wider rebellion that began two months later in Meerut. Pandey is remembered as one of India's first freedom fighters, with the Indian government commemorating his actions annually on April 8 as Martyrs' Day.",
+    "achievements": [
+      "Initiated first act of armed resistance in 1857 uprising",
+      "Became early martyr for Indian independence cause",
+      "Symbolized Indian soldiers' discontent with British rule",
+      "Inspired subsequent rebels through his defiance",
+      "Highlighted religious sensitivities in colonial military policies",
+      "Recognized as pioneer of India's freedom struggle"
+    ],
+    "image": "/images/pandey.jpg",
+    "quote": "Spark that lit the fire of rebellion.",
+    "timeline": [
+      {"year": 1827, "event": "Born in Nagwa village, Uttar Pradesh"},
+      {"year": 1849, "event": "Enlisted in Bengal Native Infantry of East India Company"},
+      {"year": 1857, "event": "Refused to use new rifle cartridges at Barrackpore"},
+      {"year": 1857, "event": "Attacked British officers on March 29"},
+      {"year": 1857, "event": "Tried and sentenced to death on April 6"},
+      {"year": 1857, "event": "Hanged at Barrackpore on April 8"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Mangal_Pandey"
+  },
+  {
+    "id": "begum-hazrat",
+    "name": "Begum Hazrat Mahal",
+    "title": "Queen of Awadh",
+    "birthYear": 1820,
+    "deathYear": 1879,
+    "biography": "Begum Hazrat Mahal was the wife of Nawab Wajid Ali Shah of Awadh who became a prominent leader of the Indian Rebellion of 1857. After the British annexed Awadh in 1856 and exiled her husband, she remained in Lucknow with their son Birjis Qadr. When the rebellion reached Awadh in 1857, she rallied taluqdars (landlords) and sepoys to revolt. Declaring her 11-year-old son as ruler, she organized the defense of Lucknow against British forces. After the British recaptured Lucknow in 1858, she fled to Nepal where she spent her final years in exile. Begum Hazrat Mahal was unique among rebel leaders for her administrative skills in running a rebel government. Her proclamation against British rule highlighted grievances like heavy taxation and religious interference. She refused British pension offers and died in Kathmandu, remaining unbowed to colonial authority.",
+    "achievements": [
+      "Led rebel government in Lucknow during 1857 uprising",
+      "Organized defense of Lucknow against British forces",
+      "Mobilized taluqdars and sepoys to join rebellion",
+      "Issued proclamations highlighting British misrule",
+      "Administered rebel-held territory effectively",
+      "Refused British offers of pension, choosing exile",
+      "Became symbol of resistance among women leaders"
+    ],
+    "image": "/images/Begum-Hazrat-Mahal.jpg",
+    "quote": "For Awadh and freedom we fight.",
+    "timeline": [
+      {"year": 1820, "event": "Born in Faizabad as Muhammadi Khanum"},
+      {"year": 1840, "event": "Married Nawab Wajid Ali Shah of Awadh"},
+      {"year": 1856, "event": "British annexed Awadh, exiled Nawab to Calcutta"},
+      {"year": 1857, "event": "Assumed leadership of rebellion in Lucknow"},
+      {"year": 1858, "event": "Escaped to Nepal after fall of Lucknow"},
+      {"year": 1879, "event": "Died in Kathmandu, buried in Jama Masjid there"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Begum_Hazrat_Mahal"
+  },
+  {
+    "id": "ranidurgavati",
+    "name": "Rani Durgavati",
+    "title": "Queen of Gondwana",
+    "birthYear": 1524,
+    "deathYear": 1564,
+    "biography": "Rani Durgavati was the ruling queen of Gondwana from 1550 until 1564. Born into the Chandela dynasty (famous for building Khajuraho temples), she married Dalpat Shah of the Gond kingdom. After his early death, she ruled as regent for their young son Vir Narayan. Durgavati expanded the kingdom and moved the capital to Chauragarh fort. A skilled administrator and warrior, she successfully defended against neighboring Malwa Sultanate attacks. When Mughal general Asaf Khan invaded seeking Gondwana's wealth, Durgavati led resistance despite being outnumbered. After initial victories, she was wounded in battle at Narrai. Choosing death over capture, she stabbed herself with her dagger. Akbar later criticized Asaf Khan for provoking the conflict. Durgavati became a symbol of Gond pride and women's valor, with universities and monuments named in her honor.",
+    "achievements": [
+      "Ruled Gondwana kingdom effectively for 16 years as regent",
+      "Expanded kingdom's territory and built new capital at Chauragarh",
+      "Developed infrastructure including water reservoirs and roads",
+      "Successfully defended against Malwa Sultanate attacks",
+      "Led from front against Mughal invasion despite numerical disadvantage",
+      "Became enduring symbol of Gond resistance and women's leadership",
+      "Patronized arts and culture in her kingdom"
+    ],
+    "image": "/images/rani-durgavati.jpg",
+    "quote": "Courage unto death before dishonor.",
+    "timeline": [
+      {"year": 1524, "event": "Born in Kalinjar fort to Keerat Rai of Chandela dynasty"},
+      {"year": 1542, "event": "Married Dalpat Shah of Gondwana kingdom"},
+      {"year": 1550, "event": "Became regent after husband's death, ruled for son Vir Narayan"},
+      {"year": 1556, "event": "Defeated Baz Bahadur of Malwa Sultanate"},
+      {"year": 1562, "event": "Moved capital to strategically located Chauragarh fort"},
+      {"year": 1564, "event": "Defeated Mughal vanguard at Narrai pass"},
+      {"year": 1564, "event": "Mortally wounded in subsequent battle, chose suicide over capture"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Rani_Durgavati"
+  },
+  {
+    "id": "harsha",
+    "name": "Harsha",
+    "title": "Emperor of North India",
+    "birthYear": 590,
+    "deathYear": 647,
+    "biography": "Harshavardhana, commonly called Harsha, was an Indian emperor who ruled North India from 606 to 647 CE. He belonged to the Vardhana dynasty and was the son of Prabhakaravardhana who defeated the Hunas. After his brother Rajyavardhana's assassination, Harsha ascended the throne at age 16 and spent years consolidating his kingdom. He eventually unified most of northern and northwestern India, with his capital at Kannauj. A convert from Hinduism to Mahayana Buddhism, Harsha was tolerant of other faiths and convened religious assemblies. The Chinese traveler Xuanzang left detailed accounts of his prosperous reign. Harsha was a patron of arts and learning, writing three Sanskrit plays himself. His empire declined after his death as no strong successor emerged, marking the end of ancient India's last great empire before Muslim invasions.",
+    "achievements": [
+      "Unified most of northern India after period of fragmentation",
+      "Promoted religious tolerance while personally favoring Buddhism",
+      "Convened grand religious assemblies at Kannauj and Prayag",
+      "Patronized Nalanda University, great center of Buddhist learning",
+      "Authored three Sanskrit plays (Ratnavali, Priyadarsika, Nagananda)",
+      "Maintained efficient administration across vast territory",
+      "Hosted Chinese pilgrim Xuanzang whose accounts detail his reign",
+      "Established charitable institutions and rest houses for travelers"
+    ],
+    "image": "/images/harshavardhana-king.jpg",
+    "quote": "Dharma as the compass of governance.",
+    "timeline": [
+      {"year": 590, "event": "Born to Prabhakaravardhana of Pushyabhuti dynasty"},
+      {"year": 606, "event": "Ascended throne after brother Rajyavardhana's assassination"},
+      {"year": 612, "event": "Completed consolidation of kingdom"},
+      {"year": 620, "event": "Conquered Bengal and parts of eastern India"},
+      {"year": 631, "event": "Defeated by Pulakeshin II of Chalukyas, halted southern expansion"},
+      {"year": 643, "event": "Held grand assembly at Kannauj attended by Xuanzang"},
+      {"year": 647, "event": "Died without heir, empire fragmented"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Harsha"
+  },
+  {
+    "id": "kanishka",
+    "name": "Kanishka",
+    "title": "Kushan Emperor",
+    "birthYear": 127,
+    "deathYear": 150,
+    "biography": "Kanishka I was the greatest ruler of the Kushan Empire which stretched from Central Asia to northern India during the 1st-3rd centuries CE. His reign marked the zenith of Kushan power and cultural influence. A patron of Buddhism, Kanishka convened the Fourth Buddhist Council in Kashmir which systematized Mahayana Buddhist doctrines. He built the monumental Kanishka stupa at Peshawar and patronized Gandharan art which blended Greek and Indian styles. Kanishka's empire controlled key Silk Road trade routes, facilitating cultural exchange between India, China and Rome. His coinage reflects religious tolerance, depicting Zoroastrian, Greek, Hindu and Buddhist deities. The Kushan calendar beginning in 78 CE (Shaka era) may have been started by Kanishka and is still used in India today. Though details of his life are scarce, Kanishka's reign was pivotal in spreading Buddhism to Central Asia and China.",
+    "achievements": [
+      "Convened Fourth Buddhist Council in Kashmir standardizing Mahayana texts",
+      "Built Kanishka stupa at Peshawar, one of tallest ancient structures",
+      "Patronized Gandhara art blending Greek and Indian styles",
+      "Established Kushan Empire as central Silk Road power",
+      "Promoted religious tolerance across diverse empire",
+      "May have initiated Shaka era calendar still used in India",
+      "Spread Buddhism along trade routes to Central Asia and China",
+      "Issued extensive gold coinage facilitating trade"
+    ],
+    "image": "/images/Kanishka.jpg",
+    "quote": "Empire through commerce and faith.",
+    "timeline": [
+      {"year": 127, "event": "Ascended Kushan throne (exact birth date unknown)"},
+      {"year": 130, "event": "Expanded empire to include parts of Central Asia and north India"},
+      {"year": 144, "event": "Convened Fourth Buddhist Council in Kashmir"},
+      {"year": 150, "event": "Died, succeeded by Huvishka"},
+      {"year": 78, "event": "Possible start of Shaka era under Kanishka (disputed)"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Kanishka"
+  },
+  {
+    "id": "pulakeshin",
+    "name": "Pulakeshin II",
+    "title": "Chalukya Emperor",
+    "birthYear": 610,
+    "deathYear": 642,
+    "biography": "Pulakeshin II was the most famous ruler of the Chalukya dynasty of Vatapi (modern Badami in Karnataka). During his reign, the Chalukyas became the dominant power in the Deccan, defeating Harsha's north Indian empire and the Pallavas of Kanchi. Pulakeshin's Aihole inscription by poet Ravikirti provides details of his military campaigns. He halted Harsha's southward expansion at the Narmada River in 630 CE, establishing the river as traditional boundary between north and south India. Pulakeshin later conquered parts of Pallava territory but was ultimately killed defending Vatapi from Pallava king Narasimhavarman I. His reign saw the flowering of early Chalukyan architecture including the rock-cut temples of Badami and Aihole's experimental temples that preceded later Dravidian styles. The Chalukya empire fragmented after his death but was revived by his descendants.",
+    "achievements": [
+      "Defeated Harshavardhana's north Indian empire at Narmada (630 CE)",
+      "Established Chalukya supremacy in Deccan for half century",
+      "Patronized early Chalukya architecture at Badami, Aihole and Pattadakal",
+      "Extended empire from Narmada to Kaveri rivers at peak",
+      "Commissioned Aihole inscription, important historical document",
+      "Maintained efficient administration across large territory",
+      "Promoted Sanskrit literature and temple construction",
+      "Developed distinctive Vesara style of temple architecture"
+    ],
+    "image": "/images/Pulakeshin.jpg",
+    "quote": "The Vindhyas stand witness to Chalukya valor.",
+    "timeline": [
+      {"year": 610, "event": "Became Chalukya king after overthrowing uncle Mangalesha"},
+      {"year": 615, "event": "Consolidated control over core Chalukya territories"},
+      {"year": 630, "event": "Defeated Harsha's forces at Narmada River"},
+      {"year": 641, "event": "Received Chinese embassy from Tang emperor"},
+      {"year": 642, "event": "Defeated and killed by Pallava king Narasimhavarman I"},
+      {"year": 634, "event": "Aihole inscription composed by court poet Ravikirti"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+  },
+  {
+    "id": "alauddin",
+    "name": "Alauddin Khilji",
+    "title": "Delhi Sultan",
+    "birthYear": 1266,
+    "deathYear": 1316,
+    "biography": "Alauddin Khilji was the most powerful ruler of the Khilji dynasty that ruled the Delhi Sultanate from 1296 to 1316. After assassinating his uncle Jalaluddin, Alauddin expanded the sultanate to its greatest extent through relentless military campaigns. He conquered Gujarat, Ranthambore, Chittor, Malwa and Devagiri, defeating Hindu kingdoms and Mongol invaders alike. Alauddin instituted radical economic reforms including price controls on essential goods and a standing army paid in cash. His market regulations and spy network maintained strict control over nobles and merchants. Though illiterate, Alauddin patronized Persian poetry and built the Alai Darwaza at Qutub Complex. His later years saw paranoid purges of nobles and family members. The sultanate declined after his death due to weak successors and administrative overreach.",
+    "achievements": [
+      "Expanded Delhi Sultanate to include most of India south of Narmada",
+      "Repelled multiple Mongol invasions saving India from devastation",
+      "Implemented comprehensive price control and market regulation system",
+      "Created first large standing army in medieval India paid in cash",
+      "Built Alai Darwaza, masterpiece of Indo-Islamic architecture",
+      "Established efficient spy network to monitor nobles and officials",
+      "Centralized administration reducing power of local chiefs",
+      "Introduced land revenue reforms based on measurement"
+    ],
+    "image": "/images/Khilji.jpg",
+    "quote": "Power through order and discipline.",
+    "timeline": [
+      {"year": 1266, "event": "Born as Ali Gurshasp in Afghanistan"},
+      {"year": 1296, "event": "Murdered uncle Jalaluddin Khilji, became sultan"},
+      {"year": 1298, "event": "Defeated Mongols at Jaran-Manjur"},
+      {"year": 1299, "event": "Conquered Gujarat, captured future general Malik Kafur"},
+      {"year": 1301, "event": "Captured Ranthambore after long siege"},
+      {"year": 1303, "event": "Conquered Chittorgarh, allegedly for Padmini"},
+      {"year": 1305, "event": "Defeated Mongols again at Amroha"},
+      {"year": 1308, "event": "Completed conquest of Malwa"},
+      {"year": 1311, "event": "Malik Kafur's expedition to South India reached Madurai"},
+      {"year": 1316, "event": "Died in Delhi after prolonged illness"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Alauddin_Khilji"
+  },
+  {
+    "id": "krishna-devaraya",
+    "name": "Harihara I",
+    "title": "Founder of Vijayanagara",
+    "birthYear": 1296,
+    "deathYear": 1356,
+    "biography": "Harihara I, also called Hakka, was the founder of the Vijayanagara Empire along with his brother Bukka Raya I. Sons of Sangama, they were originally commanders in the Hoysala army before establishing their own kingdom. With guidance from scholar Vidyaranya, they founded Vijayanagara in 1336 as a Hindu bulwark against Muslim invasions from the north. Harihara ruled the nascent kingdom from 1336 to 1356, consolidating control over the Deccan plateau. He established the Sangama dynasty and laid the administrative foundations for the empire's later greatness. Harihara's reign saw the construction of Vijayanagara's first temples and fortifications. Though less celebrated than later rulers like Krishnadevaraya, Harihara's establishment of Vijayanagara preserved Hindu sovereignty in South India for three centuries against Delhi Sultanate pressure.",
+    "achievements": [
+      "Co-founded Vijayanagara Empire as Hindu response to Delhi Sultanate",
+      "Established Sangama dynasty that ruled for over a century",
+      "Built initial fortifications and temples at Vijayanagara capital",
+      "Consolidated control over Tungabhadra-Krishna doab region",
+      "Laid administrative foundations for later imperial expansion",
+      "Protected Hindu kingdoms and temples from northern invasions",
+      "Worked with brother Bukka to establish stable succession system"
+    ],
+    "image": "/images/Harihara.jpg",
+    "quote": "Unity in the Deccan against foreign domination.",
+    "timeline": [
+      {"year": 1296, "event": "Born to Sangama, a chieftain in Hoysala service"},
+      {"year": 1336, "event": "Founded Vijayanagara Empire with brother Bukka"},
+      {"year": 1343, "event": "Defeated Hoysala king Veera Ballala III"},
+      {"year": 1346, "event": "Completed conquest of Hoysala territories"},
+      {"year": 1356, "event": "Died, succeeded by brother Bukka Raya I"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Harihara_I"
+  },
+  {
+    "id": "ranjit-singh-ii",
+    "name": "Guru Gobind Singh",
+    "title": "10th Sikh Guru",
+    "birthYear": 1666,
+    "deathYear": 1708,
+    "biography": "Guru Gobind Singh was the tenth and last human Sikh Guru, known for founding the Khalsa warrior community and completing the Guru Granth Sahib. Born in Patna, he became Guru at age nine after his father Guru Tegh Bahadur's execution by Aurangzeb. Gobind Singh spent years fighting hill rajas allied with Mughals, developing Sikh martial traditions. In 1699, he initiated the Khalsa at Anandpur Sahib, giving Sikhs distinct identity with the Five Ks. His four sons were martyred - two in battle, two executed by Mughals. The Guru compiled the final version of Sikh scripture and declared it the eternal Guru before his death. Wounded by an assassin sent by Wazir Khan, Gobind Singh died at Nanded where he had established a community. His legacy shaped Sikh identity as the 'saint-soldier' ideal.",
+    "achievements": [
+      "Founded Khalsa in 1699, giving Sikhs distinct identity and discipline",
+      "Established Five Ks as articles of faith for Khalsa Sikhs",
+      "Compiled final version of Guru Granth Sahib, declared it eternal Guru",
+      "Composed numerous hymns and works including Jaap Sahib",
+      "Led Sikh resistance against Mughal and hill raja oppression",
+      "Created martial tradition central to Sikh identity",
+      "Institutionalized Sikh ceremonies and codes of conduct",
+      "Promoted equality by giving all Khalsa members surname Singh (lion)"
+    ],
+    "image": "/images/Guru.jpg",
+    "quote": "Deh Siva bar mohe ihe... (O Lord, grant me this boon... that I may never hesitate to do righteous deeds)",
+    "timeline": [
+      {"year": 1666, "event": "Born in Patna to Guru Tegh Bahadur and Mata Gujri"},
+      {"year": 1675, "event": "Became tenth Guru at age nine after father's execution"},
+      {"year": 1684, "event": "Wrote Chandi di Var celebrating divine feminine power"},
+      {"year": 1699, "event": "Founded Khalsa at Anandpur Sahib on Vaisakhi"},
+      {"year": 1704, "event": "Defended Anandpur against combined Mughal-hill raja siege"},
+      {"year": 1704, "event": "Younger sons bricked alive at Sirhind, elder died in battle"},
+      {"year": 1705, "event": "Wrote Zafarnama epistle to Aurangzeb after Chamkaur battle"},
+      {"year": 1708, "event": "Died from wounds inflicted by assassin at Nanded"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"
+  },
+  {
+    "id": "guru-nanak",
+    "name": "Guru Nanak",
+    "title": "Founder of Sikhism",
+    "birthYear": 1469,
+    "deathYear": 1539,
+    "biography": "Guru Nanak was the founder of Sikhism and the first of the ten Sikh Gurus. Born in Rai Bhoi Ki Talwandi (now Nankana Sahib, Pakistan), he showed spiritual inclination from childhood. After a transformative experience at age 30, Nanak began extensive travels across India and beyond, spreading his teachings through hymns (shabads). His philosophy emphasized one God (Ik Onkar), equality of all humans, honest living, and devotion over ritual. Nanak rejected caste distinctions and gender inequality. He established the town of Kartarpur where followers (Sikhs) gathered for communal worship and langar (free kitchen). Before death, Nanak appointed Lehna as successor, naming him Guru Angad. Nanak's teachings, preserved in Sikh scripture, laid the foundation for a distinct religious tradition that would be developed by subsequent Gurus.",
+    "achievements": [
+      "Founded Sikhism, the world's fifth largest religion",
+      "Formulated core Sikh beliefs in one God and equality",
+      "Composed 974 hymns forming basis of Guru Granth Sahib",
+      "Established institution of langar (community kitchen)",
+      "Rejected caste system and ritualistic practices",
+      "Undertook four major journeys (udasis) spreading teachings",
+      "Founded Kartarpur as first Sikh community",
+      "Created tradition of householder-saints (no monasticism)"
+    ],
+    "image": "/images/nanak.jpg",
+    "quote": "There is but one God. Truth is His name.",
+    "timeline": [
+      {"year": 1469, "event": "Born in Rai Bhoi Ki Talwandi (now Nankana Sahib, Pakistan)"},
+      {"year": 1475, "event": "Sent to school but showed spiritual inclination"},
+      {"year": 1487, "event": "Married Sulakhani and had two sons"},
+      {"year": 1499, "event": "Disappeared in river, reappeared after three days with divine message"},
+      {"year": 1499, "event": "Undertook four major journeys (udasis) across India and beyond"},
+      {"year": 1521, "event": "Founded Kartarpur settlement on Ravi River"},
+      {"year": 1539, "event": "Appointed Lehna (Guru Angad) as successor"},
+      {"year": 1539, "event": "Died in Kartarpur, controversy over burial vs cremation"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Guru_Nanak"
+  },
+  {
+    "id": "ranjit-singh-iii",
+    "name": "Hari Singh Nalwa",
+    "title": "Sikh General",
+    "birthYear": 1791,
+    "deathYear": 1837,
+    "biography": "Hari Singh Nalwa was the commander-in-chief of the Sikh Khalsa Army under Maharaja Ranjit Singh. Born in Gujranwala, he joined Ranjit Singh's service as a teenager and rose through military prowess. Nalwa earned his name ('nalwa' meaning tiger's claw) after killing a tiger barehanded. He conquered and administered territories along the unstable northwest frontier, building forts like Jamrud at the mouth of Khyber Pass. Nalwa defeated Afghan forces in multiple battles including the 1821 Battle of Mangal where he was severely wounded. As governor of Kashmir (1820-21), he reformed administration and suppressed rebellions. His presence kept Afghan invaders at bay for decades. Nalwa was killed defending Jamrud during the 1837 Battle of Jamrud against Afghan forces. His military genius and frontier management made him the most feared Sikh general.",
+    "achievements": [
+      "Consolidated Sikh control over turbulent northwest frontier",
+      "Built series of forts including Jamrud at Khyber Pass entrance",
+      "Defeated Afghan forces in multiple battles securing western borders",
+      "Administered Kashmir efficiently during brief governorship",
+      "Developed effective intelligence network along frontier",
+      "Implemented revenue and administrative reforms in conquered areas",
+      "Became legendary figure among Afghans for military prowess",
+      "Extended Sikh Empire to farthest western limits"
+    ],
+    "image": "/images/sardarHari.jpg",
+    "quote": "Courage at the Khyber, where empires falter.",
+    "timeline": [
+      {"year": 1791, "event": "Born in Gujranwala to Gurdial Singh Uppal"},
+      {"year": 1804, "event": "Entered Maharaja Ranjit Singh's service"},
+      {"year": 1807, "event": "Killed tiger barehanded, earned name 'Nalwa'"},
+      {"year": 1813, "event": "Led forces at Battle of Attock against Afghans"},
+      {"year": 1818, "event": "Captured and governed Kashmir for a year"},
+      {"year": 1821, "event": "Severely wounded at Battle of Mangal against Afghans"},
+      {"year": 1834, "event": "Conquered Peshawar from Afghans"},
+      {"year": 1837, "event": "Killed defending Jamrud Fort during Afghan siege"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Hari_Singh_Nalwa"
+  },
+  {
+    "id": "rajendra-i",
+    "name": "Rajendra Chola I",
+    "title": "Chola Emperor",
+    "birthYear": 971,
+    "deathYear": 1044,
+    "biography": "Rajendra Chola I was a Chola emperor who succeeded his father Raja Raja Chola I in 1014 and expanded the empire to its greatest extent. His reign marked the peak of Chola military and naval power. Rajendra launched a northern expedition reaching the Ganges, earning him the title 'Gangaikonda' (Conqueror of the Ganga). He built a new capital called Gangaikonda Cholapuram with a massive temple. Rajendra's navy dominated the Bay of Bengal, conquering Srivijaya (Sumatra) and other Southeast Asian territories in 1025. These campaigns secured trade routes and brought wealth to the Chola heartland. Domestically, Rajendra continued his father's administrative reforms and temple building. His reign saw the flowering of Tamil literature and the construction of magnificent temples that are UNESCO World Heritage Sites today.",
+    "achievements": [
+      "Extended Chola Empire to its greatest territorial extent",
+      "Conducted northern expedition up to Ganges river",
+      "Built new capital Gangaikonda Cholapuram with massive temple",
+      "Launched naval campaigns conquering Srivijaya (Sumatra) and Malay Peninsula",
+      "Established Chola dominance over Bay of Bengal trade routes",
+      "Continued father's temple construction and administrative reforms",
+      "Patronized Tamil literature during golden age",
+      "Created one of ancient India's most powerful navies"
+    ],
+    "image": "/images/Rajendra-chola-1.jpg",
+    "quote": "Across the seas we sail to uphold Chola glory.",
+    "timeline": [
+      {"year": 971, "event": "Born to Raja Raja Chola I and Tribhuvana Mahadevi"},
+      {"year": 1012, "event": "Appointed co-regent by father"},
+      {"year": 1014, "event": "Became sole ruler after father's death"},
+      {"year": 1017, "event": "Completed conquest of Sri Lanka"},
+      {"year": 1023, "event": "Launched northern expedition reaching Ganges"},
+      {"year": 1025, "event": "Sent naval expedition against Srivijaya empire"},
+      {"year": 1035, "event": "Completed Gangaikonda Cholapuram capital"},
+      {"year": 1044, "event": "Died after 30-year reign, succeeded by Rajadhiraja"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Rajendra_Chola_I"
+  },
+  {
+    "id": "apj-kalam",
+    "name": "APJ Abdul Kalam",
+    "title": "President & Scientist",
+    "birthYear": 1931,
+    "deathYear": 2015,
+    "biography": "Avul Pakir Jainulabdeen Abdul Kalam was an Indian aerospace scientist and statesman who served as the 11th President of India from 2002 to 2007. Born in Rameswaram, Tamil Nadu, he studied physics and aerospace engineering. Kalam spent four decades as scientist and administrator at DRDO and ISRO, playing key roles in India's civilian space program and military missile development. He was chief project coordinator for Pokhran-II nuclear tests (1998) and earned the nickname 'Missile Man of India'. As president, Kalam focused on inspiring youth and promoting education. His simple lifestyle and motivational speeches made him immensely popular, especially among students. Kalam authored several books including Wings of Fire and India 2020. He died delivering a lecture at IIM Shillong, remaining active until his last moments. Kalam received India's highest civilian honor, the Bharat Ratna, in 1997.",
+    "achievements": [
+      "Played pivotal role in India's Pokhran-II nuclear tests (1998)",
+      "Developed key missile systems including Agni and Prithvi",
+      "Led development of India's first Satellite Launch Vehicle (SLV-III)",
+      "Served as 11th President of India (2002-2007), known as People's President",
+      "Authored inspirational books like Wings of Fire and Ignited Minds",
+      "Promoted education, especially in science and technology",
+      "Conceptualized India 2020 vision for developed nation status",
+      "Received Bharat Ratna and numerous international honors"
+    ],
+    "image": "/images/kalam.jpg",
+    "quote": "Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.",
+    "timeline": [
+      {"year": 1931, "event": "Born in Rameswaram to Jainulabdeen and Ashiamma"},
+      {"year": 1954, "event": "Graduated in physics from St. Joseph's College, Tiruchirappalli"},
+      {"year": 1960, "event": "Joined Aeronautical Development Establishment of DRDO"},
+      {"year": 1969, "event": "Transferred to ISRO as project director for SLV-III"},
+      {"year": 1980, "event": "Successfully launched Rohini satellite with SLV-III"},
+      {"year": 1982, "event": "Returned to DRDO to lead Integrated Guided Missile Development Program"},
+      {"year": 1998, "event": "Played key role in Pokhran-II nuclear tests"},
+      {"year": 2002, "event": "Elected 11th President of India"},
+      {"year": 2007, "event": "Completed presidential term, returned to academic life"},
+      {"year": 2015, "event": "Died from cardiac arrest while delivering lecture at IIM Shillong"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/APJ_Abdul_Kalam"
+  },
+  {
+    "id": "lal-bahadur",
+    "name": "Lal Bahadur Shastri",
+    "title": "2nd Prime Minister of India",
+    "birthYear": 1904,
+    "deathYear": 1966,
+    "biography": "Lal Bahadur Shastri was the second Prime Minister of India and leader of the Indian National Congress. Born in Mughalsarai, he joined the independence movement as a teenager, inspired by Gandhi. Shastri spent years in British jails during the freedom struggle. After independence, he held various ministerial positions, reforming the police system and promoting the White Revolution (milk production). As Prime Minister during 1964-66, Shastri led India through the 1965 war with Pakistan, giving the slogan 'Jai Jawan Jai Kisan' (Hail the Soldier, Hail the Farmer). The Tashkent Agreement ended hostilities but Shastri died mysteriously hours after signing it. His sudden death raised conspiracy theories though officially attributed to heart attack. Shastri was known for his personal integrity, simple lifestyle and commitment to socialist economic policies. The Green Revolution and nuclear program were initiated during his brief premiership.",
+    "achievements": [
+      "Led India to victory in 1965 war with Pakistan",
+      "Gave iconic slogan 'Jai Jawan Jai Kisan' unifying defense and agriculture",
+      "Signed Tashkent Agreement ending 1965 war hostilities",
+      "Initiated White Revolution boosting milk production",
+      "Laid groundwork for Green Revolution in agriculture",
+      "Started India's nuclear program at Trombay",
+      "Promoted socialist economic policies with focus on self-reliance",
+      "Known for personal honesty and simple lifestyle as public servant"
+    ],
+    "image": "/images/Shastri.jpg",
+    "quote": "Jai Jawan, Jai Kisan.",
+    "timeline": [
+      {"year": 1904, "event": "Born in Mughalsarai to Sharada Prasad Srivastava and Ramdulari Devi"},
+      {"year": 1921, "event": "Joined Non-Cooperation Movement as teenager"},
+      {"year": 1930, "event": "Participated in Salt Satyagraha, imprisoned"},
+      {"year": 1937, "event": "Elected to UP legislative assembly"},
+      {"year": 1947, "event": "Became Minister of Police in UP government"},
+      {"year": 1951, "event": "Appointed General Secretary of Congress party"},
+      {"year": 1952, "event": "Became Union Minister for Railways"},
+      {"year": 1964, "event": "Became Prime Minister after Nehru's death"},
+      {"year": 1965, "event": "Led India during war with Pakistan"},
+      {"year": 1966, "event": "Died in Tashkent after signing peace agreement"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri"
+  },
+  {
+    "id": "sivaji-ii",
+    "name": "Bajirao I",
+    "title": "Peshwa of Maratha Empire",
+    "birthYear": 1700,
+    "deathYear": 1740,
+    "biography": "Bajirao I was the 7th Peshwa (prime minister) of the Maratha Empire who served from 1720 until his death. Considered the greatest cavalry commander in Indian history, he never lost a battle in his 20-year military career. Bajirao expanded Maratha power northwards, defeating the Mughals, Nizam and other rivals through rapid movements and daring tactics. His famous quote 'Strike at the trunk and the branches will fall' reflected his strategy of attacking the enemy's heartland. Bajirao established Maratha supremacy in Malwa, Gujarat and Bundelkhand through campaigns like the 1737 sack of Delhi. He founded the city of Pune as Maratha capital and built the Shanivar Wada palace. Bajirao's relationship with Mastani, a Muslim princess, became legendary though controversial. His military genius laid the foundation for Maratha dominance until the Third Battle of Panipat (1761).",
+    "achievements": [
+      "Never lost a battle in 20-year military career",
+      "Expanded Maratha Empire to include Malwa, Gujarat and Bundelkhand",
+      "Defeated Nizam-ul-Mulk at Palkhed (1728) through brilliant maneuver warfare",
+      "Sacked Delhi (1737) demonstrating Maratha power over Mughals",
+      "Founded Pune as Maratha administrative and cultural capital",
+      "Built Shanivar Wada palace complex in Pune",
+      "Created highly mobile cavalry force that dominated 18th century warfare",
+      "Established Maratha influence across North and Central India"
+    ],
+    "image": "/images/BajiraoI.jpg",
+    "quote": "Strike where the enemy is weakest and disappear like the wind.",
+    "timeline": [
+      {"year": 1700, "event": "Born in Dubere village to Balaji Vishwanath and Radhabai"},
+      {"year": 1720, "event": "Appointed Peshwa at age 20 by Shahu Maharaj"},
+      {"year": 1724, "event": "Defeated Nizam-ul-Mulk's forces at Battle of Sakhar-kheda"},
+      {"year": 1728, "event": "Victory over Nizam at Palkhed through maneuver warfare"},
+      {"year": 1731, "event": "Marched into Bundelkhand, secured Maratha influence"},
+      {"year": 1737, "event": "Sacked Delhi, demonstrated Maratha power over Mughals"},
+      {"year": 1739, "event": "Defeated Portuguese in Bassein campaign"},
+      {"year": 1740, "event": "Died suddenly at Raverkhedi while preparing campaign"}
+    ],
+    "relatedForts": ["raigad"],
+    "relatedEvents": ["shivaji-coronation"],
+    "moreInfo": "https://en.wikipedia.org/wiki/Bajirao_I"
+  },
+  {
+    "id": "shivaji-maharaj-ii",
+    "name": "Chhatrapati Sambhaji Maharaj",
+    "title": "Maratha Emperor",
+    "birthYear": 1657,
+    "deathYear": 1689,
+    "biography": "Sambhaji Bhosale was the second Chhatrapati of the Maratha Empire, succeeding his father Shivaji in 1681. His nine-year reign was marked by constant warfare against the Mughal emperor Aurangzeb who had invaded the Deccan. Sambhaji displayed military skill in early victories but was eventually captured, tortured and executed by Aurangzeb. Despite this tragic end, he preserved Maratha sovereignty during a critical period. Sambhaji was a scholar who composed poetry in Sanskrit and Marathi. His steadfast resistance forced Aurangzeb to remain in the Deccan for 27 years, weakening Mughal power elsewhere. Sambhaji's martyrdom inspired continued Maratha resistance under his brother Rajaram and later Shivaji II. Modern historians recognize his crucial role in preventing Maratha collapse after Shivaji's death.",
+    "achievements": [
+      "Preserved Maratha independence against overwhelming Mughal forces",
+      "Won early victories against Mughals at Wai and Burhanpur",
+      "Composed Sanskrit poetry and literary works while king",
+      "Provided leadership during critical transition after Shivaji's death",
+      "Forced Aurangzeb to commit Mughal resources to long Deccan campaign",
+      "Maintained Maratha naval power along Konkan coast",
+      "Became martyr whose execution galvanized Maratha resistance",
+      "Protected core territories despite relentless Mughal pressure"
+    ],
+    "image": "/images/DhakleDhani.jpg",
+    "quote": "Honor above life, duty above comfort.",
+    "timeline": [
+      {"year": 1657, "event": "Born at Purandar Fort to Shivaji and Saibai"},
+      {"year": 1666, "event": "Taken to Mughal court as hostage during Shivaji's Agra visit"},
+      {"year": 1678, "event": "Married Yesubai, daughter of Pilaji Shirke"},
+      {"year": 1681, "event": "Crowned Chhatrapati after contentious succession dispute"},
+      {"year": 1682, "event": "Defeated Mughals at Battle of Wai"},
+      {"year": 1687, "event": "Sacked Burhanpur, major Mughal trade center"},
+      {"year": 1689, "event": "Captured by Mughals at Sangameshwar"},
+      {"year": 1689, "event": "Executed after torture by Aurangzeb's orders"}
+    ],
+    "relatedForts": ["raigad"],
+    "relatedEvents": ["shivaji-coronation"],
+    "moreInfo": "https://en.wikipedia.org/wiki/Sambhaji"
+  },
+  {
+    "id": "rajput-udai",
+    "name": "Udai Singh II",
+    "title": "Ruler of Mewar",
+    "birthYear": 1522,
+    "deathYear": 1572,
+    "biography": "Udai Singh II was the Maharana of Mewar who founded the city of Udaipur after losing Chittorgarh to Mughal emperor Akbar. Son of Rana Sanga, he became ruler after a period of turmoil following his father's death. When Akbar besieged Chittorgarh in 1567, Udai Singh followed Rajput tradition by sending the women to commit jauhar (self-immolation) while men fought to death. However, he himself retreated to the Aravalli hills on advice of nobles to preserve the dynasty. There he established a new capital at Udaipur which became the seat of Mewar rulers. Udai Singh built the City Palace complex and Lake Pichola's island palaces. Though criticized for leaving Chittorgarh, his decision ensured Mewar's survival as the only major Rajput state never to submit to Mughal authority during Akbar's reign.",
+    "achievements": [
+      "Founded Udaipur as new capital of Mewar after fall of Chittorgarh",
+      "Preserved Sisodia dynasty when other Rajput houses submitted to Mughals",
+      "Built initial structures of Udaipur's City Palace complex",
+      "Developed Lake Pichola with island palaces",
+      "Maintained Mewar's independence despite Mughal pressure",
+      "Provided refuge to other Rajput clans resisting Mughals",
+      "Laid foundation for Udaipur's later cultural flowering",
+      "Kept Mewar's martial traditions alive during challenging period"
+    ],
+    "image": "/images/UdaiII.jpg",
+    "quote": "From ashes rises Mewar's phoenix.",
+    "timeline": [
+      {"year": 1522, "event": "Born to Rana Sanga and Rani Karnavati"},
+      {"year": 1537, "event": "Became ruler after period of instability"},
+      {"year": 1567, "event": "Left Chittorgarh before Akbar's siege"},
+      {"year": 1559, "event": "Founded Udaipur as new capital"},
+      {"year": 1568, "event": "Chittorgarh fell to Mughals after heroic defense"},
+      {"year": 1572, "event": "Died in Udaipur, succeeded by Maharana Pratap"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Udai_Singh_II"
+  },
+  {
+    "id": "banda-bahadur",
+    "name": "Banda Singh Bahadur",
+    "title": "Sikh Commander",
+    "birthYear": 1670,
+    "deathYear": 1716,
+    "biography": "Banda Singh Bahadur was a Sikh military commander who led the rebellion against the Mughal Empire in the early 18th century. Originally a Hindu ascetic named Lachman Dev, he was converted to Sikhism by Guru Gobind Singh and given the name Banda (slave) Bahadur (brave). After the Guru's death, Banda led Sikh forces against the Mughals, capturing Sirhind in 1710 and avenging the execution of Guru Gobind Singh's younger sons. He established Sikh rule over territory between the Sutlej and Yamuna rivers, minting coins in the name of Guru Nanak-Gobind Singh. Banda introduced land reforms redistributing land to peasants. After years of guerrilla warfare, he was captured at Gurdas Nangal in 1715 and executed in Delhi in 1716 along with hundreds of Sikhs. Though his rebellion was crushed, Banda inspired later Sikh resistance leading to the eventual establishment of Sikh rule under Ranjit Singh.",
+    "achievements": [
+      "Led first major Sikh uprising against Mughal rule",
+      "Captured Sirhind (1710) avenging martyrdom of Guru's sons",
+      "Established short-lived Sikh state in Punjab",
+      "Introduced land reforms benefiting peasantry",
+      "Minted first Sikh coins in name of Guru Nanak-Gobind Singh",
+      "Forced Mughals to recognize Sikh military power",
+      "Inspired later Sikh resistance leading to eventual sovereignty",
+      "Maintained resistance for years despite overwhelming odds"
+    ],
+    "image": "/images/banda_singh1.jpg",
+    "quote": "Justice through courage, freedom through sacrifice.",
+    "timeline": [
+      {"year": 1670, "event": "Born as Lachman Dev in Rajouri (Jammu)"},
+      {"year": 1708, "event": "Met Guru Gobind Singh at Nanded, converted to Sikhism"},
+      {"year": 1709, "event": "Led Sikh forces to Punjab to fight Mughals"},
+      {"year": 1710, "event": "Captured Sirhind and executed Wazir Khan"},
+      {"year": 1710, "event": "Established Sikh rule in parts of Punjab"},
+      {"year": 1715, "event": "Besieged at Gurdas Nangal for eight months"},
+      {"year": 1716, "event": "Captured, tortured and executed in Delhi"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Banda_Singh_Bahadur"
+  },
+  {
+    "id": "shah-jahan",
+    "name": "Shah Jahan",
+    "title": "Mughal Emperor",
+    "birthYear": 1592,
+    "deathYear": 1666,
+    "biography": "Shahab-ud-din Muhammad Khurram, known as Shah Jahan (King of the World), was the fifth Mughal emperor who ruled from 1628 to 1658. His reign marked the zenith of Mughal architecture, with the construction of the Taj Mahal, Red Fort, Jama Masjid and Shalimar Gardens. Shah Jahan expanded the empire through campaigns in Deccan and Central Asia. The Mughal court reached unprecedented splendor under his rule, with the famous Peacock Throne symbolizing imperial grandeur. His wife Mumtaz Mahal's death during childbirth in 1631 inspired the Taj Mahal's construction as her mausoleum. Shah Jahan fell ill in 1657, triggering a war of succession won by his son Aurangzeb who imprisoned him at Agra Fort. From his prison balcony, Shah Jahan could view the Taj Mahal until his death in 1666, buried beside his beloved wife.",
+    "achievements": [
+      "Commissioned Taj Mahal, one of the Seven Wonders of the World",
+      "Built Red Fort in Delhi and renovated Agra Fort",
+      "Constructed Jama Masjid among India's largest mosques",
+      "Created Shalimar Gardens in Lahore and Kashmir",
+      "Had the magnificent Peacock Throne crafted",
+      "Expanded Mughal empire through Deccan campaigns",
+      "Patronized arts, especially architecture and jewelry",
+      "Maintained prosperous empire with flourishing trade"
+    ],
+    "image": "/images/shah-jahan.jpg",
+    "quote": "Eternal beauty in marble and justice in governance.",
+    "timeline": [
+      {"year": 1592, "event": "Born in Lahore to Jahangir and Jagat Gosain"},
+      {"year": 1612, "event": "Married Arjumand Banu Begum (Mumtaz Mahal)"},
+      {"year": 1628, "event": "Became emperor after defeating rivals"},
+      {"year": 1631, "event": "Mumtaz Mahal died during childbirth"},
+      {"year": 1632, "event": "Began construction of Taj Mahal"},
+      {"year": 1638, "event": "Founded Shahjahanabad (Old Delhi) as new capital"},
+      {"year": 1648, "event": "Completed Red Fort in Delhi"},
+      {"year": 1657, "event": "Fell ill, triggering war of succession"},
+      {"year": 1658, "event": "Deposed by son Aurangzeb, imprisoned at Agra Fort"},
+      {"year": 1666, "event": "Died in captivity, buried in Taj Mahal"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Shah_Jahan"
+  },
+  {
+    "id": "dnyaneshwar",
+    "name": "Sant Dnyaneshwar",
+    "title": "Saint & Bhakti Poet",
+    "birthYear": 1275,
+    "deathYear": 1296,
+    "biography": "Sant Dnyaneshwar (also Jnaneshwar) was a 13th-century Marathi saint, poet, philosopher and yogi of the Nath tradition. His commentary on the Bhagavad Gita called Dnyaneshwari is considered a masterpiece of Marathi literature and foundational text of the Bhakti movement in Maharashtra. Born into a Brahmin family that had been excommunicated, Dnyaneshwar and his siblings were denied Vedic education but attained spiritual wisdom through devotion. His abhangas (devotional poems) and the Amrutanubhav on Advaita philosophy are equally revered. Dnyaneshwar performed miracles to prove his spiritual attainment to skeptical priests. At age 21, he entered samadhi (conscious exit from body) at Alandi where his samadhi shrine remains a major pilgrimage site. Dnyaneshwar's teachings emphasized devotion (bhakti) as accessible to all castes, laying the foundation for the Varkari tradition that continues today.",
+    "achievements": [
+      "Authored Dnyaneshwari, seminal commentary on Bhagavad Gita in Marathi",
+      "Wrote Amrutanubhav expounding Advaita Vedanta philosophy",
+      "Composed devotional abhangas forming core of Varkari tradition",
+      "Promoted bhakti (devotion) as accessible to all regardless of caste",
+      "Established philosophical basis for Marathi spiritual literature",
+      "Performed miracles demonstrating spiritual power to skeptical priests",
+      "Became model for sant tradition in Maharashtra",
+      "Inspired Varkari pilgrimage tradition to Pandharpur"
+    ],
+    "image": "/images/santDyaneshwar.jpg",
+    "quote": "Knowledge dispels darkness as sunlight scatters night.",
+    "timeline": [
+      {"year": 1275, "event": "Born in Apegaon village to Vithalpant and Rukminibai"},
+      {"year": 1287, "event": "Family excommunicated after father resumed householder life"},
+      {"year": 1290, "event": "Composed Dnyaneshwari at age 15"},
+      {"year": 1292, "event": "Wrote Amrutanubhav on non-dualistic philosophy"},
+      {"year": 1294, "event": "Performed miracles including making buffalo recite Vedas"},
+      {"year": 1296, "event": "Entered samadhi at Alandi at young age"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Jnaneshwar"
+  },
+  {
+    "id": "tukaram",
+    "name": "Sant Tukaram",
+    "title": "Saint & Bhakti Poet",
+    "birthYear": 1608,
+    "deathYear": 1650,
+    "biography": "Sant Tukaram was a 17th-century Marathi saint and poet of the Bhakti movement in Maharashtra. A shudra by birth, he is considered the most important saint of the Varkari tradition. Tukaram composed over 5,000 abhangas (devotional poems) in Marathi praising Lord Vithoba of Pandharpur. His poetry, written in simple language accessible to common people, covers themes of devotion, ethics and social equality. Tukaram faced persecution from orthodox Brahmins who threw his writings into the river, but legend says the manuscripts miraculously reappeared. He was a householder saint who balanced spiritual life with family responsibilities. Tukaram's teachings influenced Shivaji Maharaj and continue to inspire millions. According to tradition, he ascended to heaven in a chariot at Dehu, where his samadhi shrine stands. The Tukaram Gatha compilation remains central to Varkari worship.",
+    "achievements": [
+      "Composed over 5,000 abhangas forming core of Varkari devotional literature",
+      "Promoted bhakti accessible to all castes and social groups",
+      "Expressed profound spiritual ideas in simple Marathi language",
+      "Defied caste restrictions through his devotional practices",
+      "Inspired Shivaji Maharaj and Maratha resistance to Mughals",
+      "Strengthened Pandharpur's importance as pilgrimage center",
+      "Established model of householder-saint balancing spiritual and worldly duties",
+      "His poetry continues to be sung in bhajan and kirtan traditions"
+    ],
+    "image": "/images/santTukaram.jpg",
+    "quote": "Surrender to God is true freedom.",
+    "timeline": [
+      {"year": 1608, "event": "Born in Dehu village to Bolhoba and Kanakai"},
+      {"year": 1629, "event": "First spiritual experience after family's deaths in famine"},
+      {"year": 1630, "event": "Began composing abhangas and kirtans"},
+      {"year": 1635, "event": "Orthodox Brahmins threw his manuscripts into river"},
+      {"year": 1645, "event": "Met Shivaji Maharaj who became his disciple"},
+      {"year": 1650, "event": "Ascended to heaven in divine chariot according to tradition"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Tukaram"
+  },
+  {
+    "id": "namdev",
+    "name": "Sant Namdev",
+    "title": "Saint & Poet",
+    "birthYear": 1270,
+    "deathYear": 1350,
+    "biography": "Sant Namdev was a 14th-century Marathi saint and poet of the Varkari tradition who significantly influenced the Bhakti movement across India. Born into a low-caste tailor family, Namdev became a passionate devotee of Lord Vithoba of Pandharpur. His abhangas (devotional poems) in Marathi and Hindi emphasize devotion over ritual and caste distinctions. Namdev traveled extensively across India, spreading his teachings and composing hymns in local languages. His verses were included in the Sikh scripture Guru Granth Sahib, making him one of few non-Sikh bhagats honored in Sikhism. Namdev performed miracles according to tradition, including making a stone idol drink milk. He advocated social equality and direct devotion to God without priestly intermediaries. Namdev's legacy continues through the Varkari pilgrimage tradition and his poetry remains integral to Marathi spiritual culture.",
+    "achievements": [
+      "Composed devotional poetry in Marathi and Hindi praising Vithoba",
+      "Had hymns included in Sikh scripture Guru Granth Sahib",
+      "Promoted bhakti accessible to all castes and social groups",
+      "Traveled widely spreading devotion across India",
+      "Performed miracles demonstrating divine grace according to tradition",
+      "Strengthened Pandharpur as center of Varkari tradition",
+      "Influenced both Maharashtra and North Indian bhakti traditions",
+      "Authored Tirukkuṛaḷ in Marathi (disputed)"
+    ],
+    "image": "/images/Namdev.jpg",
+    "quote": "Devotion is the true path, not caste or creed.",
+    "timeline": [
+      {"year": 1270, "event": "Born in Narsi Bamani (Maharashtra) to Damashet and Gonai"},
+      {"year": 1285, "event": "Began composing abhangas at Pandharpur temple"},
+      {"year": 1300, "event": "Traveled to North India spreading bhakti teachings"},
+      {"year": 1325, "event": "His hymns included in early Sikh traditions"},
+      {"year": 1350, "event": "Died in Pandharpur, samadhi at Namdev's Well"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Namdev"
+  },
+  {
+    "id": "eknath",
+    "name": "Sant Eknath",
+    "title": "Saint & Poet",
+    "birthYear": 1533,
+    "deathYear": 1599,
+    "biography": "Sant Eknath was a 16th-century Marathi saint, philosopher and poet of the Varkari tradition. A disciple of Janardan Swami, Eknath bridged the gap between Dnyaneshwar's and Tukaram's periods in the Bhakti movement. He wrote numerous abhangas (devotional poems), edited the Jnaneshwari, and composed the Eknathi Bhagwat, a Marathi commentary on the Bhagavata Purana. Eknath's works made complex philosophical concepts accessible to common people in their language. He challenged caste restrictions by dining with untouchables and famously fed a starving Dalit before his own family. Eknath balanced householder life with spiritual pursuits, demonstrating that enlightenment wasn't limited to ascetics. His samadhi at Paithan attracts pilgrims, and his kirtans continue to be sung in Maharashtra's devotional traditions.",
+    "achievements": [
+      "Wrote Eknathi Bhagwat making Bhagavata Purana accessible in Marathi",
+      "Edited and preserved Jnaneshwari text for future generations",
+      "Composed devotional abhangas and bharuds (dramatic poems)",
+      "Challenged caste norms through personal example of inclusiveness",
+      "Balanced deep spirituality with householder responsibilities",
+      "Promoted use of Marathi for spiritual discourse",
+      "Strengthened Varkari tradition between Dnyaneshwar and Tukaram periods",
+      "Authored Rukmini Swayamwar based on Krishna legends"
+    ],
+    "image": "/images/santEknath.jpg",
+    "quote": "Practice dharma in daily life, not just in rituals.",
+    "timeline": [
+      {"year": 1533, "event": "Born in Paithan to Suryanarayan and Rukminibai"},
+      {"year": 1550, "event": "Became disciple of Janardan Swami"},
+      {"year": 1565, "event": "Began composing Eknathi Bhagwat"},
+      {"year": 1570, "event": "Edited and standardized Jnaneshwari text"},
+      {"year": 1599, "event": "Entered samadhi at Paithan"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Eknath"
+  },
+  {
+    "id": "ramdas",
+    "name": "Sant Ramdas",
+    "title": "Saint & Spiritual Leader",
+    "birthYear": 1608,
+    "deathYear": 1681,
+    "biography": "Sant Ramdas was a 17th-century Marathi saint, poet, and spiritual guru of Shivaji Maharaj. Born Narayan Thosar, he became a wandering ascetic at age 12 after being inspired by a discourse on renunciation. Ramdas composed the Dasbodh, a comprehensive spiritual treatise in Marathi verse covering diverse topics from ethics to metaphysics. He established 11 Maruti temples across Maharashtra to promote physical fitness alongside spirituality. Ramdas encouraged Shivaji in his mission to establish Swarajya (self-rule) and is said to have blessed him at the coronation. His teachings emphasized self-discipline, devotion to Rama, and service to society. Ramdas mathas (monasteries) continue his legacy of spiritual and social service. Unlike other Varkari saints, Ramdas combined spiritual pursuits with support for political independence.",
+    "achievements": [
+      "Authored Dasbodh, encyclopedic spiritual text in Marathi verse",
+      "Spiritual mentor to Shivaji Maharaj and inspiration for Swarajya",
+      "Established network of 11 Maruti temples promoting physical-spiritual balance",
+      "Founded mathas (monasteries) combining devotion and social service",
+      "Promoted concept of dharma encompassing both spiritual and worldly duties",
+      "Composed numerous devotional poems and prayers",
+      "Integrated Ramayana teachings into Marathi spiritual discourse",
+      "Encouraged resistance against foreign rule through cultural revival"
+    ],
+    "image": "/images/RamDas.jpg",
+    "quote": "Service and devotion build the nation's soul.",
+    "timeline": [
+      {"year": 1608, "event": "Born in Jamb village (Maharashtra) to Suryajipant and Ranubai"},
+      {"year": 1620, "event": "Left home to become wandering ascetic"},
+      {"year": 1630, "event": "Began composing Dasbodh on spiritual and practical knowledge"},
+      {"year": 1645, "event": "Met young Shivaji and became his spiritual guide"},
+      {"year": 1674, "event": "Present at Shivaji's coronation at Raigad"},
+      {"year": 1681, "event": "Died at Sajjangad fort, samadhi shrine established"}
+    ],
+    "relatedForts": ["raigad", "shivneri"],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Sant_Ramdas"
+  },
+  {
+    "id": "kabir",
+    "name": "Sant Kabir",
+    "title": "Mystic Poet",
+    "birthYear": 1440,
+    "deathYear": 1518,
+    "biography": "Kabir was a 15th-century Indian mystic poet and saint whose writings influenced Hinduism's Bhakti movement and Sikhism. Born to Muslim parents in Varanasi, he became disciple of the Hindu bhakti saint Ramananda. Kabir's poetry combines Islamic Sufi and Hindu Bhakti themes, rejecting ritualism and caste distinctions. His dohas (couplets) in Hindi are profound yet simple, criticizing hypocrisy in all religions. Kabir emphasized the oneness of God (Ram and Rahim being same) and direct devotion without temples or mosques. He was persecuted by both Hindu and Muslim orthodoxy but gained large following. The Kabir Panth sect follows his teachings, while his verses are included in Sikh scripture. Kabir's legacy as a syncretic saint promoting Hindu-Muslim unity remains relevant in modern India.",
+    "achievements": [
+      "Composed influential dohas (couplets) blending Hindu-Muslim mysticism",
+      "Founded Kabir Panth sect with followers across religions",
+      "Promoted unity between Hindus and Muslims through spiritual teachings",
+      "Critiqued ritualism and hypocrisy in all organized religions",
+      "Inspired both Bhakti and Sufi traditions through his poetry",
+      "Had verses included in Sikh scripture Guru Granth Sahib",
+      "Established model of social equality through spiritual realization",
+      "Popularized spiritual poetry in vernacular Hindi language"
+    ],
+    "image": "/images/kabir.jpg",
+    "quote": "Where there is love, there is God.",
+    "timeline": [
+      {"year": 1440, "event": "Born in Varanasi to Muslim weavers (legend says virgin birth)"},
+      {"year": 1455, "event": "Became disciple of Ramananda after tricking him"},
+      {"year": 1470, "event": "Began composing dohas criticizing religious orthodoxy"},
+      {"year": 1490, "event": "Persecuted by both Hindu priests and Muslim clerics"},
+      {"year": 1518, "event": "Died in Maghar, dispute over burial vs cremation"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Kabir"
+  },
+  {
+    "id": "mirabai",
+    "name": "Mirabai",
+    "title": "Devotional Poet",
+    "birthYear": 1498,
+    "deathYear": 1547,
+    "biography": "Mirabai was a 16th-century Hindu mystic poet and devotee of Lord Krishna. Born into the Rajput royal family of Merta, she was married to Bhoj Raj of Mewar but rejected royal life after her husband's death. Mirabai faced persecution from her in-laws for her unconventional devotion, including alleged attempts to poison her. She composed hundreds of bhajans (devotional songs) expressing intense love for Krishna as her divine bridegroom. Mirabai traveled to Vrindavan and Dwarka, places associated with Krishna's life, spending her final years in Dwarka. Her poetry transcends sectarianism, appealing to Hindus, Sikhs and others. Mirabai became the most famous woman saint of the Bhakti movement, symbolizing complete surrender to God through love. Her songs remain integral to Indian devotional music.",
+    "achievements": [
+      "Composed hundreds of bhajans expressing intense devotion to Krishna",
+      "Became most celebrated woman saint of Bhakti movement",
+      "Defied Rajput royal conventions to pursue spiritual path",
+      "Faced persecution but remained steadfast in devotion",
+      "Inspired generations of women devotees through her example",
+      "Promoted devotion accessible to all regardless of gender or status",
+      "Her bhajans remain central to Indian devotional music traditions",
+      "Symbolized complete surrender to divine through love"
+    ],
+    "image": "/images/Meerabai.jpg",
+    "quote": "I belong to Krishna, none other.",
+    "timeline": [
+      {"year": 1498, "event": "Born in Merta to Ratan Singh Rathore"},
+      {"year": 1516, "event": "Married Bhoj Raj Sisodia of Mewar"},
+      {"year": 1518, "event": "Husband died in battle, faced persecution from in-laws"},
+      {"year": 1527, "event": "Left Mewar for Vrindavan after multiple assassination attempts"},
+      {"year": 1540, "event": "Traveled to Dwarka to be near Krishna's legendary kingdom"},
+      {"year": 1547, "event": "Merged with Krishna's idol in Dwarka according to legend"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Mirabai"
+  },
+  {
+    "id": "andal",
+    "name": "Andal",
+    "title": "Tamil Bhakti Saint",
+    "birthYear": 800,
+    "deathYear": 850,
+    "biography": "Andal is the only female among the twelve Alvar saints of South India who revitalized Vaishnavism during the 8th-9th centuries. Found as a baby under a tulsi plant in Srivilliputhur, she was raised by the Alvar saint Periyalvar. Andal developed intense devotion to Lord Vishnu (as Ranganatha) from childhood, refusing marriage to any mortal man. She composed two Tamil works - Thiruppavai (30 verses on Margazhi rituals) and Nachiyar Thirumozhi (143 verses expressing bridal mysticism). According to legend, Andal merged with the deity at Srirangam temple after wearing the garland meant for Vishnu. Her poetry remains central to Tamil Vaishnavism, especially during Margazhi festival. Andal represents the ideal of bridal mysticism where the soul longs for union with the divine, influencing bhakti poetry across India.",
+    "achievements": [
+      "Only female among the twelve Alvar Vaishnava saints",
+      "Authored Thiruppavai, central to Tamil Margazhi festival",
+      "Composed Nachiyar Thirumozhi expressing bridal mysticism",
+      "Symbolized complete surrender to Vishnu as divine bridegroom",
+      "Inspired women's devotion in patriarchal society",
+      "Her garland ritual at Srivilliputhur temple continues today",
+      "Influenced development of Bhakti poetry across India",
+      "Promoted Tamil as language of spiritual expression"
+    ],
+    "image": "/images/Aandal.jpg",
+    "quote": "Devotion is life's sweetest song.",
+    "timeline": [
+      {"year": 800, "event": "Found as baby under tulsi plant by Periyalvar"},
+      {"year": 810, "event": "Began composing devotional poetry as young girl"},
+      {"year": 825, "event": "Wrote Thiruppavai describing Margazhi rituals"},
+      {"year": 830, "event": "Composed Nachiyar Thirumozhi expressing divine love"},
+      {"year": 850, "event": "Merged with Ranganatha deity at Srirangam according to legend"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Andal"
+  },
+  {
+    "id": "chaitanya",
+    "name": "Chaitanya Mahaprabhu",
+    "title": "Bhakti Leader",
+    "birthYear": 1486,
+    "deathYear": 1534,
+    "biography": "Chaitanya Mahaprabhu was a 15th-16th century Bengali saint who founded Gaudiya Vaishnavism and popularized the chanting of the Hare Krishna mantra. Born as Vishvambhar Mishra in Nadia, he was a scholar who underwent spiritual transformation at age 22. Chaitanya emphasized devotion to Krishna through sankirtan (congregational chanting) and dance. He traveled throughout India spreading Krishna bhakti, spending his final years in Puri. Chaitanya's philosophy of achintya bheda abheda (inconceivable oneness and difference) reconciled devotion with Vedantic monism. Though he wrote few texts, his followers like the Six Goswamis of Vrindavan systematized his teachings. The International Society for Krishna Consciousness (ISKCON) traces its lineage to Chaitanya, whose ecstatic devotion and universal message continue to inspire millions worldwide.",
+    "achievements": [
+      "Popularized Hare Krishna mahamantra through sankirtan movement",
+      "Founded Gaudiya Vaishnavism school of Hinduism",
+      "Promoted devotion to Radha-Krishna through music and dance",
+      "Traveled across India spreading bhakti regardless of caste",
+      "Inspired development of Bengali devotional literature",
+      "Philosophy reconciled dualism and non-dualism in devotion",
+      "Preached in Odisha influencing Jagannath culture",
+      "Indirectly inspired global Hare Krishna movement through ISKCON"
+    ],
+    "image": "/images/Chaitanya-Mahaprabhu.jpg",
+    "quote": "Hare Krishna movement of love and devotion.",
+    "timeline": [
+      {"year": 1486, "event": "Born in Nabadwip to Jagannath Mishra and Sachi Devi"},
+      {"year": 1508, "event": "Underwent spiritual transformation after pilgrimage to Gaya"},
+      {"year": 1510, "event": "Took sannyasa (renunciation) from Kesava Bharati"},
+      {"year": 1515, "event": "Traveled to South India spreading bhakti"},
+      {"year": 1517, "event": "Settled in Puri after visiting Vrindavan"},
+      {"year": 1534, "event": "Disappeared into Tota Gopinath temple in Puri according to tradition"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu"
+  },
+  {
+    "id": "ramakrishna",
+    "name": "Sri Ramakrishna",
+    "title": "Mystic and Guru",
+    "birthYear": 1836,
+    "deathYear": 1886,
+    "biography": "Ramakrishna Paramahamsa was a 19th-century Indian mystic and saint who played a major role in the revival of Hinduism in Bengal. Born in Kamarpukur village, he became priest at Dakshineswar Kali Temple where he practiced intense spiritual disciplines. Ramakrishna experienced mystical states through various paths - including Advaita Vedanta, Tantra, and even Christianity and Islam - concluding all religions lead to the same God. His teachings emphasized God-realization as life's goal and the divinity of all beings. Ramakrishna's chief disciple Swami Vivekananda founded the Ramakrishna Mission to propagate his ideals of service and religious harmony. The Ramakrishna Order became a global spiritual movement promoting Vedanta philosophy and social service. Ramakrishna's simple parables and spiritual ecstasies made him beloved among both intellectuals and common people.",
+    "achievements": [
+      "Demonstrated harmony of all religions through personal spiritual experiences",
+      "Revived Hinduism in 19th century Bengal through mystical teachings",
+      "Inspired formation of Ramakrishna Mission by Swami Vivekananda",
+      "Taught divinity of all beings and paths to God-realization",
+      "Popularized spiritual ideals through simple parables and stories",
+      "Bridged gap between Bhakti and Vedanta traditions",
+      "Influenced modern Hindu reform movements",
+      "Promoted ideal of seeing God in all humanity"
+    ],
+    "image": "/images/rk01.jpg",
+    "quote": "All religions lead to the same goal.",
+    "timeline": [
+      {"year": 1836, "event": "Born in Kamarpukur to Khudiram Chattopadhyay and Chandramani Devi"},
+      {"year": 1855, "event": "Became priest at Dakshineswar Kali Temple"},
+      {"year": 1861, "event": "Practiced intense Tantra sadhanas under Bhairavi Brahmani"},
+      {"year": 1864, "event": "Experienced Advaita Vedanta realization under Totapuri"},
+      {"year": 1872, "event": "Practiced Islam and had vision of Prophet Muhammad"},
+      {"year": 1874, "event": "Experienced Christianity by contemplating Christ"},
+      {"year": 1875, "event": "Met Keshab Chandra Sen, began attracting educated disciples"},
+      {"year": 1881, "event": "Narendra (future Vivekananda) became disciple"},
+      {"year": 1886, "event": "Died at Cossipore garden house, disciples formed monastic order"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Ramakrishna"
+  },
+  {
+    "id": "vaisnava-ramananda",
+    "name": "Ramananda",
+    "title": "Bhakti Saint",
+    "birthYear": 1400,
+    "deathYear": 1470,
+    "biography": "Ramananda was a 14th-15th century Vaishnava sant who pioneered the Bhakti movement in North India. Born in Prayagraj, he was initially a follower of the South Indian philosopher Ramanuja's Sri Sampradaya. Ramananda broke with orthodox traditions by teaching in vernacular Hindi instead of Sanskrit and accepting disciples from all castes, including Kabir and Ravidas. His teachings emphasized devotion to Rama and Sita as the supreme deities, accessible to all without priestly mediation. Ramananda composed poetry and hymns in Hindi that made spiritual ideas available to common people. He established centers (mathas) across North India to propagate his egalitarian version of Vaishnavism. Ramananda's inclusive approach influenced subsequent Bhakti saints across North India and contributed to the development of modern Hindi literature.",
+    "achievements": [
+      "Pioneered Bhakti movement in North India through vernacular teachings",
+      "Accepted disciples from all castes including Kabir and Ravidas",
+      "Promoted devotion to Rama and Sita as supreme deities",
+      "Composed devotional poetry in Hindi accessible to common people",
+      "Established mathas (centers) across North India spreading Bhakti",
+      "Bridged South Indian Vaishnavism with North Indian devotional traditions",
+      "Inspired Sant tradition of poet-saints across North India",
+      "Helped develop Hindi as literary language through devotional works"
+    ],
+    "image": "/images/ramananda.jpg",
+    "quote": "The heart is the true temple of God.",
+    "timeline": [
+      {"year": 1400, "event": "Born in Prayagraj to Punyasadan and Sushila"},
+      {"year": 1425, "event": "Broke with orthodox Sri Sampradaya traditions"},
+      {"year": 1430, "event": "Began accepting disciples from all castes"},
+      {"year": 1440, "event": "Kabir became his disciple according to tradition"},
+      {"year": 1470, "event": "Died in Varanasi, exact details unclear"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Ramananda"
+  },
+  {
+    "id": "tulsidas",
+    "name": "Tulsidas",
+    "title": "Poet (Ramcharitmanas Author)",
+    "birthYear": 1532,
+    "deathYear": 1623,
+    "biography": "Tulsidas was a 16th-century Hindu poet-saint who wrote the epic Ramcharitmanas, a vernacular retelling of the Ramayana in Awadhi dialect of Hindi. Born in Rajapur to Brahmin parents, he was abandoned as child but adopted by a saint. Tulsidas had a transformative vision of Hanuman and later Rama himself, inspiring his literary works. The Ramcharitmanas, composed in 1574, made Rama's story accessible to common people and became central to North Indian devotional practice. His other works include Hanuman Chalisa and Vinaya Patrika. Tulsidas established the Sankat Mochan Hanuman Temple in Varanasi. His writings emphasized devotion to Rama as the path to liberation and greatly influenced Hindu culture. The Ramcharitmanas is recited annually in Ramlila plays and has been adapted into numerous regional languages and art forms.",
+    "achievements": [
+      "Authored Ramcharitmanas, most influential Hindi version of Ramayana",
+      "Popularized Rama devotion across North India through vernacular poetry",
+      "Composed Hanuman Chalisa, most recited Hindu devotional hymn",
+      "Promoted Bhakti movement ideals through literary masterpieces",
+      "Established Sankat Mochan Hanuman Temple in Varanasi",
+      "Inspired Ramlila folk theater traditions across India",
+      "Elevated Awadhi dialect as literary language",
+      "Integrated philosophical ideas into popular devotional literature"
+    ],
+    "image": "/images/tulasidas.jpg",
+    "quote": "One who remembers Rama lives in bliss.",
+    "timeline": [
+      {"year": 1532, "event": "Born in Rajapur to Atmaram Dubey and Hulsi"},
+      {"year": 1543, "event": "Abandoned as child, adopted by Narharidas"},
+      {"year": 1560, "event": "Married Ratnavali but renounced household life soon after"},
+      {"year": 1574, "event": "Composed Ramcharitmanas over several years"},
+      {"year": 1583, "event": "Wrote Vinaya Patrika (Petition of Humility)"},
+      {"year": 1623, "event": "Died in Assi Ghat, Varanasi"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Tulsidas"
+  },
+  {
+    "id": "ramanuja",
+    "name": "Ramanuja",
+    "title": "Vaishnava Philosopher",
+    "birthYear": 1017,
+    "deathYear": 1137,
+    "biography": "Ramanuja was an 11th-12th century Hindu theologian, philosopher and the most important exponent of Vishishtadvaita (qualified non-dualism) school of Vedanta. Born in Sriperumbudur near Chennai, he became a scholar at Kanchipuram but broke with Advaita Vedanta to develop his own philosophy. Ramanuja taught that the soul and universe are distinct but united with Brahman (God), like body and soul. He emphasized bhakti (devotion) to Vishnu as the path to liberation, open to all castes. Ramanuja reformed temple practices at Srirangam and other Vaishnava centers. His commentaries on Brahma Sutras, Bhagavad Gita and Upanishads systematized Vishishtadvaita. Ramanuja's philosophy influenced the Bhakti movement and remains central to Sri Vaishnavism. He established centers across India and initiated reforms making temple worship more accessible.",
+    "achievements": [
+      "Systematized Vishishtadvaita (qualified non-dualism) philosophy",
+      "Authored seminal commentaries on Brahma Sutras, Bhagavad Gita and Upanishads",
+      "Reformed temple practices making worship more inclusive",
+      "Promoted bhakti as accessible to all regardless of caste or gender",
+      "Established centers across India spreading Sri Vaishnavism",
+      "Integrated Tamil Alvar devotionalism with Sanskrit Vedanta",
+      "Influenced later Bhakti movements across India",
+      "Created philosophical basis for temple-based devotional traditions"
+    ],
+    "image": "/images/Ramanuja.jpg",
+    "quote": "Service to God is service to mankind.",
+    "timeline": [
+      {"year": 1017, "event": "Born in Sriperumbudur to Kesava Somayaji and Kantimati"},
+      {"year": 1045, "event": "Studied under Yadava Prakasha at Kanchipuram"},
+      {"year": 1056, "event": "Broke with Advaita, began developing own philosophy"},
+      {"year": 1075, "event": "Became head of Srirangam temple and Vaishnava community"},
+      {"year": 1098, "event": "Fled persecution by Chola king, traveled across India"},
+      {"year": 1120, "event": "Returned to Srirangam after Chola king's death"},
+      {"year": 1137, "event": "Died in Srirangam at age 120 (traditional dating)"}
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Ramanuja"
+  },
+  {
+    "id": "adi-shankaracharya",
+    "name": "Adi Shankaracharya",
+    "title": "Advaita Philosopher",
+    "birthYear": 788,
+    "deathYear": 820,
+    "biography": "Adi Shankaracharya was an 8th-century Indian philosopher and theologian who consolidated the doctrine of Advaita Vedanta. Born in Kaladi, Kerala, he traveled across India to revive Hinduism at a time when Buddhism was dominant. Shankaracharya established four mathas (monasteries) at Sringeri, Dwarka, Puri, and Badrinath to preserve Sanatana Dharma. His commentaries on the principal Upanishads, Bhagavad Gita, and Brahma Sutras form the basis of Advaita philosophy. He organized the Dashanami monastic order and unified diverse Hindu traditions under the umbrella of Vedantic thought.",
+    "achievements": [
+      "Consolidated and propagated Advaita Vedanta philosophy",
+      "Established four major mathas (monasteries) across India",
+      "Authored commentaries on Brahma Sutras, Upanishads, and Bhagavad Gita",
+      "Composed devotional hymns like Bhaja Govindam and Soundarya Lahari",
+      "Organized the Dashanami monastic order",
+      "Revived Hinduism during Buddhist predominance",
+      "Developed the concept of six orthodox schools of Hindu philosophy"
+    ],
+    "image": "/images/Adi.jpg",
+    "quote": "Brahman alone is real.",
+    "timeline": [
+      {
+        "year": 788,
+        "event": "Born in Kaladi, Kerala"
+      },
+      {
+        "year": 797,
+        "event": "Took sannyasa (renunciation) at age 8"
+      },
+      {
+        "year": 800,
+        "event": "Met his guru Govinda Bhagavatpada at Omkareshwar"
+      },
+      {
+        "year": 805,
+        "event": "Began writing commentaries on principal Upanishads"
+      },
+      {
+        "year": 810,
+        "event": "Established Sringeri Sharada Peetham in Karnataka"
+      },
+      {
+        "year": 812,
+        "event": "Founded mathas at Dwarka (West), Puri (East), and Badrinath (North)"
+      },
+      {
+        "year": 815,
+        "event": "Defeated Buddhist scholars in debate at Kashi"
+      },
+      {
+        "year": 818,
+        "event": "Completed Brahma Sutra Bhashya"
+      },
+      {
+        "year": 820,
+        "event": "Attained samadhi at Kedarnath at age 32"
+      }
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Adi_Shankara"
+  },
+  {
+    "id": "basavanna",
+    "name": "Basavanna",
+    "title": "Social Reformer & Saint",
+    "birthYear": 1134,
+    "deathYear": 1196,
+    "biography": "Basavanna was a 12th-century philosopher, statesman, and poet who revolutionized society in Karnataka. As chief minister of the Kalachuri king Bijjala II, he used his position to challenge caste hierarchies and promote social equality. Basavanna founded the Anubhava Mantapa, an academy that attracted saints from all backgrounds to discuss spiritual and social issues. His vachanas (poetic sayings) in Kannada made spiritual teachings accessible to common people. The Lingayat movement he initiated rejected ritualism and emphasized direct devotion to Shiva through the ishtalinga. Basavanna's reforms created profound social changes that continue to influence Karnataka society today.",
+    "achievements": [
+      "Founded the Anubhava Mantapa spiritual and social forum",
+      "Pioneered the Lingayat/Virashaiva movement",
+      "Composed over 800 vachanas (devotional poems) in Kannada",
+      "Challenged caste system and promoted social equality",
+      "Established the practice of wearing ishtalinga as personal deity",
+      "Promoted gender equality by including women saints in Anubhava Mantapa",
+      "Developed new forms of devotional worship without temple rituals"
+    ],
+    "image": "/images/Basavanna.jpg",
+    "quote": "Work is worship.",
+    "timeline": [
+      {
+        "year": 1134,
+        "event": "Born in Bagevadi, Karnataka"
+      },
+      {
+        "year": 1150,
+        "event": "Left home for spiritual quest at age 16"
+      },
+      {
+        "year": 1157,
+        "event": "Arrived at Kudalasangama pilgrimage center"
+      },
+      {
+        "year": 1160,
+        "event": "Became chief minister of King Bijjala II"
+      },
+      {
+        "year": 1165,
+        "event": "Established Anubhava Mantapa in Kalyana"
+      },
+      {
+        "year": 1175,
+        "event": "Organized inter-caste marriages challenging social norms"
+      },
+      {
+        "year": 1180,
+        "event": "Faced opposition from orthodox groups"
+      },
+      {
+        "year": 1190,
+        "event": "Witnessed violent suppression of Lingayat movement"
+      },
+      {
+        "year": 1196,
+        "event": "Passed away at Kudalasangama"
+      }
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Basavanna"
+  },
+  {
+    "id": "ramalingam",
+    "name": "Raja Ramalingam",
+    "title": "Social reformer",
+    "birthYear": 1780,
+    "deathYear": 1850,
+    "biography": "Raja Ramalingam was a prominent social reformer in early 19th century South India who worked to modernize education and challenge caste discrimination. Born into an aristocratic family in Tamil Nadu, he used his position to advocate for widow remarriage, women's education, and the rights of lower castes. Ramalingam established schools that taught both traditional and Western knowledge, and promoted the use of vernacular languages in education. His efforts helped bridge traditional Indian learning with modern scientific thought during a period of colonial transition.",
+    "achievements": [
+      "Established modern schools combining Indian and Western education",
+      "Advocated for widow remarriage and women's education",
+      "Promoted Tamil language in education and administration",
+      "Challenged caste-based discrimination in public spaces",
+      "Supported introduction of Western medicine while preserving Ayurveda",
+      "Facilitated dialogue between traditional scholars and modern reformers"
+    ],
+    "image": "/images/a1.jpg",
+    "quote": "Truth through action.",
+    "timeline": [
+      {
+        "year": 1780,
+        "event": "Born in aristocratic family in Tamil Nadu"
+      },
+      {
+        "year": 1800,
+        "event": "Began social reform activities"
+      },
+      {
+        "year": 1815,
+        "event": "Established first modern school in his region"
+      },
+      {
+        "year": 1825,
+        "event": "Organized inter-caste dining events challenging social norms"
+      },
+      {
+        "year": 1835,
+        "event": "Advocated for vernacular language education policies"
+      },
+      {
+        "year": 1845,
+        "event": "Founded widow remarriage association"
+      },
+      {
+        "year": 1850,
+        "event": "Passed away after decades of reform work"
+      }
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Raja_Ramalingam"
+  },
+  {
+    "id": "ramdas-ii",
+    "name": "Ramdas II",
+    "title": "Saint & Advisor",
+    "birthYear": 1600,
+    "deathYear": 1681,
+    "biography": "Ramdas II was a 17th-century Marathi saint and spiritual advisor who played a significant role in shaping the Bhakti movement in Maharashtra. As a disciple of the famous saint Ramdas, he continued his guru's work of spiritual revival and social organization. Ramdas II established mathas (monastic centers) across the Deccan that served as hubs for both spiritual practice and community development. His teachings emphasized self-discipline, devotion to Rama, and service to society. Many of his disciples became influential figures in Maratha politics and administration.",
+    "achievements": [
+      "Expanded network of spiritual and community centers",
+      "Trained disciples who became influential in Maratha administration",
+      "Composed devotional poetry in Marathi",
+      "Promoted physical fitness along with spiritual practice",
+      "Developed systems for community self-reliance",
+      "Bridged spiritual and temporal leadership in Maratha polity"
+    ],
+    "image": "/images/GuruRamDas.jpg",
+    "quote": "Serve and protect.",
+    "timeline": [
+      {
+        "year": 1600,
+        "event": "Born in Maharashtra"
+      },
+      {
+        "year": 1620,
+        "event": "Became disciple of Saint Ramdas"
+      },
+      {
+        "year": 1635,
+        "event": "Established first independent matha"
+      },
+      {
+        "year": 1650,
+        "event": "Began training disciples in combined spiritual-martial discipline"
+      },
+      {
+        "year": 1660,
+        "event": "Advised young Shivaji on governance principles"
+      },
+      {
+        "year": 1675,
+        "event": "Organized famine relief efforts across Deccan"
+      },
+      {
+        "year": 1681,
+        "event": "Passed away at Sajjangad fort"
+      }
+    ],
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Ramdas_II"
+  },
+  {
+    "id": "dayananda-saraswati",
+    "name": "Swami Dayananda Saraswati",
+    "title": "Founder of Arya Samaj",
+    "birthYear": 1824,
+    "deathYear": 1883,
+    "biography": "Swami Dayananda Saraswati was a Hindu reformer who founded the Arya Samaj in 1875, advocating a return to Vedic principles. Rejecting idol worship and caste discrimination, he promoted women's education, widow remarriage, and vernacular languages. Dayananda's magnum opus 'Satyarth Prakash' (Light of Truth) presented his vision of reformed Hinduism. He established gurukuls combining traditional and modern education, and his ideas influenced Indian nationalism. Dayananda's emphasis on 'Back to the Vedas' inspired both social reform and resistance to Christian missionary activity.",
+    "achievements": [
+      "Founded Arya Samaj (1875)",
+      "Authored 'Satyarth Prakash' outlining reformist theology",
+      "Established network of gurukuls combining Vedic and modern education",
+      "Promoted Hindi as national language",
+      "Advocated women's education and widow remarriage",
+      "Developed Vedic interpretation rejecting caste discrimination",
+      "Inspired Indian nationalist movements"
+    ],
+    "category": "saint",
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Dayananda_Saraswati",
+    "image": "/images/Swami-Dayananda-Saraswati.jpg",
+    "quote": "Back to the Vedas.",
+    "timeline": [
+      {
+        "year": 1824,
+        "event": "Born in Tankara, Gujarat"
+      },
+      {
+        "year": 1845,
+        "event": "Left home for spiritual quest"
+      },
+      {
+        "year": 1860,
+        "event": "Studied under guru Virjanand in Mathura"
+      },
+      {
+        "year": 1863,
+        "event": "Began public preaching against idol worship"
+      },
+      {
+        "year": 1875,
+        "event": "Founded Arya Samaj in Mumbai"
+      },
+      {
+        "year": 1877,
+        "event": "Published Satyarth Prakash"
+      },
+      {
+        "year": 1880,
+        "event": "Established first Dayanand Anglo-Vedic school"
+      },
+      {
+        "year": 1883,
+        "event": "Died after being poisoned"
+      }
+    ]
+  },
+  {
+    "id": "ram-mohan-roy",
+    "name": "Raja Ram Mohan Roy",
+    "title": "Bengal Renaissance reformer",
+    "birthYear": 1772,
+    "deathYear": 1833,
+    "biography": "Raja Ram Mohan Roy was the founder of the Brahmo Samaj and a central figure in the Bengal Renaissance. Known as the 'Father of Modern India', he campaigned against sati (widow burning), child marriage, and caste discrimination. Roy mastered Sanskrit, Persian, Arabic, English, and Hebrew to engage with multiple religious traditions. He founded the Atmiya Sabha in 1815 and Brahmo Samaj in 1828 to promote monotheistic Hinduism and social reform. Roy's advocacy led to the abolition of sati in 1829. He supported Western education while preserving India's cultural heritage.",
+    "achievements": [
+      "Founded Brahmo Samaj (1828)",
+      "Successfully campaigned for abolition of sati (1829)",
+      "Advocated modern education through English language",
+      "Published journals promoting social reform",
+      "Defended Hindu traditions while advocating reform",
+      "Established Hindu College (later Presidency University)",
+      "Pioneered Indian journalism in multiple languages"
+    ],
+    "category": "reformer",
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Raja_Ram_Mohan_Roy",
+    "image": "/images/RajaRoy.jpg",
+    "quote": "The superstitious practices which deform Hinduism have nothing to do with the pure spirit of its dictates.",
+    "timeline": [
+      {
+        "year": 1772,
+        "event": "Born in Radhanagar, Bengal"
+      },
+      {
+        "year": 1803,
+        "event": "Worked for East India Company revenue department"
+      },
+      {
+        "year": 1814,
+        "event": "Retired to focus on religious studies"
+      },
+      {
+        "year": 1815,
+        "event": "Founded Atmiya Sabha reform group"
+      },
+      {
+        "year": 1821,
+        "event": "Started Bengali newspaper Sambad Kaumudi"
+      },
+      {
+        "year": 1828,
+        "event": "Established Brahmo Samaj"
+      },
+      {
+        "year": 1829,
+        "event": "Sati practice abolished due to his efforts"
+      },
+      {
+        "year": 1830,
+        "event": "Went to England as Mughal envoy"
+      },
+      {
+        "year": 1833,
+        "event": "Died in Bristol, England"
+      }
+    ]
+  },
+  {
+    "id": "ishwar-chandra-vidyasagar",
+    "name": "Ishwar Chandra Vidyasagar",
+    "title": "Educationist and reformer",
+    "birthYear": 1820,
+    "deathYear": 1891,
+    "biography": "Ishwar Chandra Vidyasagar was a Bengali polymath who revolutionized education and social reform in 19th century India. As principal of Sanskrit College, he modernized traditional education while preserving Indian knowledge systems. Vidyasagar's tireless campaign led to the Widow Remarriage Act of 1856. He simplified Bengali typography, making books more accessible, and wrote primers that educated generations. Vidyasagar established dozens of schools for girls, often personally funding them. His combination of erudition in Sanskrit and advocacy for progressive Western ideas made him a unique bridge between traditions.",
+    "achievements": [
+      "Pioneered modern Bengali prose style",
+      "Successfully campaigned for Widow Remarriage Act (1856)",
+      "Established 35 girls' schools in Bengal",
+      "Reformed Sanskrit College curriculum",
+      "Designed simplified Bengali typeface",
+      "Wrote seminal Bengali primers (Barnaparichay)",
+      "Advocated for women's education against orthodox opposition"
+    ],
+    "category": "reformer",
+    "relatedForts": [],
+    "relatedEvents": [],
+    "moreInfo": "https://en.wikipedia.org/wiki/Ishwar_Chandra_Vidyasagar",
+    "image": "/images/Ishwar-Chandra-Vidyasagar.jpg",
+    "quote": "Education is the alchemy that can bring India its golden age.",
+    "timeline": [
+      {
+        "year": 1820,
+        "event": "Born in Birsingha, Bengal"
+      },
+      {
+        "year": 1839,
+        "event": "Joined Sanskrit College, Kolkata"
+      },
+      {
+        "year": 1841,
+        "event": "Became head pandit at Fort William College"
+      },
+      {
+        "year": 1850,
+        "event": "Appointed principal of Sanskrit College"
+      },
+      {
+        "year": 1855,
+        "event": "Published Barnaparichay Bengali primer"
+      },
+      {
+        "year": 1856,
+        "event": "Widow Remarriage Act passed due to his efforts"
+      },
+      {
+        "year": 1857,
+        "event": "Established Metropolitan Institution (school)"
+      },
+      {
+        "year": 1872,
+        "event": "Retired from public life due to conflicts"
+      },
+      {
+        "year": 1891,
+        "event": "Died in Kolkata"
+      }
+    ]
+  },
+  {
+    "id": "lala-lajpat-rai",
+    "name": "Lala Lajpat Rai",
+    "title": "Punjab Kesari",
+    "birthYear": 1865,
+    "deathYear": 1928,
+    "biography": "Lala Lajpat Rai was a prominent nationalist leader known as 'Punjab Kesari' (Lion of Punjab). A key figure in the Lal-Bal-Pal extremist trio, he advocated self-reliance and militant resistance to British rule. Rai founded the Punjab National Bank and served as president of the Indian National Congress in 1920. His protest against the Simon Commission in 1928 led to a police lathi charge that caused fatal injuries. Rai's famous last words - 'Every blow on my body will prove a nail in the coffin of British rule' - inspired a generation of revolutionaries.",
+    "achievements": [
+      "Co-founded Punjab National Bank (1894)",
+      "Led agrarian reform movements in Punjab",
+      "Organized protests against Rowlatt Act (1919)",
+      "Founded Servants of People Society for social work",
+      "Presided over Indian National Congress session (1920)",
+      "Inspired youth through writings and speeches",
+      "Martyred protesting Simon Commission (1928)"
+    ],
+    "category": "freedom-fighter",
+    "relatedForts": [],
+    "relatedEvents": [
+      "non-cooperation-launch"
+    ],
+    "moreInfo": "https://en.wikipedia.org/wiki/Lala_Lajpat_Rai",
+    "image": "/images/LalaRai.jpg",
+    "quote": "Every blow on my body will prove a nail in the coffin of British rule.",
+    "timeline": [
+      {
+        "year": 1865,
+        "event": "Born in Dhudike, Punjab"
+      },
+      {
+        "year": 1880,
+        "event": "Joined Government College, Lahore"
+      },
+      {
+        "year": 1886,
+        "event": "Began legal practice in Hissar"
+      },
+      {
+        "year": 1894,
+        "event": "Co-founded Punjab National Bank"
+      },
+      {
+        "year": 1905,
+        "event": "Became leader of Swadeshi movement"
+      },
+      {
+        "year": 1907,
+        "event": "Deported to Mandalay without trial"
+      },
+      {
+        "year": 1920,
+        "event": "Elected Congress president"
+      },
+      {
+        "year": 1928,
+        "event": "Led protest against Simon Commission"
+      },
+      {
+        "year": 1928,
+        "event": "Died from injuries sustained in lathi charge"
+      }
+    ]
+  },
+  {
+    "id": "bipin-chandra-pal",
+    "name": "Bipin Chandra Pal",
+    "title": "Lal-Bal-Pal trio",
+    "birthYear": 1858,
+    "deathYear": 1932,
+    "biography": "Bipin Chandra Pal was a nationalist leader and part of the Lal-Bal-Pal extremist trio. Known as the 'Father of Revolutionary Thought', he advocated complete independence (Swaraj) through his writings and speeches. Pal promoted the Swadeshi movement and encouraged boycott of British goods. His journal 'Bande Mataram' became a powerful voice of nationalism. Pal traveled extensively in Europe and America, presenting India's case for self-rule. Though initially supporting violent resistance, he later emphasized constitutional methods and Hindu-Muslim unity.",
+    "achievements": [
+      "Pioneered revolutionary nationalism in India",
+      "Promoted Swadeshi movement and boycott of British goods",
+      "Edited nationalist journal 'Bande Mataram'",
+      "Advocated complete independence (Swaraj)",
+      "Popularized nationalist ideas through extensive tours",
+      "Wrote influential books on Indian nationalism",
+      "Promoted Hindu-Muslim unity in later years"
+    ],
+    "category": "freedom-fighter",
+    "relatedForts": [],
+    "relatedEvents": [
+      "swadeshi-1905"
+    ],
+    "moreInfo": "https://en.wikipedia.org/wiki/Bipin_Chandra_Pal",
+    "image": "/images/Pal.jpg",
+    "quote": "Swaraj does not mean administrative reforms or colonial self-government... It is freedom from foreign domination.",
+    "timeline": [
+      {
+        "year": 1858,
+        "event": "Born in Sylhet (now Bangladesh)"
+      },
+      {
+        "year": 1879,
+        "event": "Graduated from Presidency College, Calcutta"
+      },
+      {
+        "year": 1886,
+        "event": "Joined Indian National Congress"
+      },
+      {
+        "year": 1898,
+        "event": "Traveled to England for studies"
+      },
+      {
+        "year": 1905,
+        "event": "Led Swadeshi movement in Bengal"
+      },
+      {
+        "year": 1906,
+        "event": "Started journal 'Bande Mataram'"
+      },
+      {
+        "year": 1908,
+        "event": "Imprisoned for six months"
+      },
+      {
+        "year": 1919,
+        "event": "Opposed Rowlatt Act"
+      },
+      {
+        "year": 1932,
+        "event": "Died in Calcutta"
+      }
+    ]
+  }
+]
